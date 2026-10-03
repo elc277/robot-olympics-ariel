@@ -274,3 +274,40 @@ RECYCLE.BIN/
 *.msp
 # Windows shortcuts
 *.lnk
+
+
+# Local Python environments
+.venv/
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Generated simulation data
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+runs/
+outputs/
+checkpoints/
+videos/
+
+# Large recordings and logs
+*.mp4
+*.avi
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local uv storage, if accidentally created inside the repository
+uv-data/
