@@ -46,10 +46,10 @@ def build_leg(
     side: ModuleFaces,
     label: str,
     indices: Iterator[int],
-) -> None:
-    """Build one leg with a swing joint and a lift joint."""
+    ) -> None:
+    """Build one L-shaped leg with swing and lift joints."""
 
-    # This hinge moves the leg forwards and backwards.
+    # Horizontal forward/backward movement.
     swing_hinge = attach(
         body_segment,
         side,
@@ -57,6 +57,7 @@ def build_leg(
         f"{label}-swing",
     )
 
+    # Original short horizontal section.
     upper_leg = attach(
         swing_hinge,
         FRONT,
@@ -64,7 +65,7 @@ def build_leg(
         "upper",
     )
 
-    # Rotating the second hinge creates vertical leg movement.
+    # This hinge bends the remaining leg downward.
     lift_hinge = attach(
         upper_leg,
         FRONT,
@@ -73,13 +74,20 @@ def build_leg(
         rotation=90,
     )
 
-    attach(
+    # Vertical lower section.
+    lower_leg = attach(
         lift_hinge,
+        FRONT,
+        BrickModule(index=next(indices)),
+        "lower",
+    )
+
+    attach(
+        lower_leg,
         FRONT,
         BrickModule(index=next(indices)),
         "foot",
     )
-
 
 def six_legged_spider() -> CoreModule:
     """Construct a symmetrical spider with six legs and twelve hinges."""

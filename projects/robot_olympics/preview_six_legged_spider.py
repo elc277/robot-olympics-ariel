@@ -1,3 +1,5 @@
+import math
+
 import mujoco
 from mujoco import viewer
 
@@ -6,7 +8,7 @@ from ariel.simulation.environments import SimpleFlatWorld
 from six_legged_body import six_legged_spider
 
 
-SPAWN_POSITION = [0, 0, 0.15]
+SPAWN_POSITION = [0, 0, 0.30]
 
 def standing_controller(
     model: mujoco.MjModel,
@@ -15,12 +17,12 @@ def standing_controller(
     """Hold the legs in a basic standing position."""
 
     data.ctrl[:] = [
-    0.45, -0.8,    # Front-left: forward angle, leg down
-    0.45, -0.8,    # Front-right
-    0.0,  -0.8,    # Middle-left: straight outward
-    0.0,  -0.8,    # Middle-right
-    -0.45, -0.8,   # Rear-left: backward angle
-    -0.45, -0.8,   # Rear-right
+        0.0, -math.pi / 2,
+        0.0, -math.pi / 2,
+        0.0, -math.pi / 2,
+        0.0, -math.pi / 2,
+        0.0, -math.pi / 2,
+        0.0, -math.pi / 2,
     ]
 
 
