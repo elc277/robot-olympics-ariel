@@ -1,0 +1,39 @@
+{
+  "generation": 36,
+  "normalized_candidate": [
+    0.4613741511766468,
+    0.18031692964086332,
+    0.9929269735785912,
+    0.999826645500513,
+    0.1734832251647775,
+    0.999995659376863,
+    0.30150670698714077,
+    0.9717195135327064,
+    0.9751017066630633
+  ],
+  "parameters": {
+    "frequency": 0.20457102081769463,
+    "front_stride": 0.23114261833838848,
+    "middle_stride": 0.596817138110366,
+    "rear_stride": 0.5999219904752309,
+    "front_raised_angle": -0.8219325486758502,
+    "middle_raised_angle": -0.4500019532804117,
+    "rear_raised_angle": -0.7643219818557867,
+    "front_base_angle": 0.6858597567663531,
+    "rear_base_angle": 0.5875508533315317
+  },
+  "evaluation": {
+    "score": 0.5530758799829386,
+    "forward_displacement": 0.5554277831009369,
+    "sideways_displacement": -0.0005435034271841256,
+    "horizontal_distance": 0.5554280490184096,
+    "heading_change_radians": 0.015366479772220387,
+    "maximum_tilt_radians": 0.0048178767736176305,
+    "minimum_body_height": 0.2896106727297372,
+    "self_collision_fraction": 0.0,
+    "walking_time": 30.001999999994368,
+    "fell": false
+  },
+  "heading_change_degrees": 0.8804344369213788,
+  "maximum_tilt_degrees": 0.2760440053423962
+}

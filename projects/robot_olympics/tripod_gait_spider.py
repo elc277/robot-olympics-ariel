@@ -1,4 +1,4 @@
-"""Test a tripod gait on the six-legged robot."""
+"""Baseline tripod gait for the six-legged spider robot."""
 
 import math
 import time

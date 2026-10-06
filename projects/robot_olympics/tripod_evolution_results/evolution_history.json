@@ -1,0 +1,242 @@
+[
+  {
+    "generation": 1,
+    "best_score": 0.10232283390541737,
+    "best_forward": 0.12609886578426147,
+    "best_sideways": 0.008371404806596075
+  },
+  {
+    "generation": 2,
+    "best_score": 0.12374180157388459,
+    "best_forward": 0.13381300008600913,
+    "best_sideways": 0.006571062725643951
+  },
+  {
+    "generation": 3,
+    "best_score": 0.15322212093379792,
+    "best_forward": 0.1753658139989203,
+    "best_sideways": 0.010064508120747507
+  },
+  {
+    "generation": 4,
+    "best_score": 0.17937231025917105,
+    "best_forward": 0.20326253100767575,
+    "best_sideways": -0.004728643585595197
+  },
+  {
+    "generation": 5,
+    "best_score": 0.18725950851736078,
+    "best_forward": 0.19591712041249418,
+    "best_sideways": -0.001435989557795636
+  },
+  {
+    "generation": 6,
+    "best_score": 0.20953258150125403,
+    "best_forward": 0.2517967723446249,
+    "best_sideways": 0.01772950355769714
+  },
+  {
+    "generation": 7,
+    "best_score": 0.22118173422080406,
+    "best_forward": 0.24467483667081028,
+    "best_sideways": 0.011296349217608198
+  },
+  {
+    "generation": 8,
+    "best_score": 0.22118173422080406,
+    "best_forward": 0.24467483667081028,
+    "best_sideways": 0.011296349217608198
+  },
+  {
+    "generation": 9,
+    "best_score": 0.22118173422080406,
+    "best_forward": 0.24467483667081028,
+    "best_sideways": 0.011296349217608198
+  },
+  {
+    "generation": 10,
+    "best_score": 0.23311647386051257,
+    "best_forward": 0.24214162546733572,
+    "best_sideways": -0.0022012235170192156
+  },
+  {
+    "generation": 11,
+    "best_score": 0.2656171260743744,
+    "best_forward": 0.2900099774173855,
+    "best_sideways": 0.009462291840862452
+  },
+  {
+    "generation": 12,
+    "best_score": 0.28426040757476934,
+    "best_forward": 0.29415250875818744,
+    "best_sideways": 0.0021485727005744575
+  },
+  {
+    "generation": 13,
+    "best_score": 0.3282836187296296,
+    "best_forward": 0.33598577651403566,
+    "best_sideways": -0.0009399359448169701
+  },
+  {
+    "generation": 14,
+    "best_score": 0.3282836187296296,
+    "best_forward": 0.33598577651403566,
+    "best_sideways": -0.0009399359448169701
+  },
+  {
+    "generation": 15,
+    "best_score": 0.3282836187296296,
+    "best_forward": 0.33598577651403566,
+    "best_sideways": -0.0009399359448169701
+  },
+  {
+    "generation": 16,
+    "best_score": 0.3863857837248172,
+    "best_forward": 0.3982707110543905,
+    "best_sideways": 0.007284033280442034
+  },
+  {
+    "generation": 17,
+    "best_score": 0.3863857837248172,
+    "best_forward": 0.3982707110543905,
+    "best_sideways": 0.007284033280442034
+  },
+  {
+    "generation": 18,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 19,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 20,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 21,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 22,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 23,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 24,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 25,
+    "best_score": 0.4492605626778196,
+    "best_forward": 0.4677756110083667,
+    "best_sideways": -0.008885835249622609
+  },
+  {
+    "generation": 26,
+    "best_score": 0.4571090716000225,
+    "best_forward": 0.462822079598018,
+    "best_sideways": 0.0031824497748936336
+  },
+  {
+    "generation": 27,
+    "best_score": 0.4571090716000225,
+    "best_forward": 0.462822079598018,
+    "best_sideways": 0.0031824497748936336
+  },
+  {
+    "generation": 28,
+    "best_score": 0.4571090716000225,
+    "best_forward": 0.462822079598018,
+    "best_sideways": 0.0031824497748936336
+  },
+  {
+    "generation": 29,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 30,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 31,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 32,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 33,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 34,
+    "best_score": 0.49848344163349945,
+    "best_forward": 0.5057676268822492,
+    "best_sideways": -0.0035708335000712555
+  },
+  {
+    "generation": 35,
+    "best_score": 0.5294452588189233,
+    "best_forward": 0.5483724007842083,
+    "best_sideways": -0.012441054869514759
+  },
+  {
+    "generation": 36,
+    "best_score": 0.5530758799829386,
+    "best_forward": 0.5554277831009369,
+    "best_sideways": -0.0005435034271841256
+  },
+  {
+    "generation": 37,
+    "best_score": 0.5530758799829386,
+    "best_forward": 0.5554277831009369,
+    "best_sideways": -0.0005435034271841256
+  },
+  {
+    "generation": 38,
+    "best_score": 0.5530758799829386,
+    "best_forward": 0.5554277831009369,
+    "best_sideways": -0.0005435034271841256
+  },
+  {
+    "generation": 39,
+    "best_score": 0.5530758799829386,
+    "best_forward": 0.5554277831009369,
+    "best_sideways": -0.0005435034271841256
+  },
+  {
+    "generation": 40,
+    "best_score": 0.5530758799829386,
+    "best_forward": 0.5554277831009369,
+    "best_sideways": -0.0005435034271841256
+  }
+]
