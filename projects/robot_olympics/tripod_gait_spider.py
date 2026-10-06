@@ -42,8 +42,8 @@ STRIDE_ANGLE = 0.85
 SWING_DIRECTIONS = [1, -1, 1, -1, -1, 1]
 
 # Increase clearance while a leg is moving through the air.
-GROUND_ANGLE = -1.0
-RAISED_ANGLE = 0.30
+GROUND_ANGLE = -math.pi / 2
+RAISED_ANGLE = 0.35
 
 
 def interpolate(start: float, end: float, amount: float) -> float:
