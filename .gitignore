@@ -311,3 +311,11 @@ Thumbs.db
 
 # Local uv storage, if accidentally created inside the repository
 uv-data/
+# Robot Olympics generated simulation artifacts
+*.mjb
+projects/robot_olympics/*_results*/
+projects/robot_olympics/*_smoke_test*/
+projects/robot_olympics/*_screen*/
+projects/robot_olympics/*_sweep*/
+projects/robot_olympics/*_safe_best/
+projects/robot_olympics/three_metre_race_speed_first_v*/

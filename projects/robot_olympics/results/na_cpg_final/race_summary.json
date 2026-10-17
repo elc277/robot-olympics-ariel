@@ -1,0 +1,51 @@
+{
+  "status": "no_safe_finisher_at_current_time_limit",
+  "completed_curriculum": false,
+  "target_distance": 3.0,
+  "time_limits": [
+    50.0,
+    45.0,
+    38.0,
+    32.0,
+    27.0,
+    23.0,
+    20.0,
+    18.0,
+    16.0,
+    15.0
+  ],
+  "last_stage_index": 1,
+  "final_evaluation_time_limit": 45.0,
+  "final_evaluation": {
+    "score": 2.4414416559060546,
+    "forward_displacement": 2.714068062838118,
+    "sideways_displacement": -0.13312081453731456,
+    "horizontal_distance": 2.717330786080512,
+    "heading_change_radians": 0.1215753085434863,
+    "maximum_tilt_radians": 0.00576196960836315,
+    "minimum_body_height": 0.2896978004376523,
+    "self_collision_fraction": 0.0,
+    "walking_time": 45.0000000000127,
+    "fell": false,
+    "reached_target": false,
+    "completion_time": null,
+    "progress_windows": [
+      0.2664467364797624,
+      0.2842726146007675,
+      0.3103662319136614,
+      0.30918120634720647,
+      0.305395124717073,
+      0.31035627459565096,
+      0.3024332990277887,
+      0.31477493406841317,
+      0.31084164108779433
+    ],
+    "stalled_window_fraction": 0.0,
+    "backward_progress": 0.0
+  },
+  "final_average_forward_speed": 0.06031262361860783,
+  "final_completion_time": null,
+  "final_controller_is_strictly_safe": true,
+  "best_controller": "G:\\Vrije\\Masters in Artificial Intelligence\\Year 1\\Evolutionary Computing\\Research Assignment\\Project\\ariel\\projects\\robot_olympics\\three_metre_race_speed_first_v1\\best_race_controller.json",
+  "protected_initial_controller": "G:\\Vrije\\Masters in Artificial Intelligence\\Year 1\\Evolutionary Computing\\Research Assignment\\Project\\ariel\\projects\\robot_olympics\\three_metre_race_speed_first_v1\\protected_initial_controller.json"
+}
