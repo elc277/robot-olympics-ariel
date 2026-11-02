@@ -1,0 +1,7 @@
+noslew_free g0 best=5.088 t3=8.72 fw=5.23 clear=2.3 gap=-0.8 lane=1.77 sigma=0.141 wall=6
+noslew_free g10 best=6.493 t3=6.7 fw=7.04 clear=3.2 gap=-0.4 lane=3.32 sigma=0.132 wall=40
+noslew_free g20 best=7.133 t3=6.58 fw=7.25 clear=2.9 gap=-0.7 lane=1.69 sigma=0.127 wall=74
+noslew_free g30 best=7.324 t3=6.22 fw=7.35 clear=2.3 gap=-0.4 lane=1.35 sigma=0.121 wall=108
+noslew_free g40 best=7.427 t3=6.08 fw=7.60 clear=2.2 gap=-0.5 lane=1.87 sigma=0.113 wall=142
+noslew_free g50 best=7.639 t3=6.12 fw=7.75 clear=2.1 gap=-0.6 lane=1.65 sigma=0.096 wall=176
+noslew_free g54 best=7.639 t3=6.12 fw=7.75 clear=2.1 gap=-0.6 lane=1.65 sigma=0.100 wall=189

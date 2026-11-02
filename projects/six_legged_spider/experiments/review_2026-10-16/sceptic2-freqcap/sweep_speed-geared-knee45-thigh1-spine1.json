@@ -1,0 +1,326 @@
+[
+ {
+  "frequency": 1.0,
+  "mean_fitness": 8.567291455321515,
+  "terrains": {
+   "linoleum": {
+    "fitness": 9.424219023233595,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.12,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.2092573370128794,
+    "hip_speed_p90": 3.6412265789137974,
+    "hip_speed_max": 5.532921378582906
+   },
+   "carpet": {
+    "fitness": 8.168071647846222,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.12,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.1782594252099687,
+    "hip_speed_p90": 3.770488310977163,
+    "hip_speed_max": 5.440714827965642
+   },
+   "rugged_carpet": {
+    "fitness": 8.10958369488473,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.12,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.2090907833812663,
+    "hip_speed_p90": 3.7384333520272763,
+    "hip_speed_max": 5.63391614111079
+   }
+  }
+ },
+ {
+  "frequency": 1.5,
+  "mean_fitness": 11.97708095855983,
+  "terrains": {
+   "linoleum": {
+    "fitness": 12.36235524667409,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.21428571428571427,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.285208643793834,
+    "hip_speed_p90": 5.031936833635158,
+    "hip_speed_max": 6.146373891722381
+   },
+   "carpet": {
+    "fitness": 11.723686048099164,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.21142857142857144,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.2242956602513786,
+    "hip_speed_p90": 5.0391917366268455,
+    "hip_speed_max": 6.1944489545563295
+   },
+   "rugged_carpet": {
+    "fitness": 11.845201580906231,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.2057142857142857,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.257974119082396,
+    "hip_speed_p90": 5.075126535039252,
+    "hip_speed_max": 6.213243837472408
+   }
+  }
+ },
+ {
+  "frequency": 1.75,
+  "mean_fitness": 13.656601314716092,
+  "terrains": {
+   "linoleum": {
+    "fitness": 15.026371062743237,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.15,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.69220005572515,
+    "hip_speed_p90": 5.14988746996863,
+    "hip_speed_max": 6.2711513933601815
+   },
+   "carpet": {
+    "fitness": 12.316925039341825,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.3357142857142857,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.680718194657751,
+    "hip_speed_p90": 5.107338270774946,
+    "hip_speed_max": 5.778281986061362
+   },
+   "rugged_carpet": {
+    "fitness": 13.626507842063214,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.2,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.652129117597228,
+    "hip_speed_p90": 5.13413518743374,
+    "hip_speed_max": 6.075198226748265
+   }
+  }
+ },
+ {
+  "frequency": 2.0,
+  "mean_fitness": 15.33394507224813,
+  "terrains": {
+   "linoleum": {
+    "fitness": 16.6349809059668,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.6020602678624405,
+    "hip_speed_p90": 4.955040304149348,
+    "hip_speed_max": 5.976588795477725
+   },
+   "carpet": {
+    "fitness": 15.252490420113944,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.5420791397244344,
+    "hip_speed_p90": 4.935865682275239,
+    "hip_speed_max": 5.576587556821514
+   },
+   "rugged_carpet": {
+    "fitness": 14.114363890663645,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.002857142857142857,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.4971768218319,
+    "hip_speed_p90": 4.919382830736688,
+    "hip_speed_max": 5.7773194782112185
+   }
+  }
+ },
+ {
+  "frequency": 2.25,
+  "mean_fitness": 13.394531420316332,
+  "terrains": {
+   "linoleum": {
+    "fitness": 16.223171914948953,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.4059149609530976,
+    "hip_speed_p90": 4.8319822699144765,
+    "hip_speed_max": 5.744562247487887
+   },
+   "carpet": {
+    "fitness": 11.065324374230096,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.233874445738781,
+    "hip_speed_p90": 4.669785605288067,
+    "hip_speed_max": 5.400711334691113
+   },
+   "rugged_carpet": {
+    "fitness": 12.89509797176994,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.2186681652549938,
+    "hip_speed_p90": 4.650606336442491,
+    "hip_speed_max": 5.814694855429317
+   }
+  }
+ },
+ {
+  "frequency": 2.5,
+  "mean_fitness": 13.86209839419268,
+  "terrains": {
+   "linoleum": {
+    "fitness": 14.915593946300788,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.2412033586145803,
+    "hip_speed_p90": 4.730111740830973,
+    "hip_speed_max": 5.559692559534503
+   },
+   "carpet": {
+    "fitness": 13.373137851584472,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.0965579756862094,
+    "hip_speed_p90": 4.499140127252398,
+    "hip_speed_max": 5.239578911445384
+   },
+   "rugged_carpet": {
+    "fitness": 13.297563384692783,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 3.04124696607401,
+    "hip_speed_p90": 4.434344961019037,
+    "hip_speed_max": 5.39531359733621
+   }
+  }
+ },
+ {
+  "frequency": 3.0,
+  "mean_fitness": 10.99537949430992,
+  "terrains": {
+   "linoleum": {
+    "fitness": 12.63378308386802,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.841035622819285,
+    "hip_speed_p90": 4.356751260357054,
+    "hip_speed_max": 5.202524741120967
+   },
+   "carpet": {
+    "fitness": 9.582140076409678,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.7260992650763027,
+    "hip_speed_p90": 4.147180102839385,
+    "hip_speed_max": 4.857719917408687
+   },
+   "rugged_carpet": {
+    "fitness": 10.770215322652064,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.6498318018329354,
+    "hip_speed_p90": 4.043238115735031,
+    "hip_speed_max": 4.937223945851412
+   }
+  }
+ },
+ {
+  "frequency": 3.5,
+  "mean_fitness": 10.241719886858133,
+  "terrains": {
+   "linoleum": {
+    "fitness": 10.197519875717056,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.5943809032143763,
+    "hip_speed_p90": 4.041427453813006,
+    "hip_speed_max": 4.803596204664181
+   },
+   "carpet": {
+    "fitness": 10.268421918667539,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.4728696212060632,
+    "hip_speed_p90": 3.759771575014348,
+    "hip_speed_max": 4.517674474766871
+   },
+   "rugged_carpet": {
+    "fitness": 10.259217866189807,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.424233892863262,
+    "hip_speed_p90": 3.7135213773642057,
+    "hip_speed_max": 4.694208248091918
+   }
+  }
+ },
+ {
+  "frequency": 4.0,
+  "mean_fitness": 9.237220724919286,
+  "terrains": {
+   "linoleum": {
+    "fitness": 10.450971590035504,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.357002105559865,
+    "hip_speed_p90": 3.6032649436619706,
+    "hip_speed_max": 4.469158079244389
+   },
+   "carpet": {
+    "fitness": 7.989532825835141,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.0,
+    "hip_speed_mean": 2.2791030555363516,
+    "hip_speed_p90": 3.528217447467512,
+    "hip_speed_max": 4.3604995206255035
+   },
+   "rugged_carpet": {
+    "fitness": 9.271157758887213,
+    "distance": null,
+    "failed": null,
+    "legs_too_close": 0.0,
+    "body_too_low": 0.02142857142857143,
+    "hip_speed_mean": 2.1795746440449886,
+    "hip_speed_p90": 3.395735744832245,
+    "hip_speed_max": 4.286578901101597
+   }
+  }
+ }
+]

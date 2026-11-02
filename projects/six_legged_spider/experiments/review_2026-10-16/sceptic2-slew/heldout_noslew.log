@@ -1,0 +1,5 @@
+noslew 39 rollouts of 30.0 s
+linoleum       nominal 9.4 s  median 9.67 s  DNF 0  too_low 0 of 12  lowest 2.38 cm  |lat| 0.03 m  legs min -0.28 cm  failed 0  times [9.0, 9.0, 9.2, 9.3, 9.3, 9.6, 9.8, 9.8, 9.8, 9.8, 10.2, 10.5]
+carpet         nominal 10.0 s  median 10.26 s  DNF 0  too_low 0 of 12  lowest 2.48 cm  |lat| 0.03 m  legs min -0.10 cm  failed 0  times [9.7, 9.8, 9.8, 9.9, 10.0, 10.2, 10.3, 10.3, 10.4, 10.4, 11.1, 12.2]
+rugged_carpet  nominal 10.68 s  median 10.88 s  DNF 0  too_low 1 of 12  lowest 1.92 cm  |lat| 0.05 m  legs min -0.25 cm  failed 0  times [10.0, 10.1, 10.2, 10.6, 10.8, 10.9, 10.9, 11.0, 11.4, 11.7, 12.0, 12.2]
+TOTAL too_low 1 of 36, lowest 1.92 cm, legs min -0.28 cm, DNF 0

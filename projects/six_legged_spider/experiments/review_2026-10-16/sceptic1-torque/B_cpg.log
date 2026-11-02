@@ -1,0 +1,98 @@
+flat {"fitness15": 4.36, "forward15": 4.368, "t3m": 10.52, "knee_all": {"50": 0.435, "90": 1.401, "99": 1.533}, "knee_in_contact": {"50": 0.903, "90": 1.481, "99": 1.559}, "knee_frac_over_stall": 0.1436, "knee_in_contact_frac_over_stall": 0.271, "knee_frac_over_0.9stall": 0.166, "hip_all": {"50": 0.123, "90": 0.534, "99": 0.899}, "hip_frac_over_stall": 0.0, "knee_standing_0to1s_p50": 0.359, "knee_standing_0to1s_max": 1.694, "stance_fraction": 0.53, "knee_angle_p50_in_contact_rad": 0.178, "knee_lever_at_10s": {"L1": {"knee_lever_m": 0.0635, "hip_to_foot_horiz_m": 0.3895, "knee_axis_z": 0.704, "foot_z": 0.0905}, "L2": {"knee_lever_m": 0.063, "hip_to_foot_horiz_m": 0.3888, "knee_axis_z": 0.702, "foot_z": 0.0741}, "L3": {"knee_lever_m": 0.064, "hip_to_foot_horiz_m": 0.39, "knee_axis_z": 0.703, "foot_z": 0.087}, "R1": {"knee_lever_m": 0.0623, "hip_to_foot_horiz_m": 0.3878, "knee_axis_z": 0.703, "foot_z": 0.0753}, "R2": {"knee_lever_m": 0.064, "hip_to_foot_horiz_m": 0.3899, "knee_axis_z": 0.702, "foot_z": 0.089}, "R3": {"knee_lever_m": 0.0616, "hip_to_foot_horiz_m": 0.387, "knee_axis_z": 0.704, "foot_z": 0.0769}}, "min_clear_cm": 2.1, "min_gap_cm": 1.62}
+payload flat {"0.0": {"t3m": 10.52, "forward30": 8.851, "failed": false}, "0.25": {"t3m": 10.8, "forward30": 8.595, "failed": false}, "0.5": {"t3m": 11.3, "forward30": 8.259, "failed": false}}
+{
+ "mass": {
+  "total_robot_kg": 3.76,
+  "subtreemass_core": 3.76,
+  "groups": {
+   "brick": 1.32,
+   "core": 1.0,
+   "hinge_body": 0.72,
+   "stator": 0.24,
+   "rotor": 0.48
+  },
+  "n_bodies": {
+   "hinge_body": 12,
+   "stator": 12,
+   "rotor": 12
+  },
+  "sample_L1": [
+   [
+    "robot1_L1_hip_hinge",
+    0.06
+   ],
+   [
+    "robot1_L1_hip_stator",
+    0.02
+   ],
+   [
+    "robot1_L1_hip_rotor",
+    0.04
+   ],
+   [
+    "robot1_L1_up0_brick",
+    0.055
+   ],
+   [
+    "robot1_L1_up1_brick",
+    0.055
+   ],
+   [
+    "robot1_L1_knee_hinge",
+    0.06
+   ],
+   [
+    "robot1_L1_knee_stator",
+    0.02
+   ],
+   [
+    "robot1_L1_knee_rotor",
+    0.04
+   ],
+   [
+    "robot1_L1_low0_brick",
+    0.055
+   ]
+  ]
+ },
+ "knee_lever_rest": {
+  "L1": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "L2": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "L3": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R1": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R2": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R3": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  }
+ },
+ "static_knee_torque_3legs_rest_lever": 0.783,
+ "static_knee_torque_6legs_rest_lever": 0.392
+}

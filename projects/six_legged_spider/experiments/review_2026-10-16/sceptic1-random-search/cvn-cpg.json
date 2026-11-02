@@ -1,0 +1,45 @@
+{
+ "run": "cvn-cpg",
+ "controller": "oscillator",
+ "genes": 19,
+ "floors": [
+  "linoleum",
+  "carpet",
+  "rugged_carpet"
+ ],
+ "rollouts": 2703,
+ "wall_s": 403.03597949999994,
+ "workers": 2,
+ "prior_fitness": 0.4879439774491295,
+ "prior_per_floor": {
+  "linoleum": 0.6142468454191746,
+  "carpet": 0.48147374819909666,
+  "rugged_carpet": 0.36811133872911733
+ },
+ "uniform": {
+  "n": 600,
+  "best": 0.7338042047461807,
+  "p99": 0.08323832680330687,
+  "p90": -2.384516978410276,
+  "median": -8.012067570369698,
+  "frac_pos": 0.02,
+  "frac_gt1": 0.0,
+  "frac_gt2": 0.0
+ },
+ "uniform_best_per_floor": {
+  "linoleum": 1.1395116825919964,
+  "carpet": 0.5688854162524806,
+  "rugged_carpet": 0.49301551539406524
+ },
+ "around_prior_sigma": 0.25,
+ "around_prior": {
+  "n": 300,
+  "best": 0.7495347136919674,
+  "p99": 0.5645704483718632,
+  "p90": 0.20814855846043975,
+  "median": -2.3121775885929194,
+  "frac_pos": 0.21,
+  "frac_gt1": 0.0,
+  "frac_gt2": 0.0
+ }
+}

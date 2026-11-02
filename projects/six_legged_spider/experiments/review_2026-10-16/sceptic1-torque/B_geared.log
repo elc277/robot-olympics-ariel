@@ -1,0 +1,99 @@
+linoleum {"fitness15": 16.974, "forward15": 17.016, "t3m": 3.06, "knee_all": {"50": 0.212, "90": 1.02, "99": 1.315}, "knee_in_contact": {"50": 0.918, "90": 1.234, "99": 1.318}, "knee_frac_over_stall": 0.0, "knee_in_contact_frac_over_stall": 0.0, "knee_frac_over_0.9stall": 0.0551, "hip_all": {"50": 0.621, "90": 1.32, "99": 1.32}, "hip_frac_over_stall": 0.0, "knee_standing_0to1s_p50": 0.535, "knee_standing_0to1s_max": 1.32, "stance_fraction": 0.378, "knee_angle_p50_in_contact_rad": 0.704, "knee_lever_at_10s": {"L1": {"knee_lever_m": 0.0519, "hip_to_foot_horiz_m": 0.3751, "knee_axis_z": 0.704, "foot_z": 0.1626}, "L2": {"knee_lever_m": 0.0504, "hip_to_foot_horiz_m": 0.3734, "knee_axis_z": 0.71, "foot_z": 0.0864}, "L3": {"knee_lever_m": 0.0487, "hip_to_foot_horiz_m": 0.3709, "knee_axis_z": 0.707, "foot_z": 0.0831}, "R1": {"knee_lever_m": 0.0535, "hip_to_foot_horiz_m": 0.3775, "knee_axis_z": 0.708, "foot_z": 0.0838}, "R2": {"knee_lever_m": 0.061, "hip_to_foot_horiz_m": 0.3871, "knee_axis_z": 0.71, "foot_z": 0.0999}, "R3": {"knee_lever_m": 0.0549, "hip_to_foot_horiz_m": 0.3786, "knee_axis_z": 0.702, "foot_z": 0.0844}}, "min_clear_cm": 5.27, "min_gap_cm": 1.85}
+flat {"fitness15": 15.478, "forward15": 15.939, "t3m": 3.2, "knee_all": {"50": 0.268, "90": 1.145, "99": 1.32}, "knee_in_contact": {"50": 0.972, "90": 1.32, "99": 1.32}, "knee_frac_over_stall": 0.0, "knee_in_contact_frac_over_stall": 0.0, "knee_frac_over_0.9stall": 0.0878, "hip_all": {"50": 0.644, "90": 1.32, "99": 1.32}, "hip_frac_over_stall": 0.0, "knee_standing_0to1s_p50": 0.698, "knee_standing_0to1s_max": 1.32, "stance_fraction": 0.414, "knee_angle_p50_in_contact_rad": 0.645, "knee_lever_at_10s": {"L1": {"knee_lever_m": 0.052, "hip_to_foot_horiz_m": 0.3752, "knee_axis_z": 0.704, "foot_z": 0.1586}, "L2": {"knee_lever_m": 0.0521, "hip_to_foot_horiz_m": 0.3754, "knee_axis_z": 0.708, "foot_z": 0.0857}, "L3": {"knee_lever_m": 0.0495, "hip_to_foot_horiz_m": 0.3718, "knee_axis_z": 0.706, "foot_z": 0.0817}, "R1": {"knee_lever_m": 0.0536, "hip_to_foot_horiz_m": 0.3774, "knee_axis_z": 0.707, "foot_z": 0.0829}, "R2": {"knee_lever_m": 0.0613, "hip_to_foot_horiz_m": 0.3872, "knee_axis_z": 0.708, "foot_z": 0.1001}, "R3": {"knee_lever_m": 0.0546, "hip_to_foot_horiz_m": 0.3784, "knee_axis_z": 0.704, "foot_z": 0.0849}}, "min_clear_cm": 5.11, "min_gap_cm": 2.01}
+payload linoleum {"0.0": {"t3m": 3.06, "forward30": 34.607, "failed": false}, "0.25": {"t3m": 3.1, "forward30": 34.202, "failed": false}, "0.5": {"t3m": 3.16, "forward30": 30.69, "failed": false}}
+{
+ "mass": {
+  "total_robot_kg": 3.76,
+  "subtreemass_core": 3.76,
+  "groups": {
+   "brick": 1.32,
+   "core": 1.0,
+   "hinge_body": 0.72,
+   "stator": 0.24,
+   "rotor": 0.48
+  },
+  "n_bodies": {
+   "hinge_body": 12,
+   "stator": 12,
+   "rotor": 12
+  },
+  "sample_L1": [
+   [
+    "robot1_L1_hip_hinge",
+    0.06
+   ],
+   [
+    "robot1_L1_hip_stator",
+    0.02
+   ],
+   [
+    "robot1_L1_hip_rotor",
+    0.04
+   ],
+   [
+    "robot1_L1_up0_brick",
+    0.055
+   ],
+   [
+    "robot1_L1_up1_brick",
+    0.055
+   ],
+   [
+    "robot1_L1_knee_hinge",
+    0.06
+   ],
+   [
+    "robot1_L1_knee_stator",
+    0.02
+   ],
+   [
+    "robot1_L1_knee_rotor",
+    0.04
+   ],
+   [
+    "robot1_L1_low0_brick",
+    0.055
+   ]
+  ]
+ },
+ "knee_lever_rest": {
+  "L1": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "L2": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "L3": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R1": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R2": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  },
+  "R3": {
+   "knee_lever_m": 0.0637,
+   "hip_to_foot_horiz_m": 0.39,
+   "knee_axis_z": 0.707,
+   "foot_z": 0.0807
+  }
+ },
+ "static_knee_torque_3legs_rest_lever": 0.783,
+ "static_knee_torque_6legs_rest_lever": 0.392
+}

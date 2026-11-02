@@ -1,0 +1,107 @@
+{
+ "speed-geared-knee45-spine1": {
+  "datasheet_as_is": {
+   "linoleum": 3.9,
+   "carpet": 4.46,
+   "rugged_carpet": 4.3,
+   "min_leg_gap_cm": 2.34,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.9
+  },
+  "datasheet_fixed": {
+   "linoleum": 3.44,
+   "carpet": 3.88,
+   "rugged_carpet": 3.94,
+   "min_leg_gap_cm": -0.07,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.8
+  },
+  "geared": {
+   "linoleum": 3.9,
+   "carpet": 4.46,
+   "rugged_carpet": 4.3,
+   "min_leg_gap_cm": 2.34,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.8
+  }
+ },
+ "speed-geared-thigh1-spine2": {
+  "datasheet_as_is": {
+   "linoleum": 3.14,
+   "carpet": 3.6,
+   "rugged_carpet": 3.66,
+   "min_leg_gap_cm": 1.24,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.9
+  },
+  "datasheet_fixed": {
+   "linoleum": 2.84,
+   "carpet": 3.18,
+   "rugged_carpet": 3.36,
+   "min_leg_gap_cm": -1.56,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.9
+  },
+  "geared": {
+   "linoleum": 3.14,
+   "carpet": 3.6,
+   "rugged_carpet": 3.66,
+   "min_leg_gap_cm": 1.24,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 2.0
+  }
+ },
+ "speed-geared-knee45-thigh1-spine1": {
+  "datasheet_as_is": {
+   "linoleum": 3.02,
+   "carpet": 3.26,
+   "rugged_carpet": 3.3,
+   "min_leg_gap_cm": 1.29,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.6
+  },
+  "datasheet_fixed": {
+   "linoleum": 2.78,
+   "carpet": 3.04,
+   "rugged_carpet": 3.02,
+   "min_leg_gap_cm": -1.83,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.6
+  },
+  "geared": {
+   "linoleum": 3.02,
+   "carpet": 3.26,
+   "rugged_carpet": 3.3,
+   "min_leg_gap_cm": 1.29,
+   "min_clear_cm": 0.0,
+   "failed": [
+    "rugged_carpet"
+   ],
+   "secs": 1.6
+  }
+ }
+}

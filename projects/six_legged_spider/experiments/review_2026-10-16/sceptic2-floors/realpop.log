@@ -1,0 +1,46 @@
+-- race24-cpg generation 15: sigma 0.230, champion so far +1.882, 24 genomes, pop mean -0.024 std 2.074, 4 with mean<0, re-eval vs stored max|diff| 0.0000
+     flat           vs mean4 +0.95  top12 overlap 11/12  argmax-in-top3 1  floor std 2.354
+     linoleum       vs mean4 +0.84  top12 overlap 10/12  argmax-in-top3 1  floor std 1.815
+     carpet         vs mean4 +0.97  top12 overlap 12/12  argmax-in-top3 1  floor std 2.219
+     rugged_carpet  vs mean4 +0.77  top12 overlap 10/12  argmax-in-top3 0  floor std 2.078
+     subset linole+rugged          vs mean4 +0.83 | vs COMPLEMENT flat+carpet    +0.69 | top12 w/ mean4 10/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.97 | vs COMPLEMENT carpet+rugged  +0.84 | top12 w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.98 | vs COMPLEMENT rugged         +0.68 | top12 w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.91 | vs COMPLEMENT flat           +0.80 | top12 w/ mean4 10/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+-- race24-cpg generation 35: sigma 0.173, champion so far +3.602, 24 genomes, pop mean +1.419 std 1.712, 5 with mean<0, re-eval vs stored max|diff| 0.0000
+     flat           vs mean4 +0.96  top12 overlap 11/12  argmax-in-top3 1  floor std 2.427
+     linoleum       vs mean4 +0.74  top12 overlap 10/12  argmax-in-top3 1  floor std 1.828
+     carpet         vs mean4 +0.87  top12 overlap 10/12  argmax-in-top3 1  floor std 1.662
+     rugged_carpet  vs mean4 +0.88  top12 overlap 10/12  argmax-in-top3 1  floor std 1.617
+     subset linole+rugged          vs mean4 +0.95 | vs COMPLEMENT flat+carpet    +0.84 | top12 w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.95 | vs COMPLEMENT carpet+rugged  +0.82 | top12 w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.96 | vs COMPLEMENT rugged         +0.77 | top12 w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.98 | vs COMPLEMENT flat           +0.91 | top12 w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+-- race24-cpg generation 60: sigma 0.070, champion so far +4.177, 24 genomes, pop mean +3.906 std 0.124, 0 with mean<0, re-eval vs stored max|diff| 0.0000
+     flat           vs mean4 +0.79  top12 overlap 10/12  argmax-in-top3 0  floor std 0.183
+     linoleum       vs mean4 +0.61  top12 overlap 9/12  argmax-in-top3 1  floor std 0.190
+     carpet         vs mean4 +0.48  top12 overlap 7/12  argmax-in-top3 0  floor std 0.134
+     rugged_carpet  vs mean4 +0.60  top12 overlap 9/12  argmax-in-top3 1  floor std 0.279
+     subset linole+rugged          vs mean4 +0.77 | vs COMPLEMENT flat+carpet    +0.25 | top12 w/ mean4 10/12, w/ complement 7/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.79 | vs COMPLEMENT carpet+rugged  +0.37 | top12 w/ mean4 10/12, w/ complement 8/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.86 | vs COMPLEMENT rugged         +0.23 | top12 w/ mean4 10/12, w/ complement 8/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.92 | vs COMPLEMENT flat           +0.55 | top12 w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+-- fast-l generation 10: sigma 0.086, champion so far +4.121, 24 genomes, pop mean +2.449 std 1.929, 2 with mean<0, re-eval vs stored max|diff| 0.0000
+     linoleum       vs mean4 +0.94  top12 overlap 11/12  argmax-in-top3 1  floor std 1.804
+     carpet         vs mean4 +0.83  top12 overlap 9/12  argmax-in-top3 1  floor std 1.945
+     rugged_carpet  vs mean4 +0.89  top12 overlap 10/12  argmax-in-top3 1  floor std 1.652
+     flat           vs mean4 +0.93  top12 overlap 10/12  argmax-in-top3 1  floor std 2.551
+     subset linole+rugged          vs mean4 +0.99 | vs COMPLEMENT carpet+flat    +0.92 | top12 w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.98 | vs COMPLEMENT carpet+rugged  +0.91 | top12 w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.98 | vs COMPLEMENT rugged         +0.83 | top12 w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.99 | vs COMPLEMENT flat           +0.89 | top12 w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+-- fast-l generation 40: sigma 0.051, champion so far +4.222, 24 genomes, pop mean +3.957 std 0.175, 0 with mean<0, re-eval vs stored max|diff| 0.0000
+     linoleum       vs mean4 +0.83  top12 overlap 9/12  argmax-in-top3 1  floor std 0.226
+     carpet         vs mean4 +0.81  top12 overlap 9/12  argmax-in-top3 1  floor std 0.220
+     rugged_carpet  vs mean4 +0.29  top12 overlap 7/12  argmax-in-top3 0  floor std 0.252
+     flat           vs mean4 +0.89  top12 overlap 10/12  argmax-in-top3 1  floor std 0.244
+     subset linole+rugged          vs mean4 +0.87 | vs COMPLEMENT carpet+flat    +0.68 | top12 w/ mean4 10/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.89 | vs COMPLEMENT carpet+rugged  +0.53 | top12 w/ mean4 9/12, w/ complement 8/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.94 | vs COMPLEMENT rugged         +0.02 | top12 w/ mean4 11/12, w/ complement 7/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.97 | vs COMPLEMENT flat           +0.80 | top12 w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+done

@@ -1,0 +1,3 @@
+time to cover 3 m (DNF: not within 30 s); * = body came closer to the floor than the run's required clearance; ! = neighbouring legs touched or came closer than the run's required gap; calibration: /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-servo-family/geared_speed35.json
+run                                          flat        linoleum          carpet   rugged_carpet   setup
+speed-geared-knee45-thigh2-spine2         8.1 s*          4.8 s*          6.4 s*          6.1 s*    legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, oscillator/bilateral, calibrated (experiments/geared_servo.json)

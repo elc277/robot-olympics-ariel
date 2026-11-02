@@ -1,0 +1,30 @@
+now 15 s tripod rollout: plane 230.9 ms, course 351.5 ms (1.522 x), build 46.7 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+before 15 s tripod rollout: plane 267.1 ms, course 328.0 ms (1.228 x), build 43.2 ms
+now 15 s tripod rollout: plane 281.9 ms, course 336.1 ms (1.192 x), build 42.1 ms
+before 15 s tripod rollout: plane 263.6 ms, course 339.1 ms (1.286 x), build 44.0 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+now 15 s tripod rollout: plane 262.6 ms, course 345.1 ms (1.314 x), build 38.0 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+before 15 s tripod rollout: plane 268.7 ms, course 349.6 ms (1.301 x), build 35.8 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+now 15 s tripod rollout: plane 273.6 ms, course 303.8 ms (1.110 x), build 41.3 ms
+before 15 s tripod rollout: plane 284.0 ms, course 243.9 ms (0.859 x), build 39.8 ms
+now 15 s tripod rollout: plane 285.0 ms, course 331.9 ms (1.164 x), build 44.2 ms
+before 15 s tripod rollout: plane 262.9 ms, course 345.6 ms (1.315 x), build 44.6 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+now 15 s tripod rollout: plane 280.9 ms, course 332.2 ms (1.182 x), build 39.2 ms
+before 15 s tripod rollout: plane 285.8 ms, course 335.6 ms (1.174 x), build 35.1 ms
+now 15 s tripod rollout: plane 251.2 ms, course 329.5 ms (1.312 x), build 36.9 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+before 15 s tripod rollout: plane 277.8 ms, course 327.8 ms (1.180 x), build 40.2 ms
+now 15 s tripod rollout: plane 230.0 ms, course 351.8 ms (1.529 x), build 36.6 ms
+        print(f"
+15 s tripod rollout: plane {plane_time * 1000:.1f} ms, course "
+before 15 s tripod rollout: plane 269.1 ms, course 331.9 ms (1.233 x), build 44.0 ms

@@ -1,0 +1,39 @@
+[evolve_cap] frequency range patched to (0.2, 4.0, 0.8)
+Branching from /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-freqcap/parent-cap4 (champion, training fitness +15.696); changed: evolution.generations, evolution.sigma0, evolution.workers
+Evolving 19 genes | pop 24 x 30 generations | 3 rollout(s) of 15 s per genome | 1 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-freqcap/runs/cap4-branch-geared-k45t1s1
+gen     0  best +14.017  mean +9.790  champion +14.017  sigma 0.100  restart 0 pop 24  [23 s]  * new champion
+gen     1  best +13.944  mean +9.673  champion +14.017  sigma 0.097  restart 0 pop 24  [46 s]
+gen     2  best +13.778  mean +11.220  champion +14.017  sigma 0.094  restart 0 pop 24  [67 s]
+gen     3  best +13.594  mean +10.538  champion +14.017  sigma 0.091  restart 0 pop 24  [85 s]
+gen     4  best +13.775  mean +11.278  champion +14.017  sigma 0.087  restart 0 pop 24  [104 s]
+gen     5  best +14.167  mean +11.891  champion +14.167  sigma 0.082  restart 0 pop 24  [124 s]  * new champion
+gen     6  best +14.963  mean +12.090  champion +14.963  sigma 0.078  restart 0 pop 24  [144 s]  * new champion
+gen     7  best +14.186  mean +11.645  champion +14.963  sigma 0.078  restart 0 pop 24  [165 s]
+gen     8  best +14.633  mean +11.708  champion +14.963  sigma 0.076  restart 0 pop 24  [188 s]
+gen     9  best +15.004  mean +13.318  champion +15.004  sigma 0.073  restart 0 pop 24  [210 s]  * new champion
+gen    10  best +14.443  mean +12.466  champion +15.004  sigma 0.068  restart 0 pop 24  [232 s]
+gen    11  best +14.691  mean +12.926  champion +15.004  sigma 0.067  restart 0 pop 24  [254 s]
+gen    12  best +14.558  mean +12.342  champion +15.004  sigma 0.068  restart 0 pop 24  [276 s]
+gen    13  best +14.494  mean +12.893  champion +15.004  sigma 0.067  restart 0 pop 24  [298 s]
+gen    14  best +14.483  mean +12.317  champion +15.004  sigma 0.064  restart 0 pop 24  [321 s]
+gen    15  best +15.161  mean +13.602  champion +15.161  sigma 0.061  restart 0 pop 24  [345 s]  * new champion
+gen    16  best +14.772  mean +12.715  champion +15.161  sigma 0.058  restart 0 pop 24  [367 s]
+gen    17  best +14.853  mean +13.334  champion +15.161  sigma 0.057  restart 0 pop 24  [390 s]
+gen    18  best +15.027  mean +12.611  champion +15.161  sigma 0.056  restart 0 pop 24  [414 s]
+gen    19  best +15.338  mean +13.837  champion +15.338  sigma 0.055  restart 0 pop 24  [440 s]  * new champion
+gen    20  best +15.013  mean +13.070  champion +15.338  sigma 0.053  restart 0 pop 24  [465 s]
+gen    21  best +15.151  mean +14.041  champion +15.338  sigma 0.052  restart 0 pop 24  [491 s]
+gen    22  best +15.033  mean +13.970  champion +15.338  sigma 0.052  restart 0 pop 24  [516 s]
+gen    23  best +15.268  mean +13.265  champion +15.338  sigma 0.051  restart 0 pop 24  [543 s]
+gen    24  best +15.052  mean +13.554  champion +15.338  sigma 0.048  restart 0 pop 24  [568 s]
+gen    25  best +15.540  mean +13.577  champion +15.540  sigma 0.046  restart 0 pop 24  [594 s]  * new champion
+gen    26  best +15.247  mean +14.336  champion +15.540  sigma 0.043  restart 0 pop 24  [620 s]
+gen    27  best +15.397  mean +14.197  champion +15.540  sigma 0.042  restart 0 pop 24  [646 s]
+gen    28  best +15.408  mean +14.159  champion +15.540  sigma 0.042  restart 0 pop 24  [671 s]
+gen    29  best +15.407  mean +14.329  champion +15.540  sigma 0.041  restart 0 pop 24  [696 s]
+
+Champion (best_ever): fitness +15.540
+          linoleum: forward +16.566 m in 15.0 s (110.4 cm/s), lateral +0.190 m, yaw +3.8 deg, body >= 4.1 cm above the floor, legs >= 2.4 cm apart
+            carpet: forward +15.558 m in 15.0 s (103.7 cm/s), lateral +1.034 m, yaw +5.5 deg, body >= 4.5 cm above the floor, legs >= 2.4 cm apart
+     rugged_carpet: forward +15.199 m in 15.0 s (101.3 cm/s), lateral -0.101 m, yaw -2.7 deg, body >= 3.5 cm above the floor, legs >= 1.6 cm apart
+Saved to /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-freqcap/runs/cap4-branch-geared-k45t1s1/best.json

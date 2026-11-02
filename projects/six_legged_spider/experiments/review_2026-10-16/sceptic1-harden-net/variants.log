@@ -1,0 +1,4 @@
+asis         too_low 19/36  lowest 1.1 cm  legs min -0.6 cm  legs<1cm 35/36  DNF 0  t3m median 9.31 s  |lat| mean 0.051  per floor median lino 8.6 carp 9.3 rugg 9.7
+phase0       too_low 20/36  lowest 1.4 cm  legs min -0.4 cm  legs<1cm 19/36  DNF 0  t3m median 9.11 s  |lat| mean 0.024  per floor median lino 8.4 carp 9.2 rugg 9.5
+imu_zero     too_low 13/36  lowest 1.3 cm  legs min -0.7 cm  legs<1cm 36/36  DNF 0  t3m median 9.40 s  |lat| mean 0.514  per floor median lino 8.7 carp 9.4 rugg 9.7
+imu_noise05  too_low 23/36  lowest 1.2 cm  legs min -0.7 cm  legs<1cm 36/36  DNF 0  t3m median 9.33 s  |lat| mean 0.050  per floor median lino 8.6 carp 9.3 rugg 9.7

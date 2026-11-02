@@ -1,0 +1,22 @@
+Branching from runs/race-cpg-24-forever (champion, validated fitness +14.012); changed: evolution.generations, spec.sim.leg_gap_from_start, spec.sim.rules_penalty, spec.sim.rules_until_m
+Evolving 19 genes | pop 24 x 1 generations | 4 rollout(s) of 15 s per genome (+13 per champion check) | 4 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/finish/dry/race-clean-cpg-24
+Course bands of 'race' (slot 0 keeps bumpmat, the others shuffled): bumpmat friction 0.45-1; cardboard friction 0.25-0.5; turf friction 0.25-0.6, height 0.006-0.014 m. All sections: torsional 0.005-0.03.
+Note: the ramp of 'race' is tied to its 'turf' section (foot 0 m into it, under every drawn section order): the ramp_at band 1-2 m is drawn into every scenario and ignored.
+Note: 0 of 13 validation scenarios of 'race' start on the slope: the ramp's foot is nearer than 0.52 m to the start line, under the robot's front, so it drops onto the ramp at t = 0 (surface_design.md 3.3).
+gen     0  best +5.434  mean -3.605  champion +5.632  sigma 0.100  restart 0 pop 24  [24 s]  * new champion
+
+Champion (cma_mean): fitness +6.944
+            race#0: forward +15.663 m in 15.0 s (104.4 cm/s), lateral -0.017 m, yaw -2.7 deg, up to 3 m: body >= 0.7 cm (too low 12.3%), legs >= -0.5 cm apart (too close 1.7%); whole rollout: body >= 0.7 cm, legs >= -0.5 cm
+            race#1: forward +16.456 m in 15.0 s (109.7 cm/s), lateral +0.158 m, yaw -0.4 deg, up to 3 m: body >= 0.1 cm (too low 24.2%), legs >= -0.9 cm apart (too close 7.9%); whole rollout: body >= 0.1 cm, legs >= -0.9 cm
+            race#2: forward +15.745 m in 15.0 s (105.0 cm/s), lateral -0.073 m, yaw +5.5 deg, up to 3 m: body >= 0.5 cm (too low 22.4%), legs >= -1.0 cm apart (too close 3.8%); whole rollout: body >= 0.5 cm, legs >= -1.0 cm
+            race#3: forward +15.489 m in 15.0 s (103.3 cm/s), lateral -0.159 m, yaw +2.4 deg, up to 3 m: body >= 0.6 cm (too low 20.3%), legs >= -0.7 cm apart (too close 1.6%); whole rollout: body >= 0.6 cm, legs >= -0.7 cm
+            race#4: forward +15.890 m in 15.0 s (105.9 cm/s), lateral -0.205 m, yaw +4.3 deg, up to 3 m: body >= 0.1 cm (too low 16.4%), legs >= -1.0 cm apart (too close 6.6%); whole rollout: body >= 0.1 cm, legs >= -1.0 cm
+            race#5: forward +16.356 m in 15.0 s (109.0 cm/s), lateral +0.018 m, yaw +2.0 deg, up to 3 m: body >= 1.7 cm (too low 1.3%), legs >= -0.8 cm apart (too close 4.2%); whole rollout: body >= 1.7 cm, legs >= -0.8 cm
+            race#6: forward +15.666 m in 15.0 s (104.4 cm/s), lateral +1.002 m, yaw -5.1 deg, up to 3 m: body >= 1.0 cm (too low 10.9%), legs >= -1.2 cm apart (too close 8.7%); whole rollout: body >= 1.0 cm, legs >= -1.2 cm
+            race#7: forward +16.798 m in 15.0 s (112.0 cm/s), lateral -0.098 m, yaw +1.0 deg, up to 3 m: body >= 2.3 cm, legs >= -0.6 cm apart (too close 7.6%); whole rollout: body >= 2.3 cm, legs >= -0.6 cm
+            race#8: forward +13.758 m in 15.0 s (91.7 cm/s), lateral +0.214 m, yaw -1.7 deg, up to 3 m: body >= 0.0 cm (too low 24.1%), legs >= -0.0 cm apart (too close 1.4%); whole rollout: body >= 0.0 cm, legs >= -0.0 cm
+            race#9: forward +13.726 m in 15.0 s (91.5 cm/s), lateral -0.381 m, yaw -2.2 deg, up to 3 m: body >= -0.1 cm (too low 37.7%), legs >= -0.6 cm apart (too close 3.2%); whole rollout: body >= -0.1 cm, legs >= -0.6 cm
+           race#10: forward +16.415 m in 15.0 s (109.4 cm/s), lateral +0.105 m, yaw -1.2 deg, up to 3 m: body >= 0.8 cm (too low 13.1%), legs >= -0.4 cm apart (too close 7.6%); whole rollout: body >= 0.8 cm, legs >= -0.4 cm
+           race#11: forward +14.479 m in 15.0 s (96.5 cm/s), lateral +0.096 m, yaw +0.9 deg, up to 3 m: body >= 0.1 cm (too low 25.0%), legs >= -0.0 cm apart (too close 2.0%); whole rollout: body >= 0.1 cm, legs >= -0.0 cm
+           race#12: forward +14.756 m in 15.0 s (98.4 cm/s), lateral -0.197 m, yaw -1.8 deg, up to 3 m: body >= -0.1 cm (too low 23.7%), legs >= -0.9 cm apart (too close 9.7%); whole rollout: body >= -0.1 cm, legs >= -0.9 cm
+Saved to /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/finish/dry/race-clean-cpg-24/best.json

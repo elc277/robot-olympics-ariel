@@ -1,0 +1,7 @@
+time to cover 3 m (DNF: not within 30 s); * = body came closer to the floor than the run's required clearance; ! = neighbouring legs touched or came closer than the run's required gap
+run                            race   setup
+lab-legs-forever           12.4 s!    legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, neural-legs/none
+lab-fl-forever             22.3 s     legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, oscillator/bilateral
+lab-cpg-forever               DNF*    legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, oscillator/bilateral
+lab-contact-forever           DNF     legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, neural-legs-contact/none
+course-legs                11.4 s*!   legs 2+1 bricks, knee 45 deg, spine +2, foot x1, clearance 2 cm, legs 1 cm apart, neural-legs/none

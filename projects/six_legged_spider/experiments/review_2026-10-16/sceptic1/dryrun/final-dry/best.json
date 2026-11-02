@@ -1,0 +1,321 @@
+{
+  "fitness": 7.047227956156911,
+  "source": "best_ever",
+  "candidate_fitness": {
+    "best_ever": 7.047227956156911,
+    "final_generation_best": 7.047227956156911,
+    "cma_mean": 2.260770027947359,
+    "running_champion": 7.047227956156911
+  },
+  "best_training_fitness": 7.047227956156911,
+  "best_training_generation": 1,
+  "validation_frictions": [],
+  "validation_scenarios": [],
+  "genome": [
+    0.3004143340936806,
+    -0.04755541068066174,
+    0.3698520369797691,
+    0.11063828790312072,
+    0.20246461816617953,
+    -0.3332151012244712,
+    0.21126751149784373,
+    -0.12931645965971933,
+    -0.45615978372072863,
+    -0.5601732958818909,
+    -0.012120494237305886,
+    0.28062240668311317,
+    0.09266894214529448,
+    0.1961365674152673,
+    -0.2601094844055364,
+    -0.5246052500734849,
+    -0.041537701597621546,
+    0.021776028650987878,
+    -0.09234396694499941
+  ],
+  "gene_names": [
+    "frequency",
+    "duty",
+    "phase_row2",
+    "phase_row3",
+    "knee_lag_row1",
+    "knee_lag_row2",
+    "knee_lag_row3",
+    "hip_amp_row1",
+    "hip_amp_row2",
+    "hip_amp_row3",
+    "knee_amp_row1",
+    "knee_amp_row2",
+    "knee_amp_row3",
+    "hip_offset_row1",
+    "hip_offset_row2",
+    "hip_offset_row3",
+    "knee_offset_row1",
+    "knee_offset_row2",
+    "knee_offset_row3"
+  ],
+  "gait": {
+    "frequency_hz": 1.3703729006843126,
+    "duty": 0.5643000325968511,
+    "legs": {
+      "L1": {
+        "leg_phase": 0.0,
+        "knee_lag": 3.7776540106325256,
+        "hip_amplitude": 0.5659443012211824,
+        "knee_amplitude": 0.7409096293220205,
+        "hip_offset": 0.1569092539322139,
+        "knee_offset": -0.6263293382634958
+      },
+      "L2": {
+        "leg_phase": 4.303517095880657,
+        "knee_lag": 2.094766539517815,
+        "hip_amplitude": 0.3534961405815264,
+        "knee_amplitude": 0.9604668050123348,
+        "hip_offset": -0.20808758752442913,
+        "knee_offset": -0.5639401047586747
+      },
+      "L3": {
+        "leg_phase": 0.3475804324821965,
+        "knee_lag": 3.8053091156536163,
+        "hip_amplitude": 0.2858873576767709,
+        "knee_amplitude": 0.8195017066089708,
+        "hip_offset": -0.4196842000587879,
+        "knee_offset": -0.6763937388258855
+      },
+      "R1": {
+        "leg_phase": 3.141592653589793,
+        "knee_lag": 3.7776540106325256,
+        "hip_amplitude": 0.5659443012211824,
+        "knee_amplitude": 0.7409096293220205,
+        "hip_offset": 0.1569092539322139,
+        "knee_offset": -0.6263293382634958
+      },
+      "R2": {
+        "leg_phase": 1.1619244422908634,
+        "knee_lag": 2.094766539517815,
+        "hip_amplitude": 0.3534961405815264,
+        "knee_amplitude": 0.9604668050123348,
+        "hip_offset": -0.20808758752442913,
+        "knee_offset": -0.5639401047586747
+      },
+      "R3": {
+        "leg_phase": 3.4891730860719896,
+        "knee_lag": 3.8053091156536163,
+        "hip_amplitude": 0.2858873576767709,
+        "knee_amplitude": 0.8195017066089708,
+        "hip_offset": -0.4196842000587879,
+        "knee_offset": -0.6763937388258855
+      }
+    }
+  },
+  "executed_command_range": {
+    "L1_hip": [
+      -0.45698757006149127,
+      0.7897195700733658
+    ],
+    "L1_knee": [
+      -1.367238144768818,
+      0.11449936564386543
+    ],
+    "L2_hip": [
+      -0.5451153346486395,
+      0.2670873621451764
+    ],
+    "L2_knee": [
+      -1.524406872045562,
+      0.34009846303796504
+    ],
+    "L3_hip": [
+      -0.7506441490849027,
+      -0.1193503270485668
+    ],
+    "L3_knee": [
+      -1.4957393347540378,
+      0.14310789973023363
+    ],
+    "R1_hip": [
+      -0.687131708912201,
+      1.0049510281232361
+    ],
+    "R1_knee": [
+      -1.36710464941256,
+      0.11457986161168832
+    ],
+    "R2_hip": [
+      -0.6918011181978609,
+      0.321853088490066
+    ],
+    "R2_knee": [
+      -1.5242099561204796,
+      0.3335297760922819
+    ],
+    "R3_hip": [
+      -0.848142269455797,
+      -0.005167809995698991
+    ],
+    "R3_knee": [
+      -1.495895025122746,
+      0.14280928231044
+    ]
+  },
+  "terrains": {
+    "flat": {
+      "duration": 15.000000000001679,
+      "forward": 6.998635198618541,
+      "lateral": 0.0732833713812489,
+      "yaw": -0.00840714684323629,
+      "mean_height": 0.17000912298952026,
+      "min_clearance": 0.04714180450043158,
+      "body_too_low": 0.0,
+      "upright": true,
+      "diverged": false,
+      "off_terrain": false,
+      "time_to_3m": 7.3,
+      "measured_from": 0.0,
+      "min_leg_gap": 0.00535453385399341,
+      "legs_too_close": 0.009333333333333334,
+      "fitness": 6.413645416892603,
+      "speed": 0.46657567990785054
+    },
+    "linoleum": {
+      "duration": 15.000000000001679,
+      "forward": 8.93720968036094,
+      "lateral": 0.02614248080973518,
+      "yaw": -0.050114753769198384,
+      "mean_height": 0.17326906867263817,
+      "min_clearance": 0.047184653828786775,
+      "body_too_low": 0.0,
+      "upright": true,
+      "diverged": false,
+      "off_terrain": false,
+      "time_to_3m": 5.5200000000000005,
+      "measured_from": 0.0,
+      "min_leg_gap": 0.046551888005265475,
+      "legs_too_close": 0.0,
+      "fitness": 8.914115489202233,
+      "speed": 0.5958139786906627
+    },
+    "carpet": {
+      "duration": 15.000000000001679,
+      "forward": 6.435022849824135,
+      "lateral": 0.029198762518687412,
+      "yaw": -0.04295667217090893,
+      "mean_height": 0.1729162705618135,
+      "min_clearance": 0.04655735828837513,
+      "body_too_low": 0.0,
+      "upright": true,
+      "diverged": false,
+      "off_terrain": false,
+      "time_to_3m": 8.120000000000001,
+      "measured_from": 0.0,
+      "min_leg_gap": 0.05000893791735629,
+      "legs_too_close": 0.0,
+      "fitness": 6.411832134130609,
+      "speed": 0.42900152332156094
+    },
+    "rugged_carpet": {
+      "duration": 15.000000000001679,
+      "forward": 6.494421980651577,
+      "lateral": -0.06359642752112445,
+      "yaw": -0.06652491244406633,
+      "mean_height": 0.1904883067507831,
+      "min_clearance": 0.04484378310148743,
+      "body_too_low": 0.0,
+      "upright": true,
+      "diverged": false,
+      "off_terrain": false,
+      "time_to_3m": 8.1,
+      "measured_from": 0.0,
+      "min_leg_gap": 0.046726130173606835,
+      "legs_too_close": 0.0,
+      "fitness": 6.449318784402201,
+      "speed": 0.4329614653767233
+    }
+  },
+  "spec": {
+    "morphology": {
+      "upper_leg_bricks": 2,
+      "lower_leg_bricks": 1,
+      "hip_rotation_deg": 0,
+      "knee_rotation_deg": 45,
+      "spine_spacer_bricks": 2
+    },
+    "terrains": [
+      {
+        "name": "flat",
+        "friction": 1.0,
+        "torsional": 0.005,
+        "rolling": 0.0001,
+        "condim": 3,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "linoleum",
+        "friction": 0.4,
+        "torsional": 0.005,
+        "rolling": 0.0001,
+        "condim": 3,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "rugged_carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.03,
+        "feature_size": 0.4,
+        "seed": 0
+      }
+    ],
+    "sim": {
+      "control_hz": 50.0,
+      "max_joint_speed": 5.817764173314432,
+      "foot_friction_scale": 1.0,
+      "min_body_clearance": 0.03,
+      "min_leg_gap": 0.02,
+      "leg_gap_from_start": true,
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.32,
+      "servo_armature": 0.005,
+      "servo_frictionloss": 0.1,
+      "control_delay": 0.0,
+      "payload_mass": 0.0,
+      "soft_start": 0.0,
+      "steering_gain": 2.0,
+      "measure_from": 0.0
+    },
+    "controller": "oscillator",
+    "symmetry": "bilateral",
+    "duration": 15.0,
+    "aggregate": "mean",
+    "calibration": {
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.32,
+      "servo_armature": 0.005,
+      "servo_frictionloss": 0.1,
+      "terrain_friction": {},
+      "_source": "experiments/geared_servo.json"
+    }
+  },
+  "interrupted": false,
+  "finished": true,
+  "generations_completed": 2,
+  "restarts": 0,
+  "in_progress": false
+}

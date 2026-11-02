@@ -1,0 +1,1112 @@
+{
+ "race24-legs-forever": {
+  "rugged15": {
+   "0": {
+    "fitness": 5.068035733339144,
+    "t3": 9.02,
+    "forward": 5.085426437829947,
+    "min_leg_gap": 0.011116424386779233,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02309409141156539,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "1": {
+    "fitness": 4.187845301109914,
+    "t3": 9.36,
+    "forward": 4.920312714554224,
+    "min_leg_gap": -0.0033485462031819053,
+    "legs_too_close": 0.037333333333333336,
+    "min_clearance": 0.020932350437887038,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "2": {
+    "fitness": 3.713019032878999,
+    "t3": 9.38,
+    "forward": 4.964024386622035,
+    "min_leg_gap": 0.005781428218094632,
+    "legs_too_close": 0.03866666666666667,
+    "min_clearance": 0.016739017484803144,
+    "body_too_low": 0.008571428571428572,
+    "failed": false
+   },
+   "3": {
+    "fitness": 3.6504986922833416,
+    "t3": 9.34,
+    "forward": 4.93527430014713,
+    "min_leg_gap": -0.002480710666474996,
+    "legs_too_close": 0.04533333333333334,
+    "min_clearance": 0.014354457032436152,
+    "body_too_low": 0.005714285714285714,
+    "failed": false
+   },
+   "4": {
+    "fitness": 3.6411565120923246,
+    "t3": 9.26,
+    "forward": 4.947851238969305,
+    "min_leg_gap": -0.001351272903290895,
+    "legs_too_close": 0.05466666666666667,
+    "min_clearance": 0.018417351197279858,
+    "body_too_low": 0.002857142857142857,
+    "failed": false
+   },
+   "5": {
+    "fitness": 4.221996644044026,
+    "t3": 9.22,
+    "forward": 4.9624672135071135,
+    "min_leg_gap": -0.0010052645625201401,
+    "legs_too_close": 0.042666666666666665,
+    "min_clearance": 0.0211901958573002,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "6": {
+    "fitness": 3.807086515500488,
+    "t3": 9.44,
+    "forward": 4.936108974831732,
+    "min_leg_gap": 0.001730460057207792,
+    "legs_too_close": 0.018666666666666668,
+    "min_clearance": 0.019015384059153463,
+    "body_too_low": 0.002857142857142857,
+    "failed": false
+   },
+   "7": {
+    "fitness": 3.8832219408266733,
+    "t3": 9.14,
+    "forward": 4.979682841890666,
+    "min_leg_gap": 0.0019432193261160983,
+    "legs_too_close": 0.014666666666666666,
+    "min_clearance": 0.01876976672109522,
+    "body_too_low": 0.002857142857142857,
+    "failed": false
+   },
+   "8": {
+    "fitness": 3.750635493677281,
+    "t3": 9.18,
+    "forward": 5.015258673089451,
+    "min_leg_gap": -0.0014951698603706963,
+    "legs_too_close": 0.036,
+    "min_clearance": 0.014124261484461484,
+    "body_too_low": 0.015714285714285715,
+    "failed": false
+   },
+   "9": {
+    "fitness": 3.770395616176753,
+    "t3": 9.1,
+    "forward": 5.017161726919073,
+    "min_leg_gap": 0.00243435043665239,
+    "legs_too_close": 0.03866666666666667,
+    "min_clearance": 0.013508344514748506,
+    "body_too_low": 0.007142857142857143,
+    "failed": false
+   },
+   "10": {
+    "fitness": 4.349253504671751,
+    "t3": 9.120000000000001,
+    "forward": 5.0250408255855055,
+    "min_leg_gap": 0.00012897674368315195,
+    "legs_too_close": 0.030666666666666665,
+    "min_clearance": 0.020108653461094403,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 4.401773173778487,
+    "t3": 9.18,
+    "forward": 4.979182349354721,
+    "min_leg_gap": -0.0014237709858243748,
+    "legs_too_close": 0.012,
+    "min_clearance": 0.02005643573238178,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "12": {
+    "fitness": 4.4155257415278015,
+    "t3": 9.16,
+    "forward": 5.001757355380784,
+    "min_leg_gap": 0.006574457839849433,
+    "legs_too_close": 0.014666666666666666,
+    "min_clearance": 0.02007438263918051,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "13": {
+    "fitness": 3.742736720230308,
+    "t3": 9.22,
+    "forward": 4.957521510925671,
+    "min_leg_gap": -0.0008685289089395158,
+    "legs_too_close": 0.024,
+    "min_clearance": 0.013196752478658227,
+    "body_too_low": 0.015714285714285715,
+    "failed": false
+   },
+   "14": {
+    "fitness": 3.8078426417784823,
+    "t3": 9.200000000000001,
+    "forward": 4.948188187185632,
+    "min_leg_gap": -0.002896700675342889,
+    "legs_too_close": 0.018666666666666668,
+    "min_clearance": 0.015472963967779953,
+    "body_too_low": 0.007142857142857143,
+    "failed": false
+   }
+  },
+  "rugged30": {
+   "0": {
+    "fitness": 9.06316175036899,
+    "t3": 9.02,
+    "forward": 10.173228817472987,
+    "min_leg_gap": 0.002425077279609105,
+    "legs_too_close": 0.013333333333333334,
+    "min_clearance": 0.015639213366995,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "1": {
+    "fitness": 8.763580071910726,
+    "t3": 9.36,
+    "forward": 9.99653489460277,
+    "min_leg_gap": -0.0033485462031819053,
+    "legs_too_close": 0.038,
+    "min_clearance": 0.014264873007678421,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "2": {
+    "fitness": 8.845256072543892,
+    "t3": 9.38,
+    "forward": 10.054011427944351,
+    "min_leg_gap": -0.0040579051697524566,
+    "legs_too_close": 0.02666666666666667,
+    "min_clearance": 0.016739017484803144,
+    "body_too_low": 0.007586206896551724,
+    "failed": false
+   },
+   "3": {
+    "fitness": 8.777422463239422,
+    "t3": 9.34,
+    "forward": 10.075232197182283,
+    "min_leg_gap": -0.002480710666474996,
+    "legs_too_close": 0.044,
+    "min_clearance": 0.014354457032436152,
+    "body_too_low": 0.006896551724137931,
+    "failed": false
+   },
+   "4": {
+    "fitness": 8.851866299698049,
+    "t3": 9.26,
+    "forward": 10.10471168073001,
+    "min_leg_gap": -0.001351272903290895,
+    "legs_too_close": 0.03266666666666666,
+    "min_clearance": 0.018417351197279858,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "5": {
+    "fitness": 8.83083950439792,
+    "t3": 9.22,
+    "forward": 10.085879335760595,
+    "min_leg_gap": -0.0010052645625201401,
+    "legs_too_close": 0.034,
+    "min_clearance": 0.015821972448646263,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "6": {
+    "fitness": 8.978748255782344,
+    "t3": 9.44,
+    "forward": 10.12177075284813,
+    "min_leg_gap": -0.0008206946923952094,
+    "legs_too_close": 0.017333333333333333,
+    "min_clearance": 0.01888921280063117,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "7": {
+    "fitness": 9.004413595210297,
+    "t3": 9.14,
+    "forward": 10.143928512090103,
+    "min_leg_gap": -0.0013702350559337724,
+    "legs_too_close": 0.025333333333333333,
+    "min_clearance": 0.01876976672109522,
+    "body_too_low": 0.001379310344827586,
+    "failed": false
+   },
+   "8": {
+    "fitness": 8.914743672941404,
+    "t3": 9.18,
+    "forward": 10.131746612786054,
+    "min_leg_gap": -0.0014951698603706963,
+    "legs_too_close": 0.02666666666666667,
+    "min_clearance": 0.014124261484461484,
+    "body_too_low": 0.008275862068965517,
+    "failed": false
+   },
+   "9": {
+    "fitness": 8.949023294695156,
+    "t3": 9.1,
+    "forward": 10.13890059264436,
+    "min_leg_gap": 0.0021414413192303895,
+    "legs_too_close": 0.03,
+    "min_clearance": 0.013508344514748506,
+    "body_too_low": 0.0034482758620689655,
+    "failed": false
+   },
+   "10": {
+    "fitness": 9.512569028315543,
+    "t3": 9.120000000000001,
+    "forward": 10.14775007047541,
+    "min_leg_gap": -0.0010774292090581757,
+    "legs_too_close": 0.025333333333333333,
+    "min_clearance": 0.020108653461094403,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 9.4992618985154,
+    "t3": 9.18,
+    "forward": 10.148009126566631,
+    "min_leg_gap": -0.0014237709858243748,
+    "legs_too_close": 0.018666666666666668,
+    "min_clearance": 0.02005643573238178,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "12": {
+    "fitness": 8.956666626058716,
+    "t3": 9.16,
+    "forward": 10.073934743575595,
+    "min_leg_gap": -0.001334257835807778,
+    "legs_too_close": 0.011333333333333334,
+    "min_clearance": 0.016245260240303018,
+    "body_too_low": 0.004137931034482759,
+    "failed": false
+   },
+   "13": {
+    "fitness": 8.948315505773758,
+    "t3": 9.22,
+    "forward": 10.078903943247418,
+    "min_leg_gap": -0.0008685289089395158,
+    "legs_too_close": 0.014,
+    "min_clearance": 0.013196752478658227,
+    "body_too_low": 0.007586206896551724,
+    "failed": false
+   },
+   "14": {
+    "fitness": 8.926974420597954,
+    "t3": 9.200000000000001,
+    "forward": 10.082857282124545,
+    "min_leg_gap": -0.002896700675342889,
+    "legs_too_close": 0.015333333333333332,
+    "min_clearance": 0.015472963967779953,
+    "body_too_low": 0.0034482758620689655,
+    "failed": false
+   }
+  },
+  "fixed15": {
+   "flat": {
+    "fitness": 5.093444154200881,
+    "t3": 9.02,
+    "forward": 5.100354090953458,
+    "min_leg_gap": 0.010568532529170978,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02156074758238361,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 5.580882032641238,
+    "t3": 8.24,
+    "forward": 5.583726050016903,
+    "min_leg_gap": 0.011334158849054343,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02058236564412016,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 5.165409931018925,
+    "t3": 8.96,
+    "forward": 5.167443077961117,
+    "min_leg_gap": 0.011828247537744545,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.022638572014246114,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  },
+  "fixed30": {
+   "flat": {
+    "fitness": 9.824185429911056,
+    "t3": 9.02,
+    "forward": 10.33937795594473,
+    "min_leg_gap": 0.009685190516412022,
+    "legs_too_close": 0.0013333333333333333,
+    "min_clearance": 0.02156074758238361,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 11.258117154160926,
+    "t3": 8.24,
+    "forward": 11.278576597377544,
+    "min_leg_gap": 0.011334158849054343,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02035131110753579,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 10.512486646578626,
+    "t3": 8.96,
+    "forward": 10.515738220709842,
+    "min_leg_gap": 0.011828247537744545,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.022638572014246114,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  }
+ },
+ "race24-legs-forever-b1": {
+  "rugged15": {
+   "0": {
+    "fitness": 4.955016029589277,
+    "t3": 9.200000000000001,
+    "forward": 4.970198510466025,
+    "min_leg_gap": 0.018402942938617925,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02601709261918795,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "1": {
+    "fitness": 4.231669739984623,
+    "t3": 9.6,
+    "forward": 4.839856269128038,
+    "min_leg_gap": -0.0032577079469135596,
+    "legs_too_close": 0.014666666666666666,
+    "min_clearance": 0.024130351164150243,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "2": {
+    "fitness": 4.316902914166471,
+    "t3": 9.52,
+    "forward": 4.919263298711462,
+    "min_leg_gap": 0.007511963453000631,
+    "legs_too_close": 0.013333333333333334,
+    "min_clearance": 0.02005012512832413,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "3": {
+    "fitness": 3.7454588984020853,
+    "t3": 9.540000000000001,
+    "forward": 4.8607262170249905,
+    "min_leg_gap": -0.003644028277743656,
+    "legs_too_close": 0.016,
+    "min_clearance": 0.019940657175692267,
+    "body_too_low": 0.0014285714285714286,
+    "failed": false
+   },
+   "4": {
+    "fitness": 4.101577874979132,
+    "t3": 9.64,
+    "forward": 4.789698173048212,
+    "min_leg_gap": -0.0033098140225549526,
+    "legs_too_close": 0.025333333333333333,
+    "min_clearance": 0.02027670832907294,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "5": {
+    "fitness": 3.740483086635149,
+    "t3": 9.200000000000001,
+    "forward": 4.9597272519737,
+    "min_leg_gap": -0.0015323438098157225,
+    "legs_too_close": 0.04,
+    "min_clearance": 0.018951868863994904,
+    "body_too_low": 0.002857142857142857,
+    "failed": false
+   },
+   "6": {
+    "fitness": 4.803524218568185,
+    "t3": 9.58,
+    "forward": 4.813700164647316,
+    "min_leg_gap": 0.012100412930299863,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.024476422048772595,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "7": {
+    "fitness": 4.3404803810125765,
+    "t3": 9.26,
+    "forward": 4.929298059411697,
+    "min_leg_gap": -0.0011180405230252965,
+    "legs_too_close": 0.016,
+    "min_clearance": 0.020265777707720815,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "8": {
+    "fitness": 4.403415546256494,
+    "t3": 9.44,
+    "forward": 4.959132300791057,
+    "min_leg_gap": 0.013821033223370423,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.016628443139143155,
+    "body_too_low": 0.004285714285714286,
+    "failed": false
+   },
+   "9": {
+    "fitness": 3.8531663001995606,
+    "t3": 9.4,
+    "forward": 4.950703975905637,
+    "min_leg_gap": -0.0033794677113087,
+    "legs_too_close": 0.010666666666666666,
+    "min_clearance": 0.016322516558358736,
+    "body_too_low": 0.005714285714285714,
+    "failed": false
+   },
+   "10": {
+    "fitness": 4.424575104205566,
+    "t3": 9.22,
+    "forward": 5.00198250515514,
+    "min_leg_gap": 0.0010629489192240467,
+    "legs_too_close": 0.013333333333333334,
+    "min_clearance": 0.022353595922853516,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 4.361010483790069,
+    "t3": 9.36,
+    "forward": 4.916011294854976,
+    "min_leg_gap": 0.010484833304649655,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.018703117450560677,
+    "body_too_low": 0.002857142857142857,
+    "failed": false
+   },
+   "12": {
+    "fitness": 4.44694526882861,
+    "t3": 9.22,
+    "forward": 4.973255279092464,
+    "min_leg_gap": 0.013358838502004582,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.019898579359406834,
+    "body_too_low": 0.0014285714285714286,
+    "failed": false
+   },
+   "13": {
+    "fitness": 3.7361728073433436,
+    "t3": 9.34,
+    "forward": 4.909606692854656,
+    "min_leg_gap": -0.0009209210365461151,
+    "legs_too_close": 0.02,
+    "min_clearance": 0.017015557279030327,
+    "body_too_low": 0.004285714285714286,
+    "failed": false
+   },
+   "14": {
+    "fitness": 3.7893492421662183,
+    "t3": 9.34,
+    "forward": 4.896282234983189,
+    "min_leg_gap": 0.004757222668311985,
+    "legs_too_close": 0.014666666666666666,
+    "min_clearance": 0.017763903105863264,
+    "body_too_low": 0.004285714285714286,
+    "failed": false
+   }
+  },
+  "rugged30": {
+   "0": {
+    "fitness": 9.456662841987493,
+    "t3": 9.200000000000001,
+    "forward": 10.031259482810377,
+    "min_leg_gap": 0.010766359480788766,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.01864067727663473,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   },
+   "1": {
+    "fitness": 9.31233578773264,
+    "t3": 9.6,
+    "forward": 9.875608813108395,
+    "min_leg_gap": -0.0032577079469135596,
+    "legs_too_close": 0.007333333333333333,
+    "min_clearance": 0.02254286942952589,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "2": {
+    "fitness": 9.295805441419533,
+    "t3": 9.52,
+    "forward": 9.885185881414168,
+    "min_leg_gap": -0.0007257011377281709,
+    "legs_too_close": 0.010666666666666666,
+    "min_clearance": 0.02005012512832413,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "3": {
+    "fitness": 8.810752411876093,
+    "t3": 9.540000000000001,
+    "forward": 9.906613813920501,
+    "min_leg_gap": -0.003644028277743656,
+    "legs_too_close": 0.012,
+    "min_clearance": 0.019940657175692267,
+    "body_too_low": 0.000689655172413793,
+    "failed": false
+   },
+   "4": {
+    "fitness": 9.104145510480308,
+    "t3": 9.64,
+    "forward": 9.81669726906378,
+    "min_leg_gap": -0.0033098140225549526,
+    "legs_too_close": 0.012666666666666666,
+    "min_clearance": 0.02027670832907294,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "5": {
+    "fitness": 8.848160974441292,
+    "t3": 9.200000000000001,
+    "forward": 9.9998100927983,
+    "min_leg_gap": -0.0015323438098157225,
+    "legs_too_close": 0.024,
+    "min_clearance": 0.018951868863994904,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   },
+   "6": {
+    "fitness": 9.822625247326263,
+    "t3": 9.58,
+    "forward": 9.865311121522744,
+    "min_leg_gap": 0.012100412930299863,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02059987833137171,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "7": {
+    "fitness": 9.430372244399868,
+    "t3": 9.26,
+    "forward": 9.992056696883843,
+    "min_leg_gap": -0.0011180405230252965,
+    "legs_too_close": 0.011333333333333334,
+    "min_clearance": 0.020265777707720815,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "8": {
+    "fitness": 9.391643471038776,
+    "t3": 9.44,
+    "forward": 9.973113126970745,
+    "min_leg_gap": 0.013727691676610976,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.016628443139143155,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   },
+   "9": {
+    "fitness": 8.960259950859774,
+    "t3": 9.4,
+    "forward": 10.033971585170164,
+    "min_leg_gap": -0.0033794677113087,
+    "legs_too_close": 0.009333333333333334,
+    "min_clearance": 0.016322516558358736,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "10": {
+    "fitness": 9.530402530111783,
+    "t3": 9.22,
+    "forward": 10.078571329757422,
+    "min_leg_gap": 0.0010629489192240467,
+    "legs_too_close": 0.006666666666666667,
+    "min_clearance": 0.021084667354773257,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 8.835192724970565,
+    "t3": 9.36,
+    "forward": 9.925532334049857,
+    "min_leg_gap": 0.0003678494666362152,
+    "legs_too_close": 0.009333333333333334,
+    "min_clearance": 0.018703117450560677,
+    "body_too_low": 0.001379310344827586,
+    "failed": false
+   },
+   "12": {
+    "fitness": 9.469464330431693,
+    "t3": 9.22,
+    "forward": 9.995686819513933,
+    "min_leg_gap": 0.013358838502004582,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.01901004026766535,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   },
+   "13": {
+    "fitness": 8.837826937287993,
+    "t3": 9.34,
+    "forward": 9.973720781384003,
+    "min_leg_gap": -0.0009209210365461151,
+    "legs_too_close": 0.019333333333333334,
+    "min_clearance": 0.017015557279030327,
+    "body_too_low": 0.0034482758620689655,
+    "failed": false
+   },
+   "14": {
+    "fitness": 8.811307451503803,
+    "t3": 9.34,
+    "forward": 9.904440978229822,
+    "min_leg_gap": 0.004757222668311985,
+    "legs_too_close": 0.009333333333333334,
+    "min_clearance": 0.017763903105863264,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   }
+  },
+  "fixed15": {
+   "flat": {
+    "fitness": 5.045050466911638,
+    "t3": 9.08,
+    "forward": 5.050817062617092,
+    "min_leg_gap": 0.01089271926172788,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.023157076441698628,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 5.49818720849297,
+    "t3": 8.34,
+    "forward": 5.502071608749627,
+    "min_leg_gap": 0.01600368424169124,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.023519394145522454,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 5.111295171456965,
+    "t3": 9.02,
+    "forward": 5.116466240355619,
+    "min_leg_gap": 0.014865776449693457,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02484260708515782,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  },
+  "fixed30": {
+   "flat": {
+    "fitness": 10.208490638798207,
+    "t3": 9.08,
+    "forward": 10.213893333506222,
+    "min_leg_gap": 0.01089271926172788,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.023157076441698628,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 11.086139522567752,
+    "t3": 8.34,
+    "forward": 11.089824326059203,
+    "min_leg_gap": 0.01600368424169124,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.023204219998989674,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 10.378275607437592,
+    "t3": 9.02,
+    "forward": 10.381649597156994,
+    "min_leg_gap": 0.014865776449693457,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02484260708515782,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  }
+ },
+ "race24-legs-forever-b2": {
+  "rugged15": {
+   "0": {
+    "fitness": 4.917098995867963,
+    "t3": 9.32,
+    "forward": 4.945680794750821,
+    "min_leg_gap": 0.01640262814709679,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02761688053620126,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "1": {
+    "fitness": 4.122344417688124,
+    "t3": 9.68,
+    "forward": 4.768938823687903,
+    "min_leg_gap": -0.002366922805208059,
+    "legs_too_close": 0.018666666666666668,
+    "min_clearance": 0.024856539707141065,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "2": {
+    "fitness": 4.236723122309433,
+    "t3": 9.66,
+    "forward": 4.824447099815526,
+    "min_leg_gap": 0.004498875169113186,
+    "legs_too_close": 0.010666666666666666,
+    "min_clearance": 0.020652323868006865,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "3": {
+    "fitness": 4.238718150866641,
+    "t3": 9.44,
+    "forward": 4.872593475410535,
+    "min_leg_gap": -0.0019012088587114276,
+    "legs_too_close": 0.02,
+    "min_clearance": 0.023194464821441135,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "4": {
+    "fitness": 4.849463463959156,
+    "t3": 9.44,
+    "forward": 4.884728510903943,
+    "min_leg_gap": 0.01801773530535663,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.020585630424644077,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "5": {
+    "fitness": 4.183962502101344,
+    "t3": 9.3,
+    "forward": 4.946745487047728,
+    "min_leg_gap": -0.0003617120504366899,
+    "legs_too_close": 0.04133333333333333,
+    "min_clearance": 0.02221581950048361,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "6": {
+    "fitness": 4.292632546953275,
+    "t3": 9.6,
+    "forward": 4.836465892399454,
+    "min_leg_gap": 0.007147037976174414,
+    "legs_too_close": 0.005333333333333333,
+    "min_clearance": 0.020447811560046526,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "7": {
+    "fitness": 4.361285985966125,
+    "t3": 9.32,
+    "forward": 4.926154789830531,
+    "min_leg_gap": 0.005420902014411325,
+    "legs_too_close": 0.005333333333333333,
+    "min_clearance": 0.02354733668707372,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "8": {
+    "fitness": 3.7319208931465564,
+    "t3": 9.44,
+    "forward": 4.85486053444328,
+    "min_leg_gap": 0.006860390785028643,
+    "legs_too_close": 0.009333333333333334,
+    "min_clearance": 0.01589457079491504,
+    "body_too_low": 0.012857142857142857,
+    "failed": false
+   },
+   "9": {
+    "fitness": 3.780449477683071,
+    "t3": 9.26,
+    "forward": 4.942558699756288,
+    "min_leg_gap": 0.0012195785585060704,
+    "legs_too_close": 0.014666666666666666,
+    "min_clearance": 0.014788623121627903,
+    "body_too_low": 0.005714285714285714,
+    "failed": false
+   },
+   "10": {
+    "fitness": 4.360280590400406,
+    "t3": 9.28,
+    "forward": 4.917384988036666,
+    "min_leg_gap": -0.0006712095368994666,
+    "legs_too_close": 0.008,
+    "min_clearance": 0.02418329625609856,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 4.899776502089183,
+    "t3": 9.42,
+    "forward": 4.910857210489241,
+    "min_leg_gap": 0.013754972191175226,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.022041734419442537,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "12": {
+    "fitness": 4.351131398369731,
+    "t3": 9.4,
+    "forward": 4.890008601211284,
+    "min_leg_gap": 0.00895113578007169,
+    "legs_too_close": 0.005333333333333333,
+    "min_clearance": 0.022024378181398768,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "13": {
+    "fitness": 3.6568088585092196,
+    "t3": 9.56,
+    "forward": 4.830710726963091,
+    "min_leg_gap": -0.0012209883154525366,
+    "legs_too_close": 0.02,
+    "min_clearance": 0.01703194741348466,
+    "body_too_low": 0.004285714285714286,
+    "failed": false
+   },
+   "14": {
+    "fitness": 3.7008728794401415,
+    "t3": 9.46,
+    "forward": 4.8283482757367215,
+    "min_leg_gap": -0.004258931882736823,
+    "legs_too_close": 0.016,
+    "min_clearance": 0.017238071682868082,
+    "body_too_low": 0.005714285714285714,
+    "failed": false
+   }
+  },
+  "rugged30": {
+   "0": {
+    "fitness": 9.42161789628718,
+    "t3": 9.32,
+    "forward": 9.998362816700514,
+    "min_leg_gap": 0.004710738849968973,
+    "legs_too_close": 0.008,
+    "min_clearance": 0.02543402185714143,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "1": {
+    "fitness": 9.13176834199614,
+    "t3": 9.68,
+    "forward": 9.765192354479282,
+    "min_leg_gap": -0.002366922805208059,
+    "legs_too_close": 0.012,
+    "min_clearance": 0.024483516887785158,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "2": {
+    "fitness": 9.249673462660326,
+    "t3": 9.66,
+    "forward": 9.82902406227948,
+    "min_leg_gap": 0.004498875169113186,
+    "legs_too_close": 0.005333333333333333,
+    "min_clearance": 0.020652323868006865,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "3": {
+    "fitness": 9.286805592683718,
+    "t3": 9.44,
+    "forward": 9.896607634004319,
+    "min_leg_gap": -0.0019012088587114276,
+    "legs_too_close": 0.014,
+    "min_clearance": 0.023194464821441135,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "4": {
+    "fitness": 9.245050314746035,
+    "t3": 9.44,
+    "forward": 9.917878045054765,
+    "min_leg_gap": -0.0007229419583866441,
+    "legs_too_close": 0.004666666666666667,
+    "min_clearance": 0.020585630424644077,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "5": {
+    "fitness": 9.286997154637739,
+    "t3": 9.3,
+    "forward": 9.941244276435524,
+    "min_leg_gap": -0.0003617120504366899,
+    "legs_too_close": 0.020666666666666667,
+    "min_clearance": 0.02221581950048361,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "6": {
+    "fitness": 9.244758281027202,
+    "t3": 9.6,
+    "forward": 9.836387381363801,
+    "min_leg_gap": 0.001799455740614938,
+    "legs_too_close": 0.008666666666666666,
+    "min_clearance": 0.020447811560046526,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "7": {
+    "fitness": 9.270964059541894,
+    "t3": 9.32,
+    "forward": 9.913557698498456,
+    "min_leg_gap": -0.00014757181214820935,
+    "legs_too_close": 0.012,
+    "min_clearance": 0.022919483245162294,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "8": {
+    "fitness": 8.75342948600873,
+    "t3": 9.44,
+    "forward": 9.843885646349694,
+    "min_leg_gap": 0.006860390785028643,
+    "legs_too_close": 0.004666666666666667,
+    "min_clearance": 0.01589457079491504,
+    "body_too_low": 0.006206896551724138,
+    "failed": false
+   },
+   "9": {
+    "fitness": 8.778776546479902,
+    "t3": 9.26,
+    "forward": 9.903298546031335,
+    "min_leg_gap": 0.0012195785585060704,
+    "legs_too_close": 0.012666666666666666,
+    "min_clearance": 0.014788623121627903,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   },
+   "10": {
+    "fitness": 9.262865553097537,
+    "t3": 9.28,
+    "forward": 9.914544402270405,
+    "min_leg_gap": -0.0006712095368994666,
+    "legs_too_close": 0.005333333333333333,
+    "min_clearance": 0.023587006661950453,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "11": {
+    "fitness": 9.832644036040914,
+    "t3": 9.42,
+    "forward": 9.857458171375026,
+    "min_leg_gap": 0.010470076690932613,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.022041734419442537,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "12": {
+    "fitness": 9.284551575134238,
+    "t3": 9.4,
+    "forward": 9.8586117095495,
+    "min_leg_gap": -0.0019351027525661814,
+    "legs_too_close": 0.012666666666666666,
+    "min_clearance": 0.022024378181398768,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "13": {
+    "fitness": 8.698430242462877,
+    "t3": 9.56,
+    "forward": 9.853019046058646,
+    "min_leg_gap": -0.0012209883154525366,
+    "legs_too_close": 0.020666666666666667,
+    "min_clearance": 0.01703194741348466,
+    "body_too_low": 0.0020689655172413794,
+    "failed": false
+   },
+   "14": {
+    "fitness": 8.643022073103417,
+    "t3": 9.46,
+    "forward": 9.842157603530012,
+    "min_leg_gap": -0.004258931882736823,
+    "legs_too_close": 0.013333333333333334,
+    "min_clearance": 0.017238071682868082,
+    "body_too_low": 0.002758620689655172,
+    "failed": false
+   }
+  },
+  "fixed15": {
+   "flat": {
+    "fitness": 5.023136479341018,
+    "t3": 9.06,
+    "forward": 5.051697450015481,
+    "min_leg_gap": 0.014726507177153974,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02349551094438774,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 5.515998137502646,
+    "t3": 8.3,
+    "forward": 5.543270167202207,
+    "min_leg_gap": 0.011304608419821182,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02252805447055197,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 5.016304638497772,
+    "t3": 9.06,
+    "forward": 5.053967385648693,
+    "min_leg_gap": 0.021486425501347557,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02571511970968115,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  },
+  "fixed30": {
+   "flat": {
+    "fitness": 10.207981686942082,
+    "t3": 9.06,
+    "forward": 10.225636888966115,
+    "min_leg_gap": 0.014726507177153974,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02349551094438774,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "linoleum": {
+    "fitness": 11.18265751640174,
+    "t3": 8.3,
+    "forward": 11.204828774013112,
+    "min_leg_gap": 0.010499488100213459,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.022403095202948954,
+    "body_too_low": 0.0,
+    "failed": false
+   },
+   "carpet": {
+    "fitness": 10.21629174006632,
+    "t3": 9.06,
+    "forward": 10.249143060026231,
+    "min_leg_gap": 0.021486425501347557,
+    "legs_too_close": 0.0,
+    "min_clearance": 0.02571511970968115,
+    "body_too_low": 0.0,
+    "failed": false
+   }
+  }
+ }
+}

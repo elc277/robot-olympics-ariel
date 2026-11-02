@@ -1,0 +1,29 @@
+== A. champion on other bump layouts (rugged_carpet seed 0 = training; seeds 1..7 unseen)
+   cpg   rugged by bump seed: +4.188 +3.515 +2.892 +2.873 +3.185 +2.454 +2.672 +2.699 | training seed +4.188, unseen mean +2.899 std 0.328 | flat (same across seeds) +4.360
+   cpg   4-floor mean by bump seed: training +4.422, unseen mean +4.100 (champion fitness +4.422)
+   legs  rugged by bump seed: +5.068 +4.188 +3.713 +3.650 +3.641 +4.222 +3.807 +3.883 | training seed +5.068, unseen mean +3.872 std 0.225 | flat (same across seeds) +5.093
+   legs  4-floor mean by bump seed: training +5.227, unseen mean +4.928 (champion fitness +5.227)
+   fastl rugged by bump seed: +3.908 +3.766 +3.905 +3.334 +3.917 +3.731 +3.890 +3.786 | training seed +3.908, unseen mean +3.761 std 0.187 | flat (same across seeds) +4.043
+   fastl 4-floor mean by bump seed: training +4.150, unseen mean +4.114 (champion fitness +4.198)
+== B. per-floor Spearman correlation of 24 samples at sigma 0.03 / 0.1 around the champion
+   cpg   sigma 0.03  pop mean +3.735 std 0.378 | flat: vs-mean +0.79, drop-it +0.98, std 0.40 | linole: vs-mean +0.76, drop-it +0.98, std 0.34 | carpet: vs-mean +0.76, drop-it +0.97, std 0.61 | rugged: vs-mean +0.69, drop-it +0.90, std 0.50
+         subset linole+rugged          vs 4-floor mean: +0.85
+         subset flat+rugged            vs 4-floor mean: +0.89
+         subset linole+carpet          vs 4-floor mean: +0.84
+         subset flat+linole+carpet     vs 4-floor mean: +0.90
+   cpg   sigma 0.1   pop mean +0.961 std 2.759 | flat: vs-mean +0.97, drop-it +0.99, std 3.02 | linole: vs-mean +0.89, drop-it +0.99, std 2.53 | carpet: vs-mean +0.95, drop-it +0.95, std 3.21 | rugged: vs-mean +0.92, drop-it +0.99, std 2.63
+         subset linole+rugged          vs 4-floor mean: +0.92
+         subset flat+rugged            vs 4-floor mean: +0.98
+         subset linole+carpet          vs 4-floor mean: +0.99
+         subset flat+linole+carpet     vs 4-floor mean: +0.99
+   legs  sigma 0.03  pop mean +4.311 std 0.431 | flat: vs-mean +0.64, drop-it +0.98, std 0.51 | linole: vs-mean +0.78, drop-it +0.96, std 0.52 | carpet: vs-mean +0.91, drop-it +0.96, std 0.64 | rugged: vs-mean +0.93, drop-it +0.99, std 0.38
+         subset linole+rugged          vs 4-floor mean: +0.93
+         subset flat+rugged            vs 4-floor mean: +0.84
+         subset linole+carpet          vs 4-floor mean: +0.93
+         subset flat+linole+carpet     vs 4-floor mean: +0.99
+   legs  sigma 0.1   pop mean +2.570 std 1.760 | flat: vs-mean +0.91, drop-it +0.99, std 1.85 | linole: vs-mean +0.97, drop-it +0.99, std 1.87 | carpet: vs-mean +0.96, drop-it +0.99, std 1.94 | rugged: vs-mean +0.95, drop-it +0.99, std 1.76
+         subset linole+rugged          vs 4-floor mean: +0.98
+         subset flat+rugged            vs 4-floor mean: +0.98
+         subset linole+carpet          vs 4-floor mean: +0.99
+         subset flat+linole+carpet     vs 4-floor mean: +0.99
+done

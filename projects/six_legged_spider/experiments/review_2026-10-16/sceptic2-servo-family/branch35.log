@@ -1,0 +1,23 @@
+Branching from runs/speed-geared-knee45-thigh2-spine2 (champion, training fitness +16.137); changed: evolution.generations, evolution.sigma0, evolution.workers, spec.calibration._source, spec.calibration.max_joint_speed, spec.sim.max_joint_speed
+Evolving 19 genes | pop 24 x 40 generations | 3 rollout(s) of 15 s per genome | 2 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-servo-family/runs/branch35
+gen     0  best +9.946  mean +5.568  champion +9.946  sigma 0.100  restart 0 pop 24  [17 s]  * new champion
+gen     1  best +10.906  mean +8.015  champion +10.906  sigma 0.096  restart 0 pop 24  [32 s]  * new champion
+gen     2  best +11.227  mean +8.783  champion +11.227  sigma 0.098  restart 0 pop 24  [46 s]  * new champion
+gen     3  best +10.696  mean +8.228  champion +11.227  sigma 0.099  restart 0 pop 24  [61 s]
+gen     4  best +10.800  mean +8.951  champion +11.227  sigma 0.097  restart 0 pop 24  [75 s]
+gen     5  best +10.987  mean +9.227  champion +11.227  sigma 0.095  restart 0 pop 24  [89 s]
+gen     6  best +11.193  mean +9.434  champion +11.227  sigma 0.095  restart 0 pop 24  [103 s]
+gen     7  best +11.655  mean +9.206  champion +11.655  sigma 0.090  restart 0 pop 24  [117 s]  * new champion
+gen     8  best +11.899  mean +10.161  champion +11.899  sigma 0.085  restart 0 pop 24  [131 s]  * new champion
+gen     9  best +11.316  mean +10.223  champion +11.899  sigma 0.081  restart 0 pop 24  [145 s]
+gen    10  best +11.825  mean +9.959  champion +11.899  sigma 0.078  restart 0 pop 24  [158 s]
+gen    11  best +11.889  mean +10.582  champion +11.899  sigma 0.073  restart 0 pop 24  [172 s]
+gen    12  best +11.688  mean +10.497  champion +11.899  sigma 0.068  restart 0 pop 24  [186 s]
+gen    13  best +11.830  mean +10.685  champion +11.899  sigma 0.065  restart 0 pop 24  [200 s]
+gen    14  best +11.851  mean +10.830  champion +11.899  sigma 0.061  restart 0 pop 24  [214 s]
+gen    15  best +11.798  mean +11.108  champion +11.899  sigma 0.059  restart 0 pop 24  [228 s]
+gen    16  best +12.143  mean +11.053  champion +12.143  sigma 0.060  restart 0 pop 24  [243 s]  * new champion
+gen    17  best +11.505  mean +10.470  champion +12.143  sigma 0.063  restart 0 pop 24  [257 s]
+gen    18  best +11.967  mean +10.991  champion +12.143  sigma 0.063  restart 0 pop 24  [271 s]
+
+Stopping: saving the best gait found so far (a few seconds)...

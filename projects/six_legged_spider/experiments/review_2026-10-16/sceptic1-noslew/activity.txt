@@ -1,0 +1,34 @@
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be- │
+│ 4332-8953-78b779ad7dcf/scratchpad/review2/sceptic1-noslew/activity.py:24 in  │
+│ <module>                                                                     │
+│                                                                              │
+│   21 │   for label, sim_cfg in (("slew", spec.sim), ("noslew", replace(spec. │
+│   22 │   │   sim = HexapodSim(spec.morphology, terrain_for(spec, "flat"), si │
+│   23 │   │   probe = Probe(make_controller(spec.controller, params, sim.cont │
+│ ❱ 24 │   │   r = sim.rollout(probe, 30.0, measure_legs=True)                 │
+│   25 │   │   qv = np.array(probe.qvel)[50:]  # after stand-up                │
+│   26 │   │   w = np.clip(np.array(probe.wanted), -np.pi/2, np.pi/2)          │
+│   27 │   │   max_delta = 5.817764173314432 * sim.control_dt                  │
+│                                                                              │
+│ /Users/user/Desktop/Research Robotics/hexapod/simulation.py:698 in rollout   │
+│                                                                              │
+│   695 │   │   │   self.set_servo_strength(scenario.servo_scale)              │
+│   696 │   │   │   self.set_payload(scenario.extra_payload)                   │
+│   697 │   │   try:                                                           │
+│ ❱ 698 │   │   │   return self._rollout(controller, duration, on_step, scenar │
+│   699 │   │   finally:                                                       │
+│   700 │   │   │   if self._stall_torque is not None:  # undo the torque-spee │
+│   701 │   │   │   │   stall = self._stall_torque                             │
+│                                                                              │
+│ /Users/user/Desktop/Research Robotics/hexapod/simulation.py:719 in _rollout  │
+│                                                                              │
+│   716 │   │   model, data = self.model, self.data                            │
+│   717 │   │   mujoco.mj_resetData(model, data)                               │
+│   718 │   │   mujoco.mj_forward(model, data)                                 │
+│ ❱ 719 │   │   controller.reset()                                             │
+│   720 │   │                                                                  │
+│   721 │   │   # Start the gait clock part-way through its cycle. Stateful    │
+│   722 │   │   # controllers (the NA-CPG network) are stepped forward instead │
+╰──────────────────────────────────────────────────────────────────────────────╯
+AttributeError: 'Probe' object has no attribute 'reset'

@@ -1,0 +1,1994 @@
+[
+ {
+  "run": "race24-legs-forever",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.40519029099993986,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.02,
+  "lat_at_3m": 0.007889746096797138,
+  "yaw_at_3m_deg": -0.43780026972800967,
+  "max_abs_lat_to_3m": 0.017947471406300597,
+  "lat_30": 0.007142682126653933,
+  "yaw_30_deg": -1.41936494160603,
+  "max_abs_lat_30": 0.017947471406300597,
+  "max_abs_yaw_30_deg": 3.252558450754636,
+  "fwd_30": 10.33937795594473,
+  "leg_min_early_cm": 1.0568532529170978,
+  "leg_min_late_cm": 0.9685190516412022,
+  "leg_min_to_3m_cm": 1.0568532529170978,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.002663115845539281,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": 26.51999999999618,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.1560747582383613,
+  "clear_min_late_cm": 2.313618692847407,
+  "clear_min_to_3m_cm": 2.1560747582383613,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.4217440386125584,
+    2.1560747582383613
+   ],
+   "5-10": [
+    1.0568532529170978,
+    2.2824426023289575
+   ],
+   "10-15": [
+    1.1087595638500518,
+    2.317802698556659
+   ],
+   "15-20": [
+    1.1798324591208131,
+    2.333923454659223
+   ],
+   "20-25": [
+    1.0496132075043285,
+    2.3283545697101933
+   ],
+   "25-30": [
+    0.9685190516412022,
+    2.313618692847407
+   ]
+  },
+  "leg_first_rule_from0_s": 26.51999999999618,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.0568532529170978,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.19580841166459312,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6227354715357754,
+  "max_extent_30_m": 0.6227354715357754,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.959999999999662,
+  "t3_whole_robot": 11.780000000000603
+ },
+ {
+  "run": "race24-legs-forever",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.41935512500003824,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 8.24,
+  "lat_at_3m": 0.017765701724429397,
+  "yaw_at_3m_deg": 0.7130831223727664,
+  "max_abs_lat_to_3m": 0.020006788821410822,
+  "lat_30": -0.029545799691265882,
+  "yaw_30_deg": -1.6290746758776435,
+  "max_abs_lat_30": 0.03428094472740503,
+  "max_abs_yaw_30_deg": 2.6021750468786187,
+  "fwd_30": 11.278576597377544,
+  "leg_min_early_cm": 1.1334158849054343,
+  "leg_min_late_cm": 1.2629086855504235,
+  "leg_min_to_3m_cm": 1.1334158849054343,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.0582365644120157,
+  "clear_min_late_cm": 2.035131110753579,
+  "clear_min_to_3m_cm": 2.0955203412542684,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.1334158849054343,
+    2.1532219202289613
+   ],
+   "5-10": [
+    1.3189011682237592,
+    2.0955203412542684
+   ],
+   "10-15": [
+    1.1659629738639818,
+    2.0582365644120157
+   ],
+   "15-20": [
+    1.412993438310258,
+    2.0359094150725796
+   ],
+   "20-25": [
+    1.3814427724989922,
+    2.035131110753579
+   ],
+   "25-30": [
+    1.2629086855504235,
+    2.0420665800377673
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.1334158849054343,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.2271679343775145,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6279501804306145,
+  "max_extent_30_m": 0.6423730502068957,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 7.879999999999354,
+  "t3_whole_robot": 10.700000000000243
+ },
+ {
+  "run": "race24-legs-forever",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.4151267080000025,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 8.96,
+  "lat_at_3m": 0.001474732649859276,
+  "yaw_at_3m_deg": -1.044611665046045,
+  "max_abs_lat_to_3m": 0.010469538372310237,
+  "lat_30": 0.0015064970361441709,
+  "yaw_30_deg": -0.7157175674128298,
+  "max_abs_lat_30": 0.010469538372310237,
+  "max_abs_yaw_30_deg": 2.700673105256818,
+  "fwd_30": 10.515738220709842,
+  "leg_min_early_cm": 1.1828247537744545,
+  "leg_min_late_cm": 1.2196758215200576,
+  "leg_min_to_3m_cm": 1.1828247537744545,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2638572014246114,
+  "clear_min_late_cm": 3.532407135929031,
+  "clear_min_to_3m_cm": 2.2638572014246114,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.1828247537744545,
+    2.2638572014246114
+   ],
+   "5-10": [
+    1.5478635575309516,
+    3.37015072232528
+   ],
+   "10-15": [
+    1.4452243698568983,
+    3.5008007421335705
+   ],
+   "15-20": [
+    1.3261770295903026,
+    3.532407135929031
+   ],
+   "20-25": [
+    1.2196758215200576,
+    3.5572454925601518
+   ],
+   "25-30": [
+    1.3278329165232865,
+    3.5384368754899294
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.1828247537744545,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.19759413639516146,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6184512883051191,
+  "max_extent_30_m": 0.6184512883051191,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.539999999999521,
+  "t3_whole_robot": 11.44000000000049
+ },
+ {
+  "run": "race24-legs-forever",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.883474582999952,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.02,
+  "lat_at_3m": 0.014786296803608207,
+  "yaw_at_3m_deg": 0.7267797983716578,
+  "max_abs_lat_to_3m": 0.01676540216011593,
+  "lat_30": 0.022874049064603105,
+  "yaw_30_deg": -5.205399621873916,
+  "max_abs_lat_30": 0.0392350781511859,
+  "max_abs_yaw_30_deg": 5.515049233350558,
+  "fwd_30": 10.173228817472987,
+  "leg_min_early_cm": 1.1116424386779233,
+  "leg_min_late_cm": 0.2425077279609105,
+  "leg_min_to_3m_cm": 1.1568721316894688,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.02663115845539281,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": 17.220000000001335,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.309409141156539,
+  "clear_min_late_cm": 1.5639213366995,
+  "clear_min_to_3m_cm": 2.309409141156539,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.005326231691078562,
+  "clear_first_rule_s": 26.55999999999616,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.1742578173815765,
+    2.309409141156539
+   ],
+   "5-10": [
+    1.1568721316894688,
+    3.0534917427286454
+   ],
+   "10-15": [
+    1.1116424386779233,
+    2.8177653175820576
+   ],
+   "15-20": [
+    0.6625488042736588,
+    2.5118473091857614
+   ],
+   "20-25": [
+    1.5727803626389307,
+    2.3863138559300463
+   ],
+   "25-30": [
+    0.2425077279609105,
+    1.5639213366995
+   ]
+  },
+  "leg_first_rule_from0_s": 17.220000000001335,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.1568721316894688,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.20737576666698232,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6267819613967345,
+  "max_extent_30_m": 0.643204263306424,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.579999999999535,
+  "t3_whole_robot": 11.600000000000543
+ },
+ {
+  "run": "race24-legs-forever-b2",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.402160374999994,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.06,
+  "lat_at_3m": 0.04789469491392359,
+  "yaw_at_3m_deg": 0.28222999596534815,
+  "max_abs_lat_to_3m": 0.05944446618301138,
+  "lat_30": 0.028211470771933242,
+  "yaw_30_deg": -1.0168472894185563,
+  "max_abs_lat_30": 0.06549542471925311,
+  "max_abs_yaw_30_deg": 3.3024541176693094,
+  "fwd_30": 10.225636888966115,
+  "leg_min_early_cm": 1.4726507177153974,
+  "leg_min_late_cm": 1.8635602520084615,
+  "leg_min_to_3m_cm": 1.4726507177153974,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.349551094438774,
+  "clear_min_late_cm": 2.6635955262288973,
+  "clear_min_to_3m_cm": 2.349551094438774,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.4726507177153974,
+    2.349551094438774
+   ],
+   "5-10": [
+    1.8588168556845253,
+    2.6216563751361015
+   ],
+   "10-15": [
+    1.7374890708443538,
+    2.6716841562118043
+   ],
+   "15-20": [
+    1.883912152590083,
+    2.6635955262288973
+   ],
+   "20-25": [
+    1.8829039241235408,
+    2.681043910588611
+   ],
+   "25-30": [
+    1.8635602520084615,
+    2.6741669669468773
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.4726507177153974,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.20085380627291977,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6661793736208512,
+  "max_extent_30_m": 0.6709792925605568,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.979999999999668,
+  "t3_whole_robot": 11.92000000000065
+ },
+ {
+  "run": "race24-legs-forever-b2",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.42167187500001546,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 8.3,
+  "lat_at_3m": 0.05497923266245261,
+  "yaw_at_3m_deg": 0.1835699570020642,
+  "max_abs_lat_to_3m": 0.05497923266245261,
+  "lat_30": 0.04112476652985249,
+  "yaw_30_deg": -0.4609085490915194,
+  "max_abs_lat_30": 0.060785270886205355,
+  "max_abs_yaw_30_deg": 2.830319693721154,
+  "fwd_30": 11.204828774013112,
+  "leg_min_early_cm": 1.1304608419821183,
+  "leg_min_late_cm": 1.0499488100213459,
+  "leg_min_to_3m_cm": 1.2344366741375552,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2528054470551973,
+  "clear_min_late_cm": 2.2403095202948955,
+  "clear_min_to_3m_cm": 2.2881300330984446,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.2344366741375552,
+    2.3124297344964675
+   ],
+   "5-10": [
+    1.4546722372595244,
+    2.275174527375248
+   ],
+   "10-15": [
+    1.1304608419821183,
+    2.2528054470551973
+   ],
+   "15-20": [
+    1.0499488100213459,
+    2.2403095202948955
+   ],
+   "20-25": [
+    1.615368056373922,
+    2.2676425303837635
+   ],
+   "25-30": [
+    1.6897497154341614,
+    2.285637764411072
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.2344366741375552,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.22846479819224713,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6611485239246983,
+  "max_extent_30_m": 0.6662324454943854,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.119999999999381,
+  "t3_whole_robot": 10.740000000000256
+ },
+ {
+  "run": "race24-legs-forever-b2",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.4109997089999524,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.06,
+  "lat_at_3m": 0.05169456032751151,
+  "yaw_at_3m_deg": 0.18064472180308513,
+  "max_abs_lat_to_3m": 0.05839665799240298,
+  "lat_30": 0.055144399953546766,
+  "yaw_30_deg": -1.5123564728849572,
+  "max_abs_lat_30": 0.07758477627205067,
+  "max_abs_yaw_30_deg": 2.8646425605197967,
+  "fwd_30": 10.249143060026231,
+  "leg_min_early_cm": 2.1486425501347557,
+  "leg_min_late_cm": 2.226247318192762,
+  "leg_min_to_3m_cm": 2.1486425501347557,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.571511970968115,
+  "clear_min_late_cm": 3.718032441034365,
+  "clear_min_to_3m_cm": 2.571511970968115,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    2.285826850111896,
+    2.571511970968115
+   ],
+   "5-10": [
+    2.1486425501347557,
+    3.6509107970942187
+   ],
+   "10-15": [
+    2.3686894792870197,
+    3.750270138549622
+   ],
+   "15-20": [
+    2.2708440733320066,
+    3.719349576677886
+   ],
+   "20-25": [
+    2.226247318192762,
+    3.7218182224333587
+   ],
+   "25-30": [
+    2.3581489405966956,
+    3.718032441034365
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 2.1486425501347557,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.2013806311085487,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6669957995457064,
+  "max_extent_30_m": 0.685072142735355,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.979999999999668,
+  "t3_whole_robot": 11.900000000000643
+ },
+ {
+  "run": "race24-legs-forever-b2",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.8817031250000582,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.32,
+  "lat_at_3m": -0.03724100948586926,
+  "yaw_at_3m_deg": 0.6442137675847142,
+  "max_abs_lat_to_3m": 0.0403667824055743,
+  "lat_30": 0.049112007820155,
+  "yaw_30_deg": -3.491867362369719,
+  "max_abs_lat_30": 0.07096914908509418,
+  "max_abs_yaw_30_deg": 4.0896843640356755,
+  "fwd_30": 9.998362816700514,
+  "leg_min_early_cm": 1.640262814709679,
+  "leg_min_late_cm": 0.4710738849968973,
+  "leg_min_to_3m_cm": 1.7409215455293878,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.015978695073235686,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": 19.819999999999894,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.761688053620126,
+  "clear_min_late_cm": 2.5434021857141427,
+  "clear_min_to_3m_cm": 2.761688053620126,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.7409215455293878,
+    2.761688053620126
+   ],
+   "5-10": [
+    1.7682398487858062,
+    3.035200982342699
+   ],
+   "10-15": [
+    1.640262814709679,
+    3.34611241661804
+   ],
+   "15-20": [
+    0.4710738849968973,
+    2.7963044597711493
+   ],
+   "20-25": [
+    0.9049908680615556,
+    2.672817540789062
+   ],
+   "25-30": [
+    0.6501005485238998,
+    2.5434021857141427
+   ]
+  },
+  "leg_first_rule_from0_s": 19.819999999999894,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.7409215455293878,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.20962125681233615,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6495960914179246,
+  "max_extent_30_m": 0.6757317099283345,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 9.039999999999688,
+  "t3_whole_robot": 12.080000000000704
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.4183946669999159,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.16,
+  "lat_at_3m": 0.028015071579255913,
+  "yaw_at_3m_deg": -2.5515360052855085,
+  "max_abs_lat_to_3m": 0.052687674276694234,
+  "lat_30": -0.045402998814965775,
+  "yaw_30_deg": -2.679747061439516,
+  "max_abs_lat_30": 0.07555138555457233,
+  "max_abs_yaw_30_deg": 5.269691062157048,
+  "fwd_30": 10.287429581720065,
+  "leg_min_early_cm": 3.835117640797296,
+  "leg_min_late_cm": 6.420496818735352,
+  "leg_min_to_3m_cm": 3.835117640797296,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2734565052576294,
+  "clear_min_late_cm": 2.2426509469785825,
+  "clear_min_to_3m_cm": 2.2734565052576294,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    3.835117640797296,
+    2.2734565052576294
+   ],
+   "5-10": [
+    4.950844030208767,
+    2.312847513976948
+   ],
+   "10-15": [
+    4.725382427815663,
+    2.407601355161669
+   ],
+   "15-20": [
+    6.436695757884918,
+    2.281166379571456
+   ],
+   "20-25": [
+    6.420496818735352,
+    2.3712514004069716
+   ],
+   "25-30": [
+    6.4625040563351925,
+    2.2426509469785825
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 3.835117640797296,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.12309333739336326,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6454351139492829,
+  "max_extent_30_m": 0.6721262853764102,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.579999999999535,
+  "t3_whole_robot": 11.780000000000603
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.4439549169999282,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 8.26,
+  "lat_at_3m": 0.056678505082255935,
+  "yaw_at_3m_deg": 4.981121997694967,
+  "max_abs_lat_to_3m": 0.09032265264364071,
+  "lat_30": 0.38168174228790114,
+  "yaw_30_deg": -0.18777512213476985,
+  "max_abs_lat_30": 0.40487994004050276,
+  "max_abs_yaw_30_deg": 7.503842097343362,
+  "fwd_30": 11.304824744774143,
+  "leg_min_early_cm": 1.5160868338462712,
+  "leg_min_late_cm": 4.8299149154964205,
+  "leg_min_to_3m_cm": 1.5160868338462712,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.106554400956352,
+  "clear_min_late_cm": 2.164911251748257,
+  "clear_min_to_3m_cm": 2.106554400956352,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": 12.060000000000697,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.5160868338462712,
+    2.106554400956352
+   ],
+   "5-10": [
+    5.967916049352002,
+    2.306930565548203
+   ],
+   "10-15": [
+    4.771520162039586,
+    2.2191945793894265
+   ],
+   "15-20": [
+    6.399878179702098,
+    2.224048593623336
+   ],
+   "20-25": [
+    5.1948052080587965,
+    2.164911251748257
+   ],
+   "25-30": [
+    4.8299149154964205,
+    2.1886507381112743
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.5160868338462712,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.16581821869290367,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6927959896934748,
+  "max_extent_30_m": 1.0048574845887441,
+  "lane_left_true_s": 13.700000000001245,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 7.699999999999374,
+  "t3_whole_robot": 10.760000000000263
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.43186504200002673,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.200000000000001,
+  "lat_at_3m": 0.010524158322310783,
+  "yaw_at_3m_deg": -3.0785221869147814,
+  "max_abs_lat_to_3m": 0.03415874695500571,
+  "lat_30": 0.3130935086036472,
+  "yaw_30_deg": 5.210120499641882,
+  "max_abs_lat_30": 0.33830771400307513,
+  "max_abs_yaw_30_deg": 9.524372108250793,
+  "fwd_30": 10.368765628165235,
+  "leg_min_early_cm": 3.867578430588475,
+  "leg_min_late_cm": 1.640420107165796,
+  "leg_min_to_3m_cm": 3.867578430588475,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.450307554312133,
+  "clear_min_late_cm": 2.6264846395043575,
+  "clear_min_to_3m_cm": 2.450307554312133,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": 19.36000000000015,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    5.686394814711879,
+    2.450307554312133
+   ],
+   "5-10": [
+    3.867578430588475,
+    2.6175937517794816
+   ],
+   "10-15": [
+    5.112579587902615,
+    2.6613847144184244
+   ],
+   "15-20": [
+    5.502669320776586,
+    2.6264846395043575
+   ],
+   "20-25": [
+    5.465929263432168,
+    2.6513536114276435
+   ],
+   "25-30": [
+    1.640420107165796,
+    2.6984151926565274
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 3.867578430588475,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.12935919986844152,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6317374526702156,
+  "max_extent_30_m": 0.9480911849112879,
+  "lane_left_true_s": 19.600000000000016,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.559999999999528,
+  "t3_whole_robot": 11.820000000000617
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.9034513750000315,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.44,
+  "lat_at_3m": 0.04481290709557926,
+  "yaw_at_3m_deg": 0.311810143099631,
+  "max_abs_lat_to_3m": 0.0677896878215139,
+  "lat_30": -0.3610716315518057,
+  "yaw_30_deg": -8.091772201482632,
+  "max_abs_lat_30": 0.3670407182965949,
+  "max_abs_yaw_30_deg": 11.150681530667141,
+  "fwd_30": 9.997094666650002,
+  "leg_min_early_cm": 1.6980044970947696,
+  "leg_min_late_cm": 1.0068308094363263,
+  "leg_min_to_3m_cm": 3.9086233470516007,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2003184236976496,
+  "clear_min_late_cm": 2.507628366442543,
+  "clear_min_to_3m_cm": 2.2003184236976496,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": 21.19999999999913,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    4.336005543458492,
+    2.135389602944718
+   ],
+   "5-10": [
+    3.9086233470516007,
+    2.3526282590387204
+   ],
+   "10-15": [
+    1.6980044970947696,
+    2.5317472990137353
+   ],
+   "15-20": [
+    1.0068308094363263,
+    2.5247270755850972
+   ],
+   "20-25": [
+    2.9963817946710125,
+    2.507628366442543
+   ],
+   "25-30": [
+    2.1195701892603283,
+    2.822980276915094
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 3.9086233470516007,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.11374817045230724,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6553740739996711,
+  "max_extent_30_m": 0.9829839156635118,
+  "lane_left_true_s": 21.33999999999905,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 8.919999999999648,
+  "t3_whole_robot": 12.420000000000817
+ },
+ {
+  "run": "race24-cpg",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.38204462500004865,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.52,
+  "lat_at_3m": -0.0045051747572349785,
+  "yaw_at_3m_deg": 0.04357467732360443,
+  "max_abs_lat_to_3m": 0.011756178178729466,
+  "lat_30": -0.005355548791668826,
+  "yaw_30_deg": 0.02243940847761909,
+  "max_abs_lat_30": 0.013717589153895106,
+  "max_abs_yaw_30_deg": 1.7710357253840812,
+  "fwd_30": 8.85083048078016,
+  "leg_min_early_cm": 1.6209016879997717,
+  "leg_min_late_cm": 5.22612676031925,
+  "leg_min_to_3m_cm": 1.6209016879997717,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.102302445149504,
+  "clear_min_late_cm": 2.2339293070316026,
+  "clear_min_to_3m_cm": 2.102302445149504,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.6209016879997717,
+    2.077720812718178
+   ],
+   "5-10": [
+    5.2658936397575395,
+    2.175278682727004
+   ],
+   "10-15": [
+    5.241642122697863,
+    2.2377834649856823
+   ],
+   "15-20": [
+    5.257627573455964,
+    2.2339293070316026
+   ],
+   "20-25": [
+    5.22612676031925,
+    2.2378126583572624
+   ],
+   "25-30": [
+    5.2320983666934575,
+    2.2385889438624615
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.6209016879997717,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.16909065618141028,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6194667757434985,
+  "max_extent_30_m": 0.6217404184847473,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.120000000000049,
+  "t3_whole_robot": 13.500000000001178
+ },
+ {
+  "run": "race24-cpg",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.3916418750000048,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.620000000000001,
+  "lat_at_3m": 0.0011971028734210976,
+  "yaw_at_3m_deg": -0.16596242011746004,
+  "max_abs_lat_to_3m": 0.00645535947124219,
+  "lat_30": 0.00880793548222562,
+  "yaw_30_deg": 0.21138478081949658,
+  "max_abs_lat_30": 0.008884638249644186,
+  "max_abs_yaw_30_deg": 0.6728180101053924,
+  "fwd_30": 9.628721142230495,
+  "leg_min_early_cm": 1.0926115818199682,
+  "leg_min_late_cm": 4.627964785901717,
+  "leg_min_to_3m_cm": 1.0926115818199682,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2182417647070434,
+  "clear_min_late_cm": 2.2528163181254572,
+  "clear_min_to_3m_cm": 2.2182417647070434,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.056671122466704,
+    2.209704110016633
+   ],
+   "5-10": [
+    4.2696604626035315,
+    2.2638723419245816
+   ],
+   "10-15": [
+    4.654677001256048,
+    2.2511178417824698
+   ],
+   "15-20": [
+    4.627964785901717,
+    2.2555237260161447
+   ],
+   "20-25": [
+    4.749466622940714,
+    2.253751757853286
+   ],
+   "25-30": [
+    4.728499502027802,
+    2.2528163181254572
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.056671122466704,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.20242853215190176,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.613990666678964,
+  "max_extent_30_m": 0.6164653719682297,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 9.379999999999802,
+  "t3_whole_robot": 12.420000000000817
+ },
+ {
+  "run": "race24-cpg",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.38783229099999517,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.48,
+  "lat_at_3m": -0.004199112560997685,
+  "yaw_at_3m_deg": -0.10969479774835822,
+  "max_abs_lat_to_3m": 0.011081212289012477,
+  "lat_30": -0.0009566961887514788,
+  "yaw_30_deg": -0.13955430480755082,
+  "max_abs_lat_30": 0.01173359653408672,
+  "max_abs_yaw_30_deg": 1.3172325779093461,
+  "fwd_30": 8.923249758463347,
+  "leg_min_early_cm": 1.8989432355161442,
+  "leg_min_late_cm": 5.065784422085906,
+  "leg_min_to_3m_cm": 1.8989432355161442,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.17416159900918,
+  "clear_min_late_cm": 2.534907600924525,
+  "clear_min_to_3m_cm": 2.17416159900918,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.675764040574543,
+    2.1529082425725177
+   ],
+   "5-10": [
+    3.422647904296875,
+    2.470286487009644
+   ],
+   "10-15": [
+    5.122159683555474,
+    2.486433579659466
+   ],
+   "15-20": [
+    5.065784422085906,
+    2.5397744330719063
+   ],
+   "20-25": [
+    5.114829197393496,
+    2.535066957292164
+   ],
+   "25-30": [
+    5.113803580331443,
+    2.534907600924525
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.675764040574543,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.1746741793333301,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6190162408393076,
+  "max_extent_30_m": 0.6194661628484767,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.080000000000036,
+  "t3_whole_robot": 13.460000000001164
+ },
+ {
+  "run": "race24-cpg",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.8845386250000047,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 11.08,
+  "lat_at_3m": 0.009307549393463793,
+  "yaw_at_3m_deg": -0.23200440640040873,
+  "max_abs_lat_to_3m": 0.019489450447565403,
+  "lat_30": -0.024353070842919933,
+  "yaw_30_deg": -1.4829666627252909,
+  "max_abs_lat_30": 0.03364074944450256,
+  "max_abs_yaw_30_deg": 2.7278360907663908,
+  "fwd_30": 8.457547783796816,
+  "leg_min_early_cm": 1.0937764615828447,
+  "leg_min_late_cm": 1.5784250067883814,
+  "leg_min_to_3m_cm": 1.0937764615828447,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.042998875721023,
+  "clear_min_late_cm": 1.9558781515052235,
+  "clear_min_to_3m_cm": 2.0480731413852538,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0039946737683089215,
+  "clear_first_rule_s": 24.83999999999711,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    1.0937764615828447,
+    2.1780223233433547
+   ],
+   "5-10": [
+    2.7584482417547354,
+    2.0480731413852538
+   ],
+   "10-15": [
+    1.9114461043745563,
+    2.042998875721023
+   ],
+   "15-20": [
+    1.6354859177393357,
+    2.204402554493409
+   ],
+   "20-25": [
+    4.625619453406358,
+    1.9558781515052235
+   ],
+   "25-30": [
+    1.5784250067883814,
+    1.9949630063992756
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.0937764615828447,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.15164251805181364,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6252969618899069,
+  "max_extent_30_m": 0.6426311430952041,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.640000000000223,
+  "t3_whole_robot": 14.080000000001371
+ },
+ {
+  "run": "fast-l-robust",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.3682147920000034,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 11.26,
+  "lat_at_3m": -0.010188002656936425,
+  "yaw_at_3m_deg": -0.41384103696704966,
+  "max_abs_lat_to_3m": 0.016347397173619584,
+  "lat_30": -0.0070895612934834045,
+  "yaw_30_deg": -0.7881280455559795,
+  "max_abs_lat_30": 0.016347397173619584,
+  "max_abs_yaw_30_deg": 3.7957081690920713,
+  "fwd_30": 8.26191303454765,
+  "leg_min_early_cm": 6.861930585759541,
+  "leg_min_late_cm": 10.0,
+  "leg_min_to_3m_cm": 6.861930585759541,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.839671114267849,
+  "clear_min_late_cm": 3.105254176149687,
+  "clear_min_to_3m_cm": 2.839671114267849,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    6.398898477671063,
+    2.839671114267849
+   ],
+   "5-10": [
+    10.0,
+    2.945200407432999
+   ],
+   "10-15": [
+    10.0,
+    3.145092760030958
+   ],
+   "15-20": [
+    10.0,
+    3.1292641806446984
+   ],
+   "20-25": [
+    10.0,
+    3.105254176149687
+   ],
+   "25-30": [
+    10.0,
+    3.1331575582768165
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 2.02666599373772,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.11916564796905314,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6212669578767704,
+  "max_extent_30_m": 0.624285232446061,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.860000000000296,
+  "t3_whole_robot": 14.760000000001599
+ },
+ {
+  "run": "fast-l-robust",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.40335337500005153,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.200000000000001,
+  "lat_at_3m": -0.008199866100844326,
+  "yaw_at_3m_deg": -0.05476082437810928,
+  "max_abs_lat_to_3m": 0.015118357772508658,
+  "lat_30": 0.0017927449811787144,
+  "yaw_30_deg": -1.097751980574011,
+  "max_abs_lat_30": 0.015118357772508658,
+  "max_abs_yaw_30_deg": 2.5050191328693723,
+  "fwd_30": 9.0300852893787,
+  "leg_min_early_cm": 5.569977045797326,
+  "leg_min_late_cm": 9.961499460751202,
+  "leg_min_to_3m_cm": 5.569977045797326,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.577869685050392,
+  "clear_min_late_cm": 2.7408573770661486,
+  "clear_min_to_3m_cm": 2.577869685050392,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    5.569977045797326,
+    2.7673707613342815
+   ],
+   "5-10": [
+    9.895738697489133,
+    2.577869685050392
+   ],
+   "10-15": [
+    10.0,
+    2.715665872154132
+   ],
+   "15-20": [
+    10.0,
+    2.757806326085457
+   ],
+   "20-25": [
+    9.961499460751202,
+    2.7456457480105856
+   ],
+   "25-30": [
+    9.980714979879728,
+    2.7408573770661486
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 2.008689172571226,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.1568723799790959,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6221150237573284,
+  "max_extent_30_m": 0.6221150237573284,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.100000000000042,
+  "t3_whole_robot": 13.260000000001098
+ },
+ {
+  "run": "fast-l-robust",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.3930878329999814,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.84,
+  "lat_at_3m": -0.002947616698140551,
+  "yaw_at_3m_deg": -1.5346603495034292,
+  "max_abs_lat_to_3m": 0.012868038328357074,
+  "lat_30": -0.014971768723666542,
+  "yaw_30_deg": -0.7714988561930282,
+  "max_abs_lat_30": 0.01895460542213095,
+  "max_abs_yaw_30_deg": 3.300112004805547,
+  "fwd_30": 8.607827060252903,
+  "leg_min_early_cm": 6.001795893774588,
+  "leg_min_late_cm": 7.961572289314496,
+  "leg_min_to_3m_cm": 6.001795893774588,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.9275220035007097,
+  "clear_min_late_cm": 3.636764204979021,
+  "clear_min_to_3m_cm": 2.9275220035007097,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    6.001795893774588,
+    2.9275220035007097
+   ],
+   "5-10": [
+    6.635822321044261,
+    3.674799204748611
+   ],
+   "10-15": [
+    7.7730263576422,
+    3.572205773459589
+   ],
+   "15-20": [
+    8.040249237715399,
+    3.636764204979021
+   ],
+   "20-25": [
+    8.015258162579354,
+    3.6574985240031554
+   ],
+   "25-30": [
+    7.961572289314496,
+    3.683926153101909
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 2.1299226407575564,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.1218623483574475,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6203884045808231,
+  "max_extent_30_m": 0.6294283346146319,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.700000000000243,
+  "t3_whole_robot": 13.900000000001311
+ },
+ {
+  "run": "fast-l-robust",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.8832578750000266,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 11.52,
+  "lat_at_3m": 0.03812593443344028,
+  "yaw_at_3m_deg": 0.6539184844059907,
+  "max_abs_lat_to_3m": 0.05051622591004849,
+  "lat_30": -0.008562466936150885,
+  "yaw_30_deg": -3.586244557397438,
+  "max_abs_lat_30": 0.05051622591004849,
+  "max_abs_yaw_30_deg": 3.719738965998327,
+  "fwd_30": 7.94725449499819,
+  "leg_min_early_cm": 3.485382615568753,
+  "leg_min_late_cm": 7.987887076066948,
+  "leg_min_to_3m_cm": 3.485382615568753,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.661104179078092,
+  "clear_min_late_cm": 2.7326725354281116,
+  "clear_min_to_3m_cm": 2.661104179078092,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    3.485382615568753,
+    2.750567973870586
+   ],
+   "5-10": [
+    6.886457171390253,
+    2.661104179078092
+   ],
+   "10-15": [
+    9.096751176848349,
+    3.505413291053932
+   ],
+   "15-20": [
+    7.987887076066948,
+    2.7774822157531855
+   ],
+   "20-25": [
+    9.114195203275639,
+    3.0981533809420325
+   ],
+   "25-30": [
+    9.024411585175367,
+    2.7326725354281116
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 2.671259805213878,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.12956514606075567,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6590020741587427,
+  "max_extent_30_m": 0.6590020741587427,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 11.280000000000436,
+  "t3_whole_robot": 14.900000000001645
+ },
+ {
+  "run": "fast-l",
+  "terrain": "flat",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.38671145799992246,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.540000000000001,
+  "lat_at_3m": 0.01304158666621565,
+  "yaw_at_3m_deg": -0.2409552310572933,
+  "max_abs_lat_to_3m": 0.025016871360807123,
+  "lat_30": -0.0009476270904595468,
+  "yaw_30_deg": 0.7214658447606641,
+  "max_abs_lat_30": 0.025016871360807123,
+  "max_abs_yaw_30_deg": 2.286364320811263,
+  "fwd_30": 8.73634767581063,
+  "leg_min_early_cm": 3.1293761963963225,
+  "leg_min_late_cm": 5.622201666623475,
+  "leg_min_to_3m_cm": 3.1293761963963225,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.0995043594657194,
+  "clear_min_late_cm": 2.1941076884777067,
+  "clear_min_to_3m_cm": 2.0995043594657194,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    2.4378433459399487,
+    2.0995043594657194
+   ],
+   "5-10": [
+    5.336531459761869,
+    2.147274402819593
+   ],
+   "10-15": [
+    5.533889884054223,
+    2.171624619884447
+   ],
+   "15-20": [
+    5.6362851244207395,
+    2.2009223789308447
+   ],
+   "20-25": [
+    5.660424422142216,
+    2.203409233895079
+   ],
+   "25-30": [
+    5.622201666623475,
+    2.1941076884777067
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.1379650986429395,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.15843888993638497,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.629821815816396,
+  "max_extent_30_m": 0.629821815816396,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.300000000000109,
+  "t3_whole_robot": 13.880000000001305
+ },
+ {
+  "run": "fast-l",
+  "terrain": "linoleum",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.4019132500000069,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 9.540000000000001,
+  "lat_at_3m": 0.009663594249985316,
+  "yaw_at_3m_deg": 0.2774905999672469,
+  "max_abs_lat_to_3m": 0.0203048501297673,
+  "lat_30": 0.0017968392477857658,
+  "yaw_30_deg": 0.8041315134984413,
+  "max_abs_lat_30": 0.0203048501297673,
+  "max_abs_yaw_30_deg": 1.3349739888974645,
+  "fwd_30": 9.701282882870764,
+  "leg_min_early_cm": 3.733913378626488,
+  "leg_min_late_cm": 5.358907289105364,
+  "leg_min_to_3m_cm": 3.733913378626488,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.134888279363947,
+  "clear_min_late_cm": 2.269063933560531,
+  "clear_min_to_3m_cm": 2.134888279363947,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    2.8791807890681502,
+    2.134888279363947
+   ],
+   "5-10": [
+    5.3428705597407085,
+    2.2576120748158477
+   ],
+   "10-15": [
+    5.378400504846378,
+    2.264497952971028
+   ],
+   "15-20": [
+    5.358907289105364,
+    2.269063933560531
+   ],
+   "20-25": [
+    5.391836026814055,
+    2.269613389558948
+   ],
+   "25-30": [
+    5.377462603458503,
+    2.2707981569107383
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.0689503825392086,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.18751973680227924,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6280747255207575,
+  "max_extent_30_m": 0.6280747255207575,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 9.559999999999862,
+  "t3_whole_robot": 12.360000000000797
+ },
+ {
+  "run": "fast-l",
+  "terrain": "carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.3895735840000043,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.200000000000001,
+  "lat_at_3m": 0.006801236275619102,
+  "yaw_at_3m_deg": -1.0233547583275338,
+  "max_abs_lat_to_3m": 0.021754693185275824,
+  "lat_30": -0.009707929410948153,
+  "yaw_30_deg": 0.5253687436558944,
+  "max_abs_lat_30": 0.021754693185275824,
+  "max_abs_yaw_30_deg": 2.174191574355123,
+  "fwd_30": 9.185465792819723,
+  "leg_min_early_cm": 3.2699862378217723,
+  "leg_min_late_cm": 5.705480053502388,
+  "leg_min_to_3m_cm": 3.2699862378217723,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.157752621488517,
+  "clear_min_late_cm": 2.8206284233769168,
+  "clear_min_to_3m_cm": 2.157752621488517,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    2.546717830301348,
+    2.157752621488517
+   ],
+   "5-10": [
+    5.569451169307043,
+    2.8631665544224814
+   ],
+   "10-15": [
+    5.764109864441253,
+    2.781950059076506
+   ],
+   "15-20": [
+    5.7427864387183645,
+    2.8206284233769168
+   ],
+   "20-25": [
+    5.732664505540484,
+    2.856730167729779
+   ],
+   "25-30": [
+    5.705480053502388,
+    2.858521023270981
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.522065695694203,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.16109669312919325,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6277416744520942,
+  "max_extent_30_m": 0.6277416744520942,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.180000000000069,
+  "t3_whole_robot": 13.320000000001118
+ },
+ {
+  "run": "fast-l",
+  "terrain": "rugged_carpet",
+  "k": 0,
+  "scenario": {
+   "friction_scale": 1.0,
+   "servo_scale": 1.0,
+   "extra_delay": 0.0,
+   "extra_payload": 0.0,
+   "phase": 0.0,
+   "bump_seed": null
+  },
+  "wall": 0.8510014580000416,
+  "failed": false,
+  "fitness15_like": null,
+  "t3": 10.68,
+  "lat_at_3m": -0.013770050162189029,
+  "yaw_at_3m_deg": 0.45036599883486805,
+  "max_abs_lat_to_3m": 0.02124013973089986,
+  "lat_30": -0.02334880796057014,
+  "yaw_30_deg": -0.15152545531939463,
+  "max_abs_lat_30": 0.04603291318427286,
+  "max_abs_yaw_30_deg": 3.0395154308714782,
+  "fwd_30": 8.66346664218209,
+  "leg_min_early_cm": 2.6761422406548485,
+  "leg_min_late_cm": 4.853957969800222,
+  "leg_min_to_3m_cm": 2.6761422406548485,
+  "leg_frac_rule_early": 0.0,
+  "leg_frac_rule_late": 0.0,
+  "leg_frac_touch_early": 0.0,
+  "leg_frac_touch_late": 0.0,
+  "leg_first_rule_s": null,
+  "leg_first_touch_s": null,
+  "clear_min_early_cm": 2.2550919852202833,
+  "clear_min_late_cm": 2.0901921077941363,
+  "clear_min_to_3m_cm": 2.2550919852202833,
+  "clear_frac_rule_early": 0.0,
+  "clear_frac_rule_late": 0.0,
+  "clear_first_rule_s": null,
+  "lane_left_s": null,
+  "windows_min_leg_clear_cm": {
+   "0-5": [
+    2.273077689167912,
+    2.279858824639483
+   ],
+   "5-10": [
+    4.6942014263253204,
+    2.2550919852202833
+   ],
+   "10-15": [
+    6.172479697055528,
+    2.494033696027426
+   ],
+   "15-20": [
+    4.853957969800222,
+    2.1346449838945585
+   ],
+   "20-25": [
+    5.169148253401688,
+    2.0901921077941363
+   ],
+   "25-30": [
+    5.286404702442117,
+    2.2794707376633214
+   ]
+  },
+  "leg_first_rule_from0_s": null,
+  "leg_first_touch_from0_s": null,
+  "leg_min_from0_to_3m_cm": 1.344231336298365,
+  "leg_frac_rule_from0_to_3m": 0.0,
+  "leg_rule_broken_before_3m": false,
+  "leg_touch_before_3m": false,
+  "clear_broken_before_3m": false,
+  "forward_at_1s": 0.1505611126875817,
+  "rest_width_m": 1.2000000000000004,
+  "rest_length_m": 0.8414213390773291,
+  "max_extent_to_3m_m": 0.6310681367417322,
+  "max_extent_30_m": 0.6499676777539315,
+  "lane_left_true_s": null,
+  "lane_left_before_3m": false,
+  "t3_front_edge": 10.380000000000136,
+  "t3_whole_robot": 13.980000000001338
+ }
+]

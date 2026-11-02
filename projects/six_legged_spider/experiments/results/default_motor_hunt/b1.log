@@ -1,0 +1,42 @@
+2688
+wall 211.99361515045166
+best overall
+t3=12.9 v15=0.234 lat=0.06 yaw=0.04 clear=2.4cm low=0.00 gap=-0.1cm close=0.18 lane=1.36 fit=2.08 fail=False | f=0.75 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=square
+t3=13.22 v15=0.226 lat=0.17 yaw=0.08 clear=2.8cm low=0.00 gap=-0.2cm close=0.11 lane=1.59 fit=2.22 fail=False | f=0.75 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.75 knee_shape=sine
+t3=DNF v15=0.195 lat=0.42 yaw=0.15 clear=2.7cm low=0.00 gap=-0.5cm close=0.34 lane=2.09 fit=0.48 fail=False | f=0.5 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=sine
+t3=DNF v15=0.185 lat=-0.08 yaw=-0.00 clear=2.1cm low=0.00 gap=-0.6cm close=0.34 lane=1.38 fit=0.51 fail=False | f=0.5 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=square
+t3=DNF v15=0.183 lat=-0.09 yaw=-0.04 clear=2.3cm low=0.00 gap=1.9cm close=0.00 lane=1.40 fit=2.69 fail=False | f=0.75 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=sine
+t3=DNF v15=0.183 lat=0.39 yaw=0.18 clear=2.6cm low=0.00 gap=-0.5cm close=0.41 lane=2.05 fit=-0.06 fail=False | f=0.5 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.182 lat=0.41 yaw=0.18 clear=2.5cm low=0.00 gap=-0.8cm close=0.56 lane=2.03 fit=-0.84 fail=False | f=0.5 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.178 lat=0.13 yaw=-0.03 clear=3.2cm low=0.00 gap=-0.6cm close=0.53 lane=1.47 fit=-0.56 fail=False | f=0.5 hip_shape=square knee_off=-1.2 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.173 lat=0.28 yaw=0.10 clear=3.2cm low=0.00 gap=-0.6cm close=0.41 lane=1.80 fit=-0.13 fail=False | f=0.5 hip_shape=sine knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.173 lat=-0.00 yaw=-0.02 clear=2.4cm low=0.00 gap=-0.4cm close=0.23 lane=1.25 fit=0.92 fail=False | f=0.5 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+t3=DNF v15=0.172 lat=0.28 yaw=0.16 clear=3.0cm low=0.00 gap=-0.5cm close=0.46 lane=1.78 fit=-0.40 fail=False | f=0.5 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+t3=DNF v15=0.167 lat=0.20 yaw=0.13 clear=2.5cm low=0.00 gap=-0.5cm close=0.45 lane=1.62 fit=-0.37 fail=False | f=0.5 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=sine
+best per f,shape (no rules)
+t3=DNF v15=0.185 lat=-0.08 yaw=-0.00 clear=2.1cm low=0.00 gap=-0.6cm close=0.34 lane=1.38 fit=0.51 fail=False | f=0.5 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=square
+  rules t3=DNF v15=0.015 lat=-0.00 yaw=0.01 clear=2.1cm low=0.00 gap=2.1cm close=0.00 lane=1.22 fit=0.22 fail=False | f=0.5 hip_shape=square knee_off=-0.6 knee_amp=0.25 knee_phase=0.25 knee_shape=square
+t3=DNF v15=0.195 lat=0.42 yaw=0.15 clear=2.7cm low=0.00 gap=-0.5cm close=0.34 lane=2.09 fit=0.48 fail=False | f=0.5 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=sine
+  rules t3=DNF v15=0.009 lat=0.01 yaw=0.00 clear=5.1cm low=0.00 gap=3.2cm close=0.00 lane=1.23 fit=0.12 fail=False | f=0.5 hip_shape=sine knee_off=-1.57 knee_amp=0.5 knee_phase=0.625 knee_shape=square
+t3=12.9 v15=0.234 lat=0.06 yaw=0.04 clear=2.4cm low=0.00 gap=-0.1cm close=0.18 lane=1.36 fit=2.08 fail=False | f=0.75 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=square
+  rules t3=DNF v15=0.062 lat=-0.00 yaw=0.01 clear=2.2cm low=0.00 gap=2.6cm close=0.00 lane=1.23 fit=0.93 fail=False | f=0.75 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.625 knee_shape=sine
+t3=DNF v15=0.183 lat=-0.09 yaw=-0.04 clear=2.3cm low=0.00 gap=1.9cm close=0.00 lane=1.40 fit=2.69 fail=False | f=0.75 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=sine
+  rules t3=DNF v15=0.183 lat=-0.09 yaw=-0.04 clear=2.3cm low=0.00 gap=1.9cm close=0.00 lane=1.40 fit=2.69 fail=False | f=0.75 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.875 knee_shape=sine
+t3=DNF v15=0.092 lat=0.09 yaw=0.15 clear=2.0cm low=0.01 gap=5.1cm close=0.00 lane=1.42 fit=0.76 fail=False | f=1 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.625 knee_shape=sine
+  rules t3=DNF v15=0.025 lat=0.02 yaw=0.02 clear=2.3cm low=0.00 gap=4.1cm close=0.00 lane=1.26 fit=0.36 fail=False | f=1 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.75 knee_shape=square
+t3=DNF v15=0.146 lat=-0.01 yaw=-0.01 clear=2.0cm low=0.00 gap=4.1cm close=0.00 lane=1.25 fit=2.18 fail=False | f=1 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+  rules t3=DNF v15=0.146 lat=-0.01 yaw=-0.01 clear=2.0cm low=0.00 gap=4.1cm close=0.00 lane=1.25 fit=2.18 fail=False | f=1 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+t3=DNF v15=0.038 lat=-0.02 yaw=-0.02 clear=1.2cm low=0.69 gap=10.0cm close=0.00 lane=1.24 fit=-3.37 fail=False | f=1.5 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+  rules t3=DNF v15=0.038 lat=0.00 yaw=-0.00 clear=3.5cm low=0.00 gap=1.6cm close=0.00 lane=1.23 fit=0.56 fail=False | f=1.5 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.0 knee_shape=sine
+t3=DNF v15=0.037 lat=-0.00 yaw=-0.03 clear=3.5cm low=0.00 gap=5.3cm close=0.00 lane=1.23 fit=0.55 fail=False | f=1.5 hip_shape=sine knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=sine
+  rules t3=DNF v15=0.037 lat=-0.00 yaw=-0.03 clear=3.5cm low=0.00 gap=5.3cm close=0.00 lane=1.23 fit=0.55 fail=False | f=1.5 hip_shape=sine knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=sine
+t3=DNF v15=0.011 lat=-0.03 yaw=0.19 clear=2.4cm low=0.00 gap=-0.3cm close=0.88 lane=1.24 fit=-4.81 fail=False | f=2 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+t3=DNF v15=0.018 lat=-0.00 yaw=-0.01 clear=2.1cm low=0.00 gap=4.1cm close=0.00 lane=1.22 fit=0.26 fail=False | f=2 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=sine
+  rules t3=DNF v15=0.018 lat=-0.00 yaw=-0.01 clear=2.1cm low=0.00 gap=4.1cm close=0.00 lane=1.22 fit=0.26 fail=False | f=2 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.0 knee_shape=sine
+t3=DNF v15=0.003 lat=-0.00 yaw=-0.01 clear=1.9cm low=1.00 gap=10.0cm close=0.00 lane=1.22 fit=-5.45 fail=False | f=3 hip_shape=square knee_off=-0.6 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+  rules t3=DNF v15=0.003 lat=-0.00 yaw=0.01 clear=2.0cm low=0.00 gap=7.3cm close=0.00 lane=1.21 fit=0.05 fail=False | f=3 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.0 knee_shape=square
+t3=DNF v15=0.003 lat=0.00 yaw=-0.03 clear=2.0cm low=1.00 gap=8.2cm close=0.00 lane=1.21 fit=-5.46 fail=False | f=3 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.25 knee_shape=square
+  rules t3=DNF v15=0.002 lat=0.00 yaw=-0.00 clear=2.0cm low=0.00 gap=10.0cm close=0.00 lane=1.21 fit=0.04 fail=False | f=3 hip_shape=sine knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.006 lat=-0.09 yaw=0.24 clear=2.0cm low=0.00 gap=-0.1cm close=0.81 lane=1.28 fit=-4.54 fail=False | f=4 hip_shape=square knee_off=-0.9 knee_amp=1.0 knee_phase=0.125 knee_shape=square
+t3=DNF v15=0.002 lat=-0.01 yaw=-0.06 clear=1.9cm low=0.25 gap=10.0cm close=0.00 lane=1.25 fit=-1.75 fail=False | f=4 hip_shape=sine knee_off=-0.6 knee_amp=1.0 knee_phase=0.25 knee_shape=square
+  rules t3=DNF v15=0.000 lat=-0.00 yaw=0.01 clear=2.1cm low=0.00 gap=10.0cm close=0.00 lane=1.22 fit=0.00 fail=False | f=4 hip_shape=sine knee_off=-0.6 knee_amp=0.5 knee_phase=0.125 knee_shape=square

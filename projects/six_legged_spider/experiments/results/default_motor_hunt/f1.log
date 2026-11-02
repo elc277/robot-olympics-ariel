@@ -1,0 +1,18 @@
+race24-legs-forever slew5.82 t3 9.02 v15 0.340 steady 0.350 clear 2.2 gap 1.1 lane 1.25 hip_swing 0.598 hip_rate 0.857 fit 5.09
+race24-legs-forever noslew t3 8.8 v15 0.346 steady 0.351 clear 1.5 gap -0.9 lane 1.28 hip_swing 0.752 hip_rate 1.081 fit 2.00
+race24-cpg slew5.82 t3 10.52 v15 0.291 steady 0.302 clear 2.1 gap 1.6 lane 1.24 hip_swing 0.474 hip_rate 0.746 fit 4.36
+race24-cpg noslew t3 9.9 v15 0.308 steady 0.317 clear 2.2 gap 0.5 lane 1.24 hip_swing 0.501 hip_rate 0.762 fit 4.06
+open-loop tripod, square hip +-pi/2, slew vs noslew: best knee of 3x4x2
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be- │
+│ 4332-8953-78b779ad7dcf/scratchpad/phase6/f1.py:31 in <module>                │
+│                                                                              │
+│   28 │   for ko,ka in ((-.6,1.0),(-.3,1.3),(-.6,1.5)):                       │
+│   29 │     for kp in (0,.125,.25,.375,.5,.625,.75,.875):                     │
+│   30 │   │   for ks in ("square","sine"):                                    │
+│ ❱ 31 │   │     o=run(G(f=f,knee_off=ko,knee_amp=ka,knee_phase=kp,knee_shape= │
+│   32 │   │     if best is None or o['fw']>best[0]['fw']: best=(o,ko,ka,kp,ks │
+│   33 │   o,ko,ka,kp,ks=best                                                  │
+│   34 │   print(f,name,"v15 %.3f t3 %s clear %.1f gap %.1f lane %.2f"%(o['fw' │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TypeError: 'str' object is not callable

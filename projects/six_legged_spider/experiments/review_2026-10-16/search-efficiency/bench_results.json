@@ -1,0 +1,174 @@
+{
+  "rollout_cost_cpg": {
+    "flat": 0.12302899999997408,
+    "linoleum": 0.13015887500000645,
+    "carpet": 0.12774750000005497,
+    "rugged_carpet": 0.27992012499998964
+  },
+  "rollout_cost_legs": {
+    "flat": 0.13040204100002484,
+    "linoleum": 0.1378090409999686,
+    "carpet": 0.13422495899999376,
+    "rugged_carpet": 0.27515333400003783
+  },
+  "throughput_cpg": {
+    "4": {
+      "seconds": 5.588083707999999,
+      "rollouts": 96,
+      "rollouts_per_s": 17.17941337610328,
+      "s_per_24x4_generation": 5.588083707999999
+    },
+    "2": {
+      "seconds": 9.48428924999996,
+      "rollouts": 96,
+      "rollouts_per_s": 10.122002552800717,
+      "s_per_24x4_generation": 9.48428924999996
+    },
+    "1": {
+      "seconds": 5.475618124999983,
+      "rollouts": 32,
+      "rollouts_per_s": 5.8440890634607765,
+      "s_per_24x4_generation": 16.426854374999948
+    }
+  },
+  "throughput_legs": {
+    "4": {
+      "seconds": 5.952392458000077,
+      "rollouts": 96,
+      "rollouts_per_s": 16.12796882553922,
+      "s_per_24x4_generation": 5.952392458000077
+    },
+    "2": {
+      "seconds": 11.386218167000038,
+      "rollouts": 96,
+      "rollouts_per_s": 8.431245440055836,
+      "s_per_24x4_generation": 11.386218167000038
+    },
+    "1": {
+      "seconds": 6.492503250000027,
+      "rollouts": 32,
+      "rollouts_per_s": 4.928761491185987,
+      "s_per_24x4_generation": 19.47750975000008
+    }
+  },
+  "floor_corr_cpg": {
+    "flat": {
+      "flat": 1.0,
+      "linoleum": 0.29,
+      "carpet": -0.21,
+      "rugged_carpet": 0.18,
+      "mean": 0.3,
+      "mean_of_others": 0.99
+    },
+    "linoleum": {
+      "flat": 0.29,
+      "linoleum": 1.0,
+      "carpet": -0.07,
+      "rugged_carpet": -0.07,
+      "mean": 0.12,
+      "mean_of_others": 0.96
+    },
+    "carpet": {
+      "flat": -0.21,
+      "linoleum": -0.07,
+      "carpet": 1.0,
+      "rugged_carpet": 0.03,
+      "mean": 0.01,
+      "mean_of_others": 1.0
+    },
+    "rugged_carpet": {
+      "flat": 0.18,
+      "linoleum": -0.07,
+      "carpet": 0.03,
+      "rugged_carpet": 1.0,
+      "mean": 0.95,
+      "mean_of_others": 0.16
+    }
+  },
+  "floor_corr_legs": {
+    "flat": {
+      "flat": 1.0,
+      "linoleum": -0.2,
+      "carpet": -0.15,
+      "rugged_carpet": -0.02,
+      "mean": -0.15,
+      "mean_of_others": 0.99
+    },
+    "linoleum": {
+      "flat": -0.2,
+      "linoleum": 1.0,
+      "carpet": -0.13,
+      "rugged_carpet": -0.05,
+      "mean": 0.43,
+      "mean_of_others": 0.76
+    },
+    "carpet": {
+      "flat": -0.15,
+      "linoleum": -0.13,
+      "carpet": 1.0,
+      "rugged_carpet": -0.47,
+      "mean": -0.46,
+      "mean_of_others": 0.97
+    },
+    "rugged_carpet": {
+      "flat": -0.02,
+      "linoleum": -0.05,
+      "carpet": -0.47,
+      "rugged_carpet": 1.0,
+      "mean": 0.75,
+      "mean_of_others": 0.19
+    }
+  },
+  "ruggedness_cpg": {
+    "0.0005": {
+      "mean": 4.2823422745881095,
+      "std": 0.10447525622940199,
+      "max": 4.411044120338671,
+      "min": 4.150457335768138
+    },
+    "0.002": {
+      "mean": 4.234198676971612,
+      "std": 0.09712543257924636,
+      "max": 4.415795247706298,
+      "min": 4.139584582543093
+    },
+    "0.008": {
+      "mean": 4.139408633845831,
+      "std": 0.1416911654490917,
+      "max": 4.2536093018256995,
+      "min": 3.8508605336668507
+    },
+    "0.03": {
+      "mean": 3.6497101500896676,
+      "std": 0.3030338179715626,
+      "max": 4.0365101429475185,
+      "min": 3.0435593502835703
+    }
+  },
+  "ruggedness_legs": {
+    "0.0005": {
+      "mean": 4.98740486179014,
+      "std": 0.13555527673464388,
+      "max": 5.205820772066408,
+      "min": 4.770252411904217
+    },
+    "0.002": {
+      "mean": 4.946556211061018,
+      "std": 0.08079870895537802,
+      "max": 5.074363016155135,
+      "min": 4.796026612700038
+    },
+    "0.008": {
+      "mean": 4.751096618257795,
+      "std": 0.2637555996052643,
+      "max": 5.06838124255815,
+      "min": 4.428551381606175
+    },
+    "0.03": {
+      "mean": 3.8611945808557446,
+      "std": 0.5813078001336779,
+      "max": 4.491012274122081,
+      "min": 2.8641964149675783
+    }
+  }
+}

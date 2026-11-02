@@ -1,0 +1,98 @@
+
+Raced with the ariel servo (30 s, time to 3 m in s; legs/body cm = smallest gap; * = evolved with this servo)
+run                                   fit    Hz   lino  carpet  rugged  legs cm  body cm
+*speed-ariel-knee45-thigh1-spine1-seed1  3.623  0.77   11.2    12.4    13.2      1.6      2.6
+*speed-ariel-knee45-thigh1-spine1   3.478  0.83   11.9    13.1    13.8      1.2      2.0 LOW
+*speed-ariel-knee45-thigh1-spine1-seed2  3.332  0.87   12.0    13.8    14.7      1.6      2.8
+*speed-ariel-knee45-spine1          2.785  0.75   14.2    16.1    17.9      0.9      2.1 LEGS
+*speed-ariel-thigh1-spine2          2.725  0.81   14.4    16.7    19.4      3.5     -0.0 LOW
+*speed-ariel-knee45-spine1-seed2    2.718  0.83   15.0    16.4    17.5      1.4      2.1
+*speed-ariel-knee45-spine1-seed1    2.682  0.78   14.9    17.0    18.1      1.6      1.2 LOW
+*speed-ariel-thigh1-spine1          2.672  0.84   14.4    18.0    18.1      2.1      2.1
+*speed-ariel-thigh1-spine1-seed2    2.670  0.87   14.6    17.4    17.9      1.9      2.1
+*speed-ariel-thigh1-spine1-seed1    2.659  0.85   14.4    17.5    18.4      0.9      2.0 LEGS
+*speed-ariel-thigh0-spine1          2.335  0.77   16.7    19.4    20.6      1.4      2.0
+*speed-ariel-thigh1-spine0          2.326  0.81   16.8    20.1    19.9      1.2      2.3
+*speed-ariel-thigh0-spine0          2.238  0.84   18.0    20.2    20.8      1.2      2.0
+*speed-ariel-thigh0-spine2          2.140  0.76   18.4    21.7    22.6      >10      2.0
+ speed-datasheet-thigh1-spine2     16.861  1.99    DNF     DNF     DNF      >10     -0.0 LOW
+ speed-datasheet-thigh1-spine1     16.547  1.99    DNF     DNF     DNF      >10      0.0 LOW
+ speed-geared-knee45-thigh1-spine1 15.696  1.98    DNF     DNF     DNF     -0.1      0.1 LEGS LOW
+ speed-datasheet-thigh1-spine0     15.426  1.99    DNF     DNF     DNF      1.5      0.0 LOW
+ speed-geared-thigh1-spine2        14.584  1.75    DNF     DNF     DNF      >10     -0.0 LOW
+ speed-geared-thigh1-spine1        14.443  1.99    DNF     DNF     DNF      >10      0.0 LOW
+ speed-datasheet-knee45-spine1     13.789  1.98    DNF     DNF     DNF      3.2      0.9 LOW
+ speed-datasheet-thigh0-spine2     13.370  1.98    DNF     DNF     DNF      >10     -0.0 LOW
+ speed-datasheet-thigh0-spine0     12.203  1.98    DNF     DNF     DNF      7.5     -0.0 LOW
+ speed-geared-thigh0-spine2        12.058  2.00    DNF     DNF     DNF      >10     -0.0 LOW
+ speed-geared-thigh0-spine1        11.730  1.96    DNF     DNF     DNF      6.3     -0.0 LOW
+ speed-geared-thigh1-spine0        11.264  2.00    DNF     DNF     DNF      1.6     -0.0 LOW
+ speed-geared-knee45-spine1        11.260  1.92    DNF     DNF     DNF      7.1      1.5 LOW
+ speed-datasheet-thigh0-spine1     11.045  1.95    DNF     DNF     DNF      >10     -0.0 LOW
+ speed-geared-thigh0-spine0         8.759  1.95    DNF     DNF     DNF      6.3      1.0 LOW
+
+Raced with the datasheet servo (30 s, time to 3 m in s; legs/body cm = smallest gap; * = evolved with this servo)
+run                                   fit    Hz   lino  carpet  rugged  legs cm  body cm
+*speed-datasheet-thigh1-spine2     16.861  1.99    2.8     3.2     3.4      1.3      4.0 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-datasheet-thigh1-spine1     16.547  1.99    2.9     3.3     3.4     -0.8      4.4 FAILED(rugged_carpet (off the floor after 3 m)) LEGS
+*speed-datasheet-thigh1-spine0     15.426  1.99    3.0     3.4     3.7      1.6      4.7 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-datasheet-knee45-spine1     13.789  1.98    3.1     3.5     3.9      3.6      2.1 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-datasheet-thigh0-spine2     13.370  1.98    3.1     3.7     3.8      2.0      2.4 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-datasheet-thigh0-spine0     12.203  1.98    3.6     4.1     4.3      1.9      4.0 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-datasheet-thigh0-spine1     11.045  1.95    3.9     4.5     5.2      8.0      4.4
+ speed-geared-knee45-thigh1-spine1 15.696  1.98    3.0     3.3     3.3      1.3      3.2 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh1-spine2        14.584  1.75    3.1     3.6     3.7      1.2      3.0 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh1-spine1        14.443  1.99    3.2     3.7     3.8      3.1      4.4 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh0-spine2        12.058  2.00    3.4     4.0     4.2      3.7      3.0 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh0-spine1        11.730  1.96    3.6     4.2     4.3      2.8      2.9 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh1-spine0        11.264  2.00    4.1     4.6     5.1      2.6      6.7 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-knee45-spine1        11.260  1.92    3.9     4.5     4.3      2.3      5.1 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-geared-thigh0-spine0         8.759  1.95    5.0     5.5     5.6      1.2      6.1
+ speed-ariel-knee45-thigh1-spine1-seed1  3.623  0.77    4.9     5.2     5.7     -1.8      3.7 LEGS
+ speed-ariel-knee45-thigh1-spine1   3.478  0.83    8.2     8.7    10.0     -1.8      3.0 LEGS
+ speed-ariel-knee45-thigh1-spine1-seed2  3.332  0.87    8.3     8.6    10.7     -1.7     -0.0 LEGS LOW
+ speed-ariel-knee45-spine1          2.785  0.75    8.7     8.2     8.1     -1.1      0.7 LEGS LOW
+ speed-ariel-thigh1-spine2          2.725  0.81   10.5    11.0    10.8     -1.6      6.0 LEGS
+ speed-ariel-knee45-spine1-seed2    2.718  0.83   11.3    11.2    12.3     -1.6      1.3 LEGS LOW
+ speed-ariel-knee45-spine1-seed1    2.682  0.78    9.3     9.2     9.2     -1.3      2.4 LEGS
+ speed-ariel-thigh1-spine1          2.672  0.84    DNF     8.6     DNF     -1.4      4.1 LEGS
+ speed-ariel-thigh1-spine1-seed2    2.670  0.87    DNF     DNF     DNF     -1.4      6.7 LEGS
+ speed-ariel-thigh1-spine1-seed1    2.659  0.85    DNF     DNF     DNF     -1.5      6.8 LEGS
+ speed-ariel-thigh0-spine1          2.335  0.77   27.1    20.4    16.6     -1.1      4.6 LEGS
+ speed-ariel-thigh1-spine0          2.326  0.81   21.7     DNF    28.2     -1.8      6.5 LEGS
+ speed-ariel-thigh0-spine0          2.238  0.84    DNF     DNF     DNF     -1.9      4.9 LEGS
+ speed-ariel-thigh0-spine2          2.140  0.76   16.2    13.7    12.2     -0.6      6.3 LEGS
+
+Raced with the geared servo (30 s, time to 3 m in s; legs/body cm = smallest gap; * = evolved with this servo)
+run                                   fit    Hz   lino  carpet  rugged  legs cm  body cm
+*speed-geared-knee45-thigh1-spine1 15.696  1.98    3.0     3.3     3.3      1.3      3.2 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh1-spine2        14.584  1.75    3.1     3.6     3.7      1.2      3.0 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh1-spine1        14.443  1.99    3.2     3.7     3.8      3.1      4.4 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh0-spine2        12.058  2.00    3.4     4.0     4.2      3.7      3.0 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh0-spine1        11.730  1.96    3.6     4.2     4.3      2.8      2.9 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh1-spine0        11.264  2.00    4.1     4.6     5.1      2.6      6.7 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-knee45-spine1        11.260  1.92    3.9     4.5     4.3      2.3      5.1 FAILED(rugged_carpet (off the floor after 3 m))
+*speed-geared-thigh0-spine0         8.759  1.95    5.0     5.5     5.6      1.2      6.1
+ speed-datasheet-thigh1-spine2     16.861  1.99    3.7     4.3     4.6      7.2      5.4 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-datasheet-thigh1-spine1     16.547  1.99    3.7     4.3     4.6      8.6      4.9 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-datasheet-thigh1-spine0     15.426  1.99    3.6     4.2     4.3      5.9      4.8 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-datasheet-knee45-spine1     13.789  1.98    3.9     4.6     4.6      5.0      1.9 FAILED(rugged_carpet (off the floor after 3 m)) LOW
+ speed-datasheet-thigh0-spine2     13.370  1.98    3.7     4.3     4.6      5.3      4.1 FAILED(rugged_carpet (off the floor after 3 m))
+ speed-datasheet-thigh0-spine0     12.203  1.98    4.4     5.8     5.6      3.6      2.7
+ speed-datasheet-thigh0-spine1     11.045  1.95    5.1     6.6     7.6      >10      4.7
+ speed-ariel-knee45-thigh1-spine1-seed1  3.623  0.77    5.2     5.0     6.1     -1.6      3.7 LEGS
+ speed-ariel-knee45-thigh1-spine1   3.478  0.83    9.7    13.2    11.7     -1.4      0.0 LEGS LOW
+ speed-ariel-knee45-thigh1-spine1-seed2  3.332  0.87    9.4     8.3     9.5     -1.8      1.1 LEGS LOW
+ speed-ariel-knee45-spine1          2.785  0.75    7.6     8.2     8.0     -1.0      1.1 LEGS LOW
+ speed-ariel-thigh1-spine2          2.725  0.81    8.8     9.1    14.5     -1.4      7.4 LEGS
+ speed-ariel-knee45-spine1-seed2    2.718  0.83   12.6    14.3    14.4     -1.4     -0.1 LEGS LOW
+ speed-ariel-knee45-spine1-seed1    2.682  0.78    8.3    10.0     9.8     -1.3      1.9 LEGS LOW
+ speed-ariel-thigh1-spine1          2.672  0.84   11.6    12.5    18.0     -1.5      6.7 LEGS
+ speed-ariel-thigh1-spine1-seed2    2.670  0.87    DNF     DNF     DNF     -1.4      6.0 LEGS
+ speed-ariel-thigh1-spine1-seed1    2.659  0.85    DNF    20.8    20.9     -1.5      5.6 LEGS
+ speed-ariel-thigh0-spine1          2.335  0.77    DNF    29.6     DNF     -1.1      3.4 LEGS
+ speed-ariel-thigh1-spine0          2.326  0.81    DNF     DNF     DNF     -1.7     -0.9 LEGS LOW
+ speed-ariel-thigh0-spine0          2.238  0.84    DNF     DNF     DNF     -1.6      6.6 LEGS
+ speed-ariel-thigh0-spine2          2.140  0.76   12.4    11.4     9.5     -0.5      5.8 LEGS
+
+Saved /Users/user/Desktop/Research Robotics/experiments/results/spacing_speed.json

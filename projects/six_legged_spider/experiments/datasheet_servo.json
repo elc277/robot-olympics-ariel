@@ -1,0 +1,6 @@
+{
+  "_about": "A stiff servo shaped like the SER0019 datasheet, for experiments until the real servo is measured. Not a measurement: kp is chosen so the servo reaches full torque at about 6 degrees of error (a typical hobby-servo proportional band), and kv = stall torque / no-load speed (the motor's own back-EMF damping). The torque limit also makes the torque fall to zero at max_joint_speed (5.82 rad/s, the simulator default).",
+  "servo_kp": 13.0,
+  "servo_kv": 0.23,
+  "servo_torque_limit": 1.32
+}

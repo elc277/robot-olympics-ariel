@@ -1,0 +1,198 @@
+[
+ {
+  "gait": "speed-geared-steer2",
+  "course": null,
+  "exact": 4.14,
+  "raw": 4.28,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 1,
+  "exact": 3.88,
+  "raw": 3.92,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 2,
+  "exact": 4.38,
+  "raw": 4.5,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 3,
+  "exact": 3.52,
+  "raw": 3.5,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 4,
+  "exact": 3.7600000000000002,
+  "raw": 3.72,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 5,
+  "exact": 4.0,
+  "raw": 3.9,
+  "problems": []
+ },
+ {
+  "gait": "speed-geared-steer2",
+  "course": 6,
+  "exact": 4.84,
+  "raw": 4.62,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": null,
+  "exact": 3.5,
+  "raw": 3.48,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 1,
+  "exact": 3.48,
+  "raw": 3.46,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 2,
+  "exact": 3.56,
+  "raw": 3.7600000000000002,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 3,
+  "exact": 3.44,
+  "raw": 3.42,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 4,
+  "exact": 3.72,
+  "raw": 3.68,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 5,
+  "exact": 3.68,
+  "raw": 4.0600000000000005,
+  "problems": []
+ },
+ {
+  "gait": "race-cpg-24",
+  "course": 6,
+  "exact": 3.62,
+  "raw": 3.64,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": null,
+  "exact": 3.06,
+  "raw": 3.18,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 1,
+  "exact": 3.08,
+  "raw": 3.2,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 2,
+  "exact": 3.2,
+  "raw": 3.2,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 3,
+  "exact": 2.98,
+  "raw": 2.96,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 4,
+  "exact": 3.12,
+  "raw": 3.18,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 5,
+  "exact": 3.2,
+  "raw": 3.18,
+  "problems": []
+ },
+ {
+  "gait": "race-ds-legs",
+  "course": 6,
+  "exact": 3.1,
+  "raw": 3.22,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": null,
+  "exact": 11.700000000000001,
+  "raw": 11.58,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 1,
+  "exact": 11.540000000000001,
+  "raw": 11.64,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 2,
+  "exact": 12.1,
+  "raw": 12.48,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 3,
+  "exact": 11.200000000000001,
+  "raw": 11.6,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 4,
+  "exact": 11.76,
+  "raw": 11.78,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 5,
+  "exact": 11.66,
+  "raw": 11.42,
+  "problems": []
+ },
+ {
+  "gait": "race-legs-soft",
+  "course": 6,
+  "exact": 12.34,
+  "raw": 12.200000000000001,
+  "problems": []
+ }
+]

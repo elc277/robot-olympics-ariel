@@ -1,0 +1,38 @@
+{
+  "_about": "Measured values for the simulation. Copy this file, replace the numbers with your lab measurements, and pass it with --calibration. Every key present overrides the run's own value, so leave out what you have not measured. The values below are ARIEL's defaults: for a run evolved with default settings this file changes nothing. Keys starting with _ are notes.",
+
+  "_servo_kp": "Position gain in N m/rad. Hold the servo arm with a known lever and command a step; kp = torque / steady angle error. ARIEL uses 1.",
+  "servo_kp": 1.0,
+
+  "_servo_kv": "Damping in N m s/rad. Fit the step response: a first-order lag has time constant kv / kp. ARIEL's 1 / 1 gives about 1 s; a hobby servo usually responds in a few tens of ms.",
+  "servo_kv": 1.0,
+
+  "_servo_torque_limit": "Stall torque in N m, or null for unlimited (ARIEL). The SER0019 datasheet says 13.5 kg cm = 1.32 N m at 6 V. With a limit, the torque also falls linearly to zero at max_joint_speed, as in a DC motor.",
+  "servo_torque_limit": null,
+
+  "_servo_armature": "Gearbox inertia in kg m^2 added to each hinge (rotor inertia x gear ratio squared). Fit it from the step response: the time the servo's speed takes to reach 63% of its final value, times stall torque / no-load speed, minus the arm's own inertia. 0 = ARIEL's hinge (no gearbox).",
+  "servo_armature": 0.0,
+
+  "_servo_frictionloss": "Gear friction in N m added to each hinge. Upper bound: the torque needed to back-drive the unpowered servo (spring scale on a lever). 0 = ARIEL's hinge.",
+  "servo_frictionloss": 0.0,
+
+  "_max_joint_speed": "No-load speed in rad/s. Datasheet: 0.18 s per 60 degrees = 5.82 rad/s at 6 V. Measure on the battery you race with.",
+  "max_joint_speed": 5.817764173314432,
+
+  "_control_delay": "Seconds from sending a command to the servo starting to move (radio/bus latency plus servo dead time). Simulated to the nearest 2 ms.",
+  "control_delay": 0.0,
+
+  "_payload_mass": "Extra kg carried in the core: battery, controller board, wiring. Weigh the robot and subtract the module masses (core 1.0 kg, hinge 0.12 kg, brick 0.055 kg in ARIEL).",
+  "payload_mass": 0.0,
+
+  "_foot_friction_scale": "Only if the feet are not bare module plastic: tan(slip angle) of a foot-material block divided by tan(slip angle) of a module-plastic block on the same floor. Left out here because it is a design setting of the run (--foot-friction-scale); add it once the real feet are measured.",
+
+  "_terrain_friction": "Friction of the bare module plastic on each floor; it applies to every robot/floor contact, the body included. Tilt the floor sample under a block of module plastic until it starts to slide: friction = tan(angle). This is static friction, a slight overestimate of the single sliding coefficient MuJoCo uses.",
+  "terrain_friction": {
+    "_course": "The race course (--terrains course) has no entry of its own: it is built from the linoleum, carpet and flat presets as its three sections, so measure those surfaces and each course section takes its value.",
+    "_lab": "The real course (--terrains lab) has no entry of its own either: it is built from the `cardboard`, `turf` and `bumpmat` presets (literature values 0.35 / 0.40 / 0.70), so add those three keys with the bare-brick sliding values of the tilt tests (LAB_CHECKLIST.md 7.3 row 4). The values do not change the training bands of a randomised run, which are flags (--course-friction-of).",
+    "linoleum": 0.4,
+    "carpet": 0.9,
+    "rugged_carpet": 0.9
+  }
+}

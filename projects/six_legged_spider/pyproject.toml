@@ -1,0 +1,28 @@
+[project]
+name = "spider-hexapod"
+version = "0.1.0"
+description = "Six-legged ARIEL spider robot: hand-designed body, evolved CPG gait"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ariel",
+    "cma>=4.5.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4.2"]
+
+[tool.uv]
+# Not installed as a package: run `python -m hexapod.<tool>` from this folder.
+# An editable install relies on a .pth file in .venv, and macOS marks files in
+# dot-folders under iCloud-synced locations (Desktop) as hidden, which makes
+# Python 3.12 skip the .pth and lose the import.
+package = false
+
+[tool.uv.sources]
+ariel = { git = "https://github.com/ci-group/ariel.git", rev = "fdf454c40968baf478a499b03895188745cb7eb8" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]
+markers = ["slow: timing benchmarks (deselect with -m 'not slow')"]

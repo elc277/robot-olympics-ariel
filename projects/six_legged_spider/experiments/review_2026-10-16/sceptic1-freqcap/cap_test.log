@@ -1,0 +1,29 @@
+
+### A_cap4_from_champion: cap=4.0 Hz sigma0=0.1 gens=60 seed=42 start f=1.984 Hz
+  gen   0  best-of-gen  14.02 (f=1.95 Hz)  best-ever  14.02 (f=1.95 Hz, gen 0)  mean f=1.95  sigma=0.097     11s
+  gen  10  best-of-gen  14.44 (f=2.17 Hz)  best-ever  15.00 (f=2.11 Hz, gen 9)  mean f=2.13  sigma=0.067    114s
+  gen  20  best-of-gen  15.01 (f=2.10 Hz)  best-ever  15.34 (f=1.94 Hz, gen 19)  mean f=2.09  sigma=0.052    217s
+  gen  30  best-of-gen  15.62 (f=2.05 Hz)  best-ever  15.62 (f=2.05 Hz, gen 30)  mean f=2.07  sigma=0.039    328s
+  gen  40  best-of-gen  15.78 (f=2.00 Hz)  best-ever  15.78 (f=2.00 Hz, gen 40)  mean f=2.01  sigma=0.032    443s
+  gen  50  best-of-gen  15.75 (f=1.95 Hz)  best-ever  15.81 (f=2.06 Hz, gen 46)  mean f=1.99  sigma=0.030    571s
+  gen  59  best-of-gen  15.73 (f=1.92 Hz)  best-ever  15.93 (f=1.95 Hz, gen 57)  mean f=1.95  sigma=0.027    688s
+  RESULT A_cap4_from_champion: best 15.929 at gen 57, f=1.946 Hz (gene -0.081), duty=0.49, hip amp=[0.48 0.69 0.65]
+
+### D_cap2_from_champion: cap=2.0 Hz sigma0=0.1 gens=60 seed=42 start f=1.984 Hz
+  gen   0  best-of-gen  14.99 (f=1.82 Hz)  best-ever  14.99 (f=1.82 Hz, gen 0)  mean f=1.92  sigma=0.095     16s
+  gen  10  best-of-gen  14.06 (f=1.99 Hz)  best-ever  14.99 (f=1.82 Hz, gen 0)  mean f=1.98  sigma=0.078    147s
+  gen  20  best-of-gen  14.67 (f=1.99 Hz)  best-ever  14.99 (f=1.82 Hz, gen 0)  mean f=2.00  sigma=0.060    280s
+  gen  30  best-of-gen  15.31 (f=1.98 Hz)  best-ever  15.46 (f=1.99 Hz, gen 24)  mean f=2.00  sigma=0.046    412s
+  gen  40  best-of-gen  15.66 (f=1.94 Hz)  best-ever  15.68 (f=2.00 Hz, gen 35)  mean f=2.00  sigma=0.034    539s
+  gen  50  best-of-gen  15.79 (f=2.00 Hz)  best-ever  15.79 (f=2.00 Hz, gen 50)  mean f=2.00  sigma=0.035    666s
+  gen  59  best-of-gen  15.88 (f=1.95 Hz)  best-ever  15.88 (f=1.95 Hz, gen 59)  mean f=2.00  sigma=0.030    779s
+  RESULT D_cap2_from_champion: best 15.881 at gen 59, f=1.952 Hz (gene +0.946), duty=0.44, hip amp=[0.45 0.49 0.62]
+
+### B_cap4_from_prior: cap=4.0 Hz sigma0=0.25 gens=100 seed=42 start f=0.800 Hz
+  gen   0  best-of-gen  -0.39 (f=2.63 Hz)  best-ever  -0.39 (f=2.63 Hz, gen 0)  mean f=1.19  sigma=0.242     15s
+  gen  10  best-of-gen   7.62 (f=1.74 Hz)  best-ever   9.10 (f=2.06 Hz, gen 7)  mean f=1.86  sigma=0.275    124s
+  gen  20  best-of-gen   8.57 (f=2.08 Hz)  best-ever   9.98 (f=2.00 Hz, gen 19)  mean f=2.24  sigma=0.250    236s
+  gen  30  best-of-gen   9.42 (f=1.98 Hz)  best-ever  11.65 (f=1.98 Hz, gen 29)  mean f=1.89  sigma=0.206    328s
+  gen  40  best-of-gen  12.19 (f=2.26 Hz)  best-ever  12.19 (f=2.26 Hz, gen 40)  mean f=2.20  sigma=0.162    418s
+/Users/user/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

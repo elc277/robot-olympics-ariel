@@ -1,0 +1,93 @@
+{
+  "spec": {
+    "morphology": {
+      "upper_leg_bricks": 2,
+      "lower_leg_bricks": 1,
+      "hip_rotation_deg": 0,
+      "knee_rotation_deg": 45,
+      "spine_spacer_bricks": 2
+    },
+    "terrains": [
+      {
+        "name": "linoleum",
+        "friction": 0.4,
+        "torsional": 0.005,
+        "rolling": 0.0001,
+        "condim": 3,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "rugged_carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.03,
+        "feature_size": 0.4,
+        "seed": 0
+      }
+    ],
+    "sim": {
+      "control_hz": 50.0,
+      "max_joint_speed": 4.5,
+      "foot_friction_scale": 1.0,
+      "min_body_clearance": 0.02,
+      "min_leg_gap": 0.01,
+      "leg_gap_from_start": false,
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.0,
+      "servo_armature": 0.005,
+      "servo_frictionloss": 0.1,
+      "control_delay": 0.0,
+      "payload_mass": 0.0,
+      "soft_start": 0.0,
+      "steering_gain": 0.0,
+      "measure_from": 0.0
+    },
+    "controller": "oscillator",
+    "symmetry": "bilateral",
+    "duration": 15.0,
+    "aggregate": "mean",
+    "calibration": {
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.0,
+      "servo_armature": 0.005,
+      "servo_frictionloss": 0.1,
+      "max_joint_speed": 4.5,
+      "terrain_friction": {},
+      "_source": "sceptic hypothesis H (stall 1.0, speed 4.5)"
+    }
+  },
+  "evolution": {
+    "generations": 50,
+    "popsize": 24,
+    "sigma0": 0.1,
+    "seed": 42,
+    "workers": 2,
+    "friction_range": null,
+    "friction_samples": 2,
+    "stall_generations": null,
+    "randomization": null,
+    "start": "prior",
+    "cma_diagonal": false
+  },
+  "branched_from": {
+    "run": "/Users/user/Desktop/Research Robotics/runs/speed-geared-knee45-thigh2-spine2",
+    "start": "champion",
+    "note": "sceptic test"
+  }
+}

@@ -1,0 +1,21 @@
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 2 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-servo-family/runs/scratch35
+gen     0  best +2.078  mean -1.435  champion +2.078  sigma 0.250  restart 0 pop 24  [17 s]  * new champion
+gen     1  best +7.774  mean -0.051  champion +7.774  sigma 0.243  restart 0 pop 24  [32 s]  * new champion
+gen     2  best +6.770  mean +1.295  champion +7.774  sigma 0.257  restart 0 pop 24  [46 s]
+gen     3  best +7.755  mean -0.051  champion +7.774  sigma 0.273  restart 0 pop 24  [61 s]
+gen     4  best +6.172  mean +2.149  champion +7.774  sigma 0.285  restart 0 pop 24  [76 s]
+gen     5  best +5.325  mean +0.503  champion +7.774  sigma 0.286  restart 0 pop 24  [91 s]
+gen     6  best +7.389  mean +1.253  champion +7.774  sigma 0.286  restart 0 pop 24  [105 s]
+gen     7  best +7.664  mean +1.458  champion +7.774  sigma 0.274  restart 0 pop 24  [120 s]
+gen     8  best +7.755  mean +1.879  champion +7.774  sigma 0.259  restart 0 pop 24  [134 s]
+gen     9  best +7.373  mean +2.277  champion +7.774  sigma 0.263  restart 0 pop 24  [148 s]
+gen    10  best +8.636  mean +3.104  champion +8.636  sigma 0.255  restart 0 pop 24  [163 s]  * new champion
+gen    11  best +7.991  mean +2.729  champion +8.636  sigma 0.246  restart 0 pop 24  [177 s]
+gen    12  best +7.958  mean +2.553  champion +8.636  sigma 0.234  restart 0 pop 24  [192 s]
+gen    13  best +8.442  mean +3.224  champion +8.636  sigma 0.230  restart 0 pop 24  [206 s]
+gen    14  best +9.074  mean +3.894  champion +9.074  sigma 0.224  restart 0 pop 24  [221 s]  * new champion
+gen    15  best +7.249  mean +3.403  champion +9.074  sigma 0.215  restart 0 pop 24  [235 s]
+gen    16  best +6.877  mean +4.163  champion +9.074  sigma 0.211  restart 0 pop 24  [250 s]
+gen    17  best +8.572  mean +4.527  champion +9.074  sigma 0.207  restart 0 pop 24  [264 s]
+
+Stopping: saving the best gait found so far (a few seconds)...

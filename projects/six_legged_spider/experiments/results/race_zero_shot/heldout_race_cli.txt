@@ -1,0 +1,33 @@
+
+117 rollouts of 30 s on the race course (race): per champion, the nominal race course + 12 random race courses (seed 2029: the mat first, then cardboard and turf in both orders, per-surface friction, the 8-12 deg ramp in the turf in 12, the mat shifted and squeezed, the turf's top 6-14 mm; nothing else perturbed)
+ramps = random courses with a ramp inside the first 3 m; lane m = widest lane needed over the rollout (the real lane is 1.5 m)
+champion                   courses        3 m nominal 3 m median  DNF  too low lowest cm |lateral|  legs cm  lane m ramps
+fast-l-robust              all 12              21.3 s     18.7 s    5  12 of 12      -1.1    0.02 m     -0.5    1.33    12
+fast-l-robust              ramp                           18.7 s    5  12 of 12      -1.1    0.02 m     -0.5    1.33    12
+fast-l-robust              nominal lane                                                                        1.32
+race24-cpg                 all 12                 DNF          -   12  12 of 12      -0.9    0.01 m     -0.5    1.27    12
+race24-cpg                 ramp                                -   12  12 of 12      -0.9    0.01 m     -0.5    1.27    12
+race24-cpg                 nominal lane                                                                        1.27
+race24-legs-forever        all 12                 DNF     20.1 s    6  12 of 12      -1.0    0.38 m     -0.6    4.17    12
+race24-legs-forever        ramp                           20.1 s    6  12 of 12      -1.0    0.38 m     -0.6    4.17    12
+race24-legs-forever        nominal lane                                                                        1.32
+course-fl                  all 12              21.7 s     20.2 s    6   7 of 12      -0.9    0.04 m     -0.3    1.44    12
+course-fl                  ramp                           20.2 s    6   7 of 12      -0.9    0.04 m     -0.3    1.44    12
+course-fl                  nominal lane                                                                        1.30
+course-legs                all 12              11.4 s     12.0 s    2  12 of 12      -0.8    0.17 m     -0.6    2.57    12
+course-legs                ramp                           12.0 s    2  12 of 12      -0.8    0.17 m     -0.6    2.57    12
+course-legs                nominal lane                                                                        2.09
+lab-legs                   all 12              13.8 s     13.8 s    0  11 of 12       0.4    0.13 m     -0.6    1.86    12
+lab-legs                   ramp                           13.8 s    0  11 of 12       0.4    0.13 m     -0.6    1.86    12
+lab-legs                   nominal lane                                                                        1.39
+lab-fl                     all 12              22.8 s     23.3 s    2   6 of 12      -0.7    0.04 m     -0.2    1.42    12
+lab-fl                     ramp                           23.3 s    2   6 of 12      -0.7    0.04 m     -0.2    1.42    12
+lab-fl                     nominal lane                                                                        1.40
+lab-cpg                    all 12                 DNF          -   12   1 of 12      -0.0    0.04 m     -0.1    1.35    12
+lab-cpg                    ramp                                -   12   1 of 12      -0.0    0.04 m     -0.1    1.35    12
+lab-cpg                    nominal lane                                                                        1.26
+lab-contact                all 12                 DNF          -   12   3 of 12       0.1    0.07 m     -0.0    1.49    12
+lab-contact                ramp                                -   12   3 of 12       0.1    0.07 m     -0.0    1.49    12
+lab-contact                nominal lane                                                                        1.33
+nice -n 15 .venv/bin/python experiments/heldout.py race  207.53s user 7.21s system 589% cpu 36.429 total
+done

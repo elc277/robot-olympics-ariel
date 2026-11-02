@@ -1,0 +1,12 @@
+16 servos: hip2 outer legs, 3 spine, g2=0.5  flat           fwd15= 4.05 fit=  3.88 legs=10.00cm clear= 2.48 low=0.00 close=0.00 yaw=  -4.7 t3m=11.28
+16 servos: hip2 outer legs, 3 spine, g2=0.5  linoleum       fwd15= 4.56 fit=  4.44 legs=10.00cm clear= 2.42 low=0.00 close=0.00 yaw=  -2.2 t3m=10.06
+16 servos: hip2 outer legs, 3 spine, g2=0.5  carpet         fwd15= 4.30 fit=  4.06 legs=10.00cm clear= 2.72 low=0.00 close=0.00 yaw=  -8.7 t3m=10.68
+16 servos: hip2 outer legs, 3 spine, g2=0.5  rugged_carpet  fwd15= 3.99 fit=  3.90 legs=10.00cm clear= 2.38 low=0.00 close=0.00 yaw=   3.2 t3m=11.36
+16 servos: hip2 outer legs, 3 spine, g2=1    flat           fwd15= 4.79 fit=  4.39 legs= 4.38cm clear= 2.51 low=0.00 close=0.00 yaw=  -9.8 t3m=9.44
+16 servos: hip2 outer legs, 3 spine, g2=1    linoleum       fwd15= 5.25 fit=  5.06 legs= 4.77cm clear= 2.42 low=0.00 close=0.00 yaw=  -3.3 t3m=8.58
+16 servos: hip2 outer legs, 3 spine, g2=1    carpet         fwd15= 3.17 fit=  3.04 legs= 2.58cm clear= 2.98 low=0.00 close=0.00 yaw=  -4.2 t3m=14.36
+16 servos: hip2 outer legs, 3 spine, g2=1    rugged_carpet  fwd15= 3.41 fit=  2.67 legs=-0.20cm clear= 3.11 low=0.00 close=0.04 yaw=  -2.2 t3m=13.64
+14 servos: hip2 middle legs, 3 spine, g2=1   flat           fwd15= 3.26 fit=  3.24 legs= 9.76cm clear= 3.04 low=0.00 close=0.00 yaw=  -1.7 t3m=13.98
+14 servos: hip2 middle legs, 3 spine, g2=1   linoleum       fwd15= 4.01 fit=  3.93 legs= 9.93cm clear= 3.10 low=0.00 close=0.00 yaw=  -4.2 t3m=11.14
+14 servos: hip2 middle legs, 3 spine, g2=1   carpet         fwd15= 2.82 fit=  2.81 legs= 9.86cm clear= 3.13 low=0.00 close=0.00 yaw=  -0.9 t3m=15.8
+14 servos: hip2 middle legs, 3 spine, g2=1   rugged_carpet  fwd15= 2.95 fit=  2.90 legs= 8.86cm clear= 2.70 low=0.00 close=0.00 yaw=  -0.9 t3m=15.200000000000001

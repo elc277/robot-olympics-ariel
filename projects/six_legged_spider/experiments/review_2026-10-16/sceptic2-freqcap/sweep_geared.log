@@ -1,0 +1,11 @@
+run speed-geared-knee45-thigh1-spine1: champion f=1.984 Hz duty=0.450 hip_amp=[0.4, 0.532, 0.665] knee_amp=[1.09, 1.038, 0.778] best.json fitness 15.696
+  f=1.00 Hz  mean fitness   8.567  lin   9.42  car   8.17  rug   8.11  hip|qvel| mean/p90/max (lin) 2.21/3.64/5.53 rad/s  legs_close 0.12 low 0.0  (1 s)
+  f=1.50 Hz  mean fitness  11.977  lin  12.36  car  11.72  rug  11.85  hip|qvel| mean/p90/max (lin) 3.29/5.03/6.15 rad/s  legs_close 0.214 low 0.0  (1 s)
+  f=1.75 Hz  mean fitness  13.657  lin  15.03  car  12.32  rug  13.63  hip|qvel| mean/p90/max (lin) 3.69/5.15/6.27 rad/s  legs_close 0.15 low 0.0  (1 s)
+  f=2.00 Hz  mean fitness  15.334  lin  16.63  car  15.25  rug  14.11  hip|qvel| mean/p90/max (lin) 3.60/4.96/5.98 rad/s  legs_close 0.0 low 0.0  (1 s)
+  f=2.25 Hz  mean fitness  13.395  lin  16.22  car  11.07  rug  12.90  hip|qvel| mean/p90/max (lin) 3.41/4.83/5.74 rad/s  legs_close 0.0 low 0.0  (1 s)
+  f=2.50 Hz  mean fitness  13.862  lin  14.92  car  13.37  rug  13.30  hip|qvel| mean/p90/max (lin) 3.24/4.73/5.56 rad/s  legs_close 0.0 low 0.0  (1 s)
+  f=3.00 Hz  mean fitness  10.995  lin  12.63  car   9.58  rug  10.77  hip|qvel| mean/p90/max (lin) 2.84/4.36/5.20 rad/s  legs_close 0.0 low 0.0  (1 s)
+  f=3.50 Hz  mean fitness  10.242  lin  10.20  car  10.27  rug  10.26  hip|qvel| mean/p90/max (lin) 2.59/4.04/4.80 rad/s  legs_close 0.0 low 0.0  (1 s)
+  f=4.00 Hz  mean fitness   9.237  lin  10.45  car   7.99  rug   9.27  hip|qvel| mean/p90/max (lin) 2.36/3.60/4.47 rad/s  legs_close 0.0 low 0.0  (1 s)
+wrote /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-freqcap/sweep_speed-geared-knee45-thigh1-spine1.json

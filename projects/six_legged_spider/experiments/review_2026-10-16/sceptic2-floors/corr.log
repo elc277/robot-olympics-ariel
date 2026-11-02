@@ -1,0 +1,67 @@
+-- cpg champion + N(0,0.03): pop mean +3.735 std 0.378, 0/24 samples with mean fitness < 0
+     flat           vs mean4 +0.79  top12 overlap 10/12  argmax-in-top3 0
+     linoleum       vs mean4 +0.76  top12 overlap 10/12  argmax-in-top3 0
+     carpet         vs mean4 +0.76  top12 overlap 10/12  argmax-in-top3 0
+     rugged_carpet  vs mean4 +0.69  top12 overlap 9/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.85 | vs COMPLEMENT flat+carpet    +0.55 | top12 overlap w/ mean4 9/12, w/ complement 8/12 | argmax-in-top3(mean4) 0
+     subset flat+linole            vs mean4 +0.89 | vs COMPLEMENT carpet+rugged  +0.69 | top12 overlap w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 0
+     subset flat+rugged            vs mean4 +0.89 | vs COMPLEMENT linole+carpet  +0.56 | top12 overlap w/ mean4 10/12, w/ complement 8/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.84 | vs COMPLEMENT flat+rugged    +0.56 | top12 overlap w/ mean4 10/12, w/ complement 8/12 | argmax-in-top3(mean4) 0
+     subset flat+linole+carpet     vs mean4 +0.90 | vs COMPLEMENT rugged         +0.37 | top12 overlap w/ mean4 10/12, w/ complement 7/12 | argmax-in-top3(mean4) 0
+     subset linole+carpet+rugged   vs mean4 +0.98 | vs COMPLEMENT flat           +0.69 | top12 overlap w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+-- cpg champion + N(0,0.1): pop mean +0.961 std 2.759, 6/24 samples with mean fitness < 0
+     flat           vs mean4 +0.97  top12 overlap 12/12  argmax-in-top3 1
+     linoleum       vs mean4 +0.89  top12 overlap 11/12  argmax-in-top3 1
+     carpet         vs mean4 +0.95  top12 overlap 11/12  argmax-in-top3 1
+     rugged_carpet  vs mean4 +0.92  top12 overlap 11/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.92 | vs COMPLEMENT flat+carpet    +0.87 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.95 | vs COMPLEMENT carpet+rugged  +0.88 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+rugged            vs mean4 +0.98 | vs COMPLEMENT linole+carpet  +0.96 | top12 overlap w/ mean4 11/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.99 | vs COMPLEMENT flat+rugged    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.99 | vs COMPLEMENT rugged         +0.89 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.99 | vs COMPLEMENT flat           +0.96 | top12 overlap w/ mean4 12/12, w/ complement 12/12 | argmax-in-top3(mean4) 1
+-- legs champion + N(0,0.03): pop mean +4.311 std 0.431, 0/24 samples with mean fitness < 0
+     flat           vs mean4 +0.64  top12 overlap 8/12  argmax-in-top3 0
+     linoleum       vs mean4 +0.78  top12 overlap 10/12  argmax-in-top3 1
+     carpet         vs mean4 +0.91  top12 overlap 10/12  argmax-in-top3 0
+     rugged_carpet  vs mean4 +0.93  top12 overlap 10/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.93 | vs COMPLEMENT flat+carpet    +0.78 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.92 | vs COMPLEMENT carpet+rugged  +0.77 | top12 overlap w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+     subset flat+rugged            vs mean4 +0.84 | vs COMPLEMENT linole+carpet  +0.62 | top12 overlap w/ mean4 10/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.93 | vs COMPLEMENT flat+rugged    +0.62 | top12 overlap w/ mean4 11/12, w/ complement 9/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.99 | vs COMPLEMENT rugged         +0.89 | top12 overlap w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.98 | vs COMPLEMENT flat           +0.54 | top12 overlap w/ mean4 11/12, w/ complement 7/12 | argmax-in-top3(mean4) 1
+-- legs champion + N(0,0.1): pop mean +2.570 std 1.760, 3/24 samples with mean fitness < 0
+     flat           vs mean4 +0.91  top12 overlap 10/12  argmax-in-top3 1
+     linoleum       vs mean4 +0.97  top12 overlap 11/12  argmax-in-top3 1
+     carpet         vs mean4 +0.96  top12 overlap 11/12  argmax-in-top3 1
+     rugged_carpet  vs mean4 +0.95  top12 overlap 11/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.98 | vs COMPLEMENT flat+carpet    +0.91 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.98 | vs COMPLEMENT carpet+rugged  +0.92 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+rugged            vs mean4 +0.98 | vs COMPLEMENT linole+carpet  +0.96 | top12 overlap w/ mean4 11/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.99 | vs COMPLEMENT flat+rugged    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +0.99 | vs COMPLEMENT rugged         +0.94 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.99 | vs COMPLEMENT flat           +0.86 | top12 overlap w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+-- cpg tripod prior + N(0,0.25) (fresh search, gen 0 regime): pop mean -1.667 std 2.525, 16/24 samples with mean fitness < 0
+     flat           vs mean4 +0.98  top12 overlap 11/12  argmax-in-top3 1
+     linoleum       vs mean4 +0.99  top12 overlap 12/12  argmax-in-top3 1
+     carpet         vs mean4 +0.99  top12 overlap 10/12  argmax-in-top3 1
+     rugged_carpet  vs mean4 +0.98  top12 overlap 11/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.99 | vs COMPLEMENT flat+carpet    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +1.00 | vs COMPLEMENT carpet+rugged  +0.97 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+rugged            vs mean4 +0.98 | vs COMPLEMENT linole+carpet  +0.96 | top12 overlap w/ mean4 11/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.99 | vs COMPLEMENT flat+rugged    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +1.00 | vs COMPLEMENT rugged         +0.97 | top12 overlap w/ mean4 11/12, w/ complement 10/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +1.00 | vs COMPLEMENT flat           +0.97 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+-- cpg tripod prior + N(0,0.1) (fresh search, gen 0 regime): pop mean -0.046 std 0.846, 4/24 samples with mean fitness < 0
+     flat           vs mean4 +0.97  top12 overlap 11/12  argmax-in-top3 1
+     linoleum       vs mean4 +0.97  top12 overlap 12/12  argmax-in-top3 1
+     carpet         vs mean4 +1.00  top12 overlap 12/12  argmax-in-top3 1
+     rugged_carpet  vs mean4 +0.98  top12 overlap 11/12  argmax-in-top3 1
+     subset linole+rugged          vs mean4 +0.98 | vs COMPLEMENT flat+carpet    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 12/12 | argmax-in-top3(mean4) 1
+     subset flat+linole            vs mean4 +0.99 | vs COMPLEMENT carpet+rugged  +0.98 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+rugged            vs mean4 +0.98 | vs COMPLEMENT linole+carpet  +0.96 | top12 overlap w/ mean4 11/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet          vs mean4 +0.99 | vs COMPLEMENT flat+rugged    +0.96 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset flat+linole+carpet     vs mean4 +1.00 | vs COMPLEMENT rugged         +0.97 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+     subset linole+carpet+rugged   vs mean4 +0.99 | vs COMPLEMENT flat           +0.95 | top12 overlap w/ mean4 12/12, w/ complement 11/12 | argmax-in-top3(mean4) 1
+done

@@ -1,0 +1,23 @@
+== A. seed-42 validation set (nominal + 3 draws) x 4 floors, fitness under the rules (legs cm, body cm)
+  race24-legs-forever        legs 1 cm body 2 cm : fitness +4.454; rollouts with leg penalty 12/16, body penalty 2/16, worst legs -0.62 cm, lowest body 1.83 cm
+  race24-legs-forever        legs 2 cm body 3 cm : fitness +2.690; rollouts with leg penalty 16/16, body penalty 16/16, worst legs -0.62 cm, lowest body 1.83 cm
+  race24-legs-forever-b2     legs 1 cm body 2 cm : fitness +4.378; rollouts with leg penalty 12/16, body penalty 1/16, worst legs -0.62 cm, lowest body 1.98 cm
+  race24-legs-forever-b2     legs 2 cm body 3 cm : fitness +3.196; rollouts with leg penalty 15/16, body penalty 14/16, worst legs -0.62 cm, lowest body 1.98 cm
+== B. parent, nominal conditions, 4 floors x 15 s, IMU noise per channel (sigma in scaled units; tilt 1.0 = 0.05 g ~ 2.9 deg, gyro 1.0 = 0.5 rad/s, heading 1.0 = 0.25 rad)
+  baseline       sigma 0.0   mean fitness  5.228  flat +5.09 fwd 5.10 legs  1.1 body 2.2 t3 9.02  lino +5.58 fwd 5.58 legs  1.1 body 2.1 t3 8.24  carp +5.17 fwd 5.17 legs  1.2 body 2.3 t3 8.96  rugg +5.07 fwd 5.09 legs  1.1 body 2.3 t3 9.02
+  all            sigma 0.05  mean fitness  4.272  flat +4.58 fwd 5.11 legs  0.9 body 2.1 t3 9.0  lino +4.29 fwd 5.60 legs  0.3 body 1.9 t3 8.24  carp +4.57 fwd 5.16 legs  0.7 body 2.2 t3 8.96  rugg +3.65 fwd 5.05 legs -0.1 body 2.0 t3 9.08
+  tilt           sigma 0.05  mean fitness  4.808  flat +4.54 fwd 5.10 legs  0.9 body 2.1 t3 9.0  lino +5.06 fwd 5.59 legs  0.9 body 2.0 t3 8.24  carp +5.18 fwd 5.18 legs  1.1 body 2.3 t3 8.94  rugg +4.45 fwd 5.05 legs  0.2 body 2.0 t3 9.06
+  tilt           sigma 0.2   mean fitness  4.287  flat +4.52 fwd 5.11 legs  0.0 body 2.0 t3 8.98  lino +4.15 fwd 5.60 legs  0.0 body 1.8 t3 8.24  carp +4.39 fwd 5.20 legs -0.1 body 2.1 t3 8.94  rugg +4.09 fwd 5.02 legs -0.1 body 2.1 t3 9.120000000000001
+  tilt           sigma 0.5   mean fitness  2.975  flat +3.45 fwd 5.10 legs -0.4 body 2.0 t3 9.0  lino +2.17 fwd 4.56 legs -0.6 body 1.9 t3 8.8  carp +2.57 fwd 4.27 legs -0.4 body 2.2 t3 9.88  rugg +3.71 fwd 4.99 legs -0.4 body 2.0 t3 9.1
+  gyro           sigma 0.02  mean fitness  4.950  flat +5.09 fwd 5.10 legs  1.1 body 2.2 t3 9.02  lino +5.05 fwd 5.58 legs  1.0 body 2.1 t3 8.26  carp +5.17 fwd 5.17 legs  1.3 body 2.3 t3 8.94  rugg +4.49 fwd 5.07 legs  0.4 body 2.2 t3 9.02
+  gyro           sigma 0.05  mean fitness  4.803  flat +5.09 fwd 5.10 legs  1.1 body 2.1 t3 9.02  lino +4.48 fwd 5.60 legs  0.9 body 1.9 t3 8.24  carp +5.17 fwd 5.18 legs  1.1 body 2.3 t3 8.94  rugg +4.47 fwd 5.01 legs  0.8 body 2.0 t3 9.08
+  gyro           sigma 0.2   mean fitness  3.897  flat +3.84 fwd 5.01 legs  0.6 body 1.9 t3 9.06  lino +3.49 fwd 5.58 legs -0.3 body 1.8 t3 8.28  carp +4.20 fwd 5.14 legs -0.1 body 2.2 t3 8.98  rugg +4.06 fwd 4.93 legs -0.4 body 2.0 t3 9.38
+  heading        sigma 0.05  mean fitness  4.935  flat +5.10 fwd 5.10 legs  1.1 body 2.1 t3 9.02  lino +5.06 fwd 5.58 legs  0.9 body 2.1 t3 8.24  carp +5.15 fwd 5.16 legs  1.2 body 2.3 t3 8.98  rugg +4.43 fwd 5.03 legs  0.3 body 2.4 t3 9.08
+  heading        sigma 0.2   mean fitness  4.468  flat +4.48 fwd 5.09 legs  0.6 body 2.2 t3 9.02  lino +4.71 fwd 5.59 legs -0.3 body 2.1 t3 8.26  carp +4.43 fwd 5.10 legs  0.0 body 2.4 t3 9.08  rugg +4.25 fwd 5.02 legs -0.4 body 2.5 t3 9.18
+  heading_drift  sigma 0.005 mean fitness  5.030  flat +5.08 fwd 5.10 legs  1.1 body 2.1 t3 9.02  lino +5.54 fwd 5.58 legs  1.1 body 2.1 t3 8.24  carp +5.10 fwd 5.16 legs  1.3 body 2.3 t3 8.96  rugg +4.40 fwd 5.04 legs  0.3 body 2.3 t3 9.06
+  heading_drift  sigma 0.02  mean fitness  4.297  flat +4.49 fwd 5.08 legs  0.9 body 2.1 t3 9.02  lino +4.12 fwd 5.55 legs -0.1 body 1.9 t3 8.3  carp +4.40 fwd 5.11 legs  0.9 body 2.3 t3 8.96  rugg +4.18 fwd 4.96 legs  0.4 body 2.5 t3 9.06
+== C. parent on flat, shifted start phase: when are the legs < 1 cm apart?
+  phase 0.25: fitness +4.271 min gap -0.52 cm, 26 control steps < 1 cm, time span (0.54, 1.04) s, first [(0.54, 0.62), (0.56, -0.37), (0.58, -0.52)], last [(1.0, 0.36), (1.02, 0.41), (1.04, 0.62)]
+  phase 0.37: fitness +4.334 min gap -0.55 cm, 25 control steps < 1 cm, time span (0.48, 2.08) s, first [(0.48, 0.91), (0.5, -0.17), (0.52, -0.52)], last [(2.04, 0.75), (2.06, 0.81), (2.08, 0.9)]
+  phase 0.75: fitness +4.271 min gap -0.52 cm, 26 control steps < 1 cm, time span (0.54, 1.04) s, first [(0.54, 0.62), (0.56, -0.37), (0.58, -0.52)], last [(1.0, 0.36), (1.02, 0.41), (1.04, 0.62)]
+took 21.7 s

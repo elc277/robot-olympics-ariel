@@ -1,0 +1,138 @@
+{
+  "spec": {
+    "morphology": {
+      "upper_leg_bricks": 2,
+      "lower_leg_bricks": 1,
+      "hip_rotation_deg": 0,
+      "knee_rotation_deg": 45,
+      "spine_spacer_bricks": 2
+    },
+    "terrains": [
+      {
+        "name": "flat",
+        "friction": 1.0,
+        "torsional": 0.005,
+        "rolling": 0.0001,
+        "condim": 3,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "linoleum",
+        "friction": 0.4,
+        "torsional": 0.005,
+        "rolling": 0.0001,
+        "condim": 3,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      },
+      {
+        "name": "rugged_carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.03,
+        "feature_size": 0.4,
+        "seed": 0
+      }
+    ],
+    "sim": {
+      "control_hz": 50.0,
+      "max_joint_speed": 5.817764173314432,
+      "foot_friction_scale": 1.0,
+      "min_body_clearance": 0.03,
+      "min_leg_gap": 0.02,
+      "leg_gap_from_start": true,
+      "servo_kp": 1.0,
+      "servo_kv": 1.0,
+      "servo_torque_limit": null,
+      "servo_armature": 0.0,
+      "servo_frictionloss": 0.0,
+      "control_delay": 0.0,
+      "payload_mass": 0.0,
+      "soft_start": 0.0,
+      "steering_gain": 0.0,
+      "measure_from": 0.0
+    },
+    "controller": "neural-legs",
+    "symmetry": "none",
+    "duration": 15.0,
+    "aggregate": "mean",
+    "calibration": null
+  },
+  "evolution": {
+    "generations": 3,
+    "popsize": 24,
+    "sigma0": 0.1,
+    "seed": 42,
+    "workers": 2,
+    "friction_range": null,
+    "friction_samples": 2,
+    "stall_generations": null,
+    "randomization": {
+      "samples": 3,
+      "friction": 0.2,
+      "servo_strength": 0.15,
+      "delay": 0.03,
+      "payload": 0.2,
+      "start_phase": true,
+      "bump_seeds": 3
+    },
+    "start": "prior",
+    "cma_diagonal": true
+  },
+  "branched_from": {
+    "run": "runs/race24-legs-forever",
+    "start": "champion",
+    "parent_generations": 3004,
+    "parent_fitness": 5.226942962800047,
+    "parent_fitness_kind": "training",
+    "changes": {
+      "evolution.generations": [
+        10000000,
+        3
+      ],
+      "evolution.randomization": [
+        null,
+        {
+          "samples": 3,
+          "friction": 0.2,
+          "servo_strength": 0.15,
+          "delay": 0.03,
+          "payload": 0.2,
+          "start_phase": true,
+          "bump_seeds": 3
+        }
+      ],
+      "evolution.sigma0": [
+        0.25,
+        0.1
+      ],
+      "evolution.workers": [
+        4,
+        2
+      ],
+      "spec.sim.min_body_clearance": [
+        0.02,
+        0.03
+      ],
+      "spec.sim.min_leg_gap": [
+        0.01,
+        0.02
+      ]
+    }
+  }
+}

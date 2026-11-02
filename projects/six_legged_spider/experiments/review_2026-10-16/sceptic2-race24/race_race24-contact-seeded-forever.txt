@@ -1,0 +1,7 @@
+rollouts of 30 simulated seconds; the body must stay 2 cm above the floor after the first 1 s
+legs cm = smallest gap between two legs of one side (< 0: they overlap; measured up to 10 cm); the run requires 1 cm from the start
+       terrain  fitness  forward   cm/s  lateral  yaw deg  clear cm  too low  legs cm  3 m in
+          flat  +10.255  +10.287   34.3   -0.045     -2.7       2.2     0.0%      3.8   9.2 s
+      linoleum  +11.113  +11.305   37.7   +0.382     -0.2       2.1     0.0%      1.5   8.3 s
+        carpet  +10.194  +10.369   34.6   +0.313     +5.2       2.5     0.0%      1.6   9.2 s
+ rugged_carpet   +9.788   +9.997   33.3   -0.361     -8.1       2.2     0.0%      1.0   9.4 s

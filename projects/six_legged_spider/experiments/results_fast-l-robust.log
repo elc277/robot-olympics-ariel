@@ -1,0 +1,102 @@
+Branching from runs/fast-l (champion, training fitness +4.465); changed: evolution.generations, evolution.randomization
+Evolving 19 genes | pop 24 x 80 generations | 12 rollout(s) of 15 s per genome | 16 worker(s) -> runs/fast-l-robust
+gen     0  best +3.807  mean +0.565  champion +3.919  sigma 0.100  restart 0 pop 24  [12 s]  * new champion
+gen     1  best +3.710  mean +2.763  champion +3.919  sigma 0.099  restart 0 pop 24  [21 s]
+gen     2  best +3.618  mean +1.789  champion +3.919  sigma 0.099  restart 0 pop 24  [29 s]
+gen     3  best +3.988  mean +2.065  champion +4.035  sigma 0.095  restart 0 pop 24  [38 s]  * new champion
+gen     4  best +3.767  mean +2.791  champion +4.035  sigma 0.095  restart 0 pop 24  [47 s]
+gen     5  best +3.724  mean +2.151  champion +4.035  sigma 0.092  restart 0 pop 24  [56 s]
+gen     6  best +3.845  mean +1.508  champion +4.035  sigma 0.089  restart 0 pop 24  [65 s]
+gen     7  best +3.787  mean +2.651  champion +4.035  sigma 0.085  restart 0 pop 24  [74 s]
+gen     8  best +3.910  mean +3.183  champion +4.035  sigma 0.084  restart 0 pop 24  [83 s]
+gen     9  best +4.265  mean +3.433  champion +4.035  sigma 0.085  restart 0 pop 24  [91 s]
+gen    10  best +3.933  mean +3.140  champion +4.035  sigma 0.084  restart 0 pop 24  [100 s]
+gen    11  best +3.940  mean +2.521  champion +4.168  sigma 0.084  restart 0 pop 24  [109 s]  * new champion
+gen    12  best +3.940  mean +3.186  champion +4.168  sigma 0.081  restart 0 pop 24  [118 s]
+gen    13  best +3.720  mean +3.066  champion +4.168  sigma 0.080  restart 0 pop 24  [127 s]
+gen    14  best +4.170  mean +3.653  champion +4.168  sigma 0.080  restart 0 pop 24  [135 s]
+gen    15  best +3.856  mean +3.208  champion +4.168  sigma 0.077  restart 0 pop 24  [144 s]
+gen    16  best +3.861  mean +3.325  champion +4.168  sigma 0.073  restart 0 pop 24  [153 s]
+gen    17  best +4.310  mean +3.885  champion +4.168  sigma 0.071  restart 0 pop 24  [162 s]
+gen    18  best +3.354  mean +2.660  champion +4.168  sigma 0.070  restart 0 pop 24  [171 s]
+gen    19  best +4.048  mean +3.583  champion +4.168  sigma 0.067  restart 0 pop 24  [179 s]
+gen    20  best +3.885  mean +3.508  champion +4.168  sigma 0.065  restart 0 pop 24  [188 s]
+gen    21  best +3.813  mean +3.483  champion +4.168  sigma 0.063  restart 0 pop 24  [197 s]
+gen    22  best +3.938  mean +3.669  champion +4.168  sigma 0.064  restart 0 pop 24  [206 s]
+gen    23  best +4.083  mean +3.710  champion +4.168  sigma 0.066  restart 0 pop 24  [214 s]
+gen    24  best +3.964  mean +3.558  champion +4.168  sigma 0.066  restart 0 pop 24  [223 s]
+gen    25  best +3.739  mean +2.924  champion +4.168  sigma 0.065  restart 0 pop 24  [232 s]
+gen    26  best +4.099  mean +3.560  champion +4.168  sigma 0.063  restart 0 pop 24  [241 s]
+gen    27  best +3.694  mean +3.354  champion +4.168  sigma 0.061  restart 0 pop 24  [250 s]
+gen    28  best +4.114  mean +3.802  champion +4.168  sigma 0.059  restart 0 pop 24  [258 s]
+gen    29  best +4.257  mean +4.018  champion +4.168  sigma 0.061  restart 0 pop 24  [267 s]
+gen    30  best +4.084  mean +3.880  champion +4.168  sigma 0.059  restart 0 pop 24  [276 s]
+gen    31  best +4.064  mean +3.760  champion +4.168  sigma 0.059  restart 0 pop 24  [285 s]
+gen    32  best +4.074  mean +3.723  champion +4.168  sigma 0.060  restart 0 pop 24  [293 s]
+gen    33  best +4.103  mean +3.770  champion +4.168  sigma 0.059  restart 0 pop 24  [302 s]
+gen    34  best +4.008  mean +3.641  champion +4.168  sigma 0.056  restart 0 pop 24  [311 s]
+gen    35  best +4.101  mean +3.996  champion +4.168  sigma 0.056  restart 0 pop 24  [320 s]
+gen    36  best +4.012  mean +3.365  champion +4.168  sigma 0.056  restart 0 pop 24  [329 s]
+gen    37  best +3.880  mean +3.643  champion +4.168  sigma 0.056  restart 0 pop 24  [337 s]
+gen    38  best +4.143  mean +3.809  champion +4.168  sigma 0.059  restart 0 pop 24  [346 s]
+gen    39  best +3.883  mean +3.651  champion +4.168  sigma 0.060  restart 0 pop 24  [355 s]
+gen    40  best +4.032  mean +3.756  champion +4.168  sigma 0.061  restart 0 pop 24  [363 s]
+gen    41  best +3.933  mean +3.751  champion +4.168  sigma 0.061  restart 0 pop 24  [372 s]
+gen    42  best +3.900  mean +3.652  champion +4.168  sigma 0.061  restart 0 pop 24  [381 s]
+gen    43  best +4.153  mean +3.797  champion +4.168  sigma 0.060  restart 0 pop 24  [390 s]
+gen    44  best +3.926  mean +3.664  champion +4.168  sigma 0.062  restart 0 pop 24  [398 s]
+gen    45  best +3.844  mean +3.682  champion +4.168  sigma 0.063  restart 0 pop 24  [407 s]
+gen    46  best +4.193  mean +3.873  champion +4.168  sigma 0.064  restart 0 pop 24  [416 s]
+gen    47  best +3.959  mean +3.743  champion +4.168  sigma 0.064  restart 0 pop 24  [425 s]
+gen    48  best +3.876  mean +3.711  champion +4.168  sigma 0.062  restart 0 pop 24  [433 s]
+gen    49  best +4.127  mean +3.931  champion +4.168  sigma 0.061  restart 0 pop 24  [442 s]
+gen    50  best +4.063  mean +3.809  champion +4.168  sigma 0.062  restart 0 pop 24  [451 s]
+gen    51  best +3.898  mean +3.693  champion +4.168  sigma 0.062  restart 0 pop 24  [460 s]
+gen    52  best +3.997  mean +3.630  champion +4.168  sigma 0.059  restart 0 pop 24  [469 s]
+gen    53  best +3.940  mean +3.743  champion +4.168  sigma 0.060  restart 0 pop 24  [477 s]
+gen    54  best +4.149  mean +3.922  champion +4.168  sigma 0.060  restart 0 pop 24  [486 s]
+gen    55  best +3.970  mean +3.816  champion +4.168  sigma 0.060  restart 0 pop 24  [495 s]
+gen    56  best +3.894  mean +3.613  champion +4.173  sigma 0.057  restart 0 pop 24  [504 s]  * new champion
+gen    57  best +3.988  mean +3.844  champion +4.173  sigma 0.055  restart 0 pop 24  [512 s]
+gen    58  best +3.983  mean +3.833  champion +4.173  sigma 0.051  restart 0 pop 24  [521 s]
+gen    59  best +3.884  mean +3.685  champion +4.173  sigma 0.051  restart 0 pop 24  [529 s]
+gen    60  best +3.916  mean +3.686  champion +4.173  sigma 0.052  restart 0 pop 24  [538 s]
+gen    61  best +4.075  mean +3.937  champion +4.173  sigma 0.051  restart 0 pop 24  [546 s]
+gen    62  best +4.384  mean +4.109  champion +4.173  sigma 0.049  restart 0 pop 24  [554 s]
+gen    63  best +4.289  mean +4.124  champion +4.173  sigma 0.049  restart 0 pop 24  [563 s]
+gen    64  best +3.886  mean +3.747  champion +4.173  sigma 0.049  restart 0 pop 24  [571 s]
+gen    65  best +4.082  mean +3.879  champion +4.198  sigma 0.048  restart 0 pop 24  [580 s]  * new champion
+gen    66  best +3.962  mean +3.857  champion +4.198  sigma 0.048  restart 0 pop 24  [588 s]
+gen    67  best +4.296  mean +4.086  champion +4.198  sigma 0.047  restart 0 pop 24  [596 s]
+gen    68  best +4.278  mean +4.191  champion +4.198  sigma 0.046  restart 0 pop 24  [604 s]
+gen    69  best +3.910  mean +3.712  champion +4.198  sigma 0.046  restart 0 pop 24  [613 s]
+gen    70  best +4.167  mean +3.902  champion +4.198  sigma 0.044  restart 0 pop 24  [621 s]
+gen    71  best +4.355  mean +4.231  champion +4.198  sigma 0.044  restart 0 pop 24  [629 s]
+gen    72  best +3.924  mean +3.780  champion +4.198  sigma 0.044  restart 0 pop 24  [638 s]
+gen    73  best +4.101  mean +3.985  champion +4.198  sigma 0.043  restart 0 pop 24  [646 s]
+gen    74  best +3.919  mean +3.677  champion +4.198  sigma 0.043  restart 0 pop 24  [654 s]
+gen    75  best +4.280  mean +4.153  champion +4.198  sigma 0.042  restart 0 pop 24  [663 s]
+gen    76  best +4.079  mean +3.949  champion +4.198  sigma 0.042  restart 0 pop 24  [671 s]
+gen    77  best +3.990  mean +3.841  champion +4.198  sigma 0.041  restart 0 pop 24  [680 s]
+gen    78  best +4.224  mean +3.969  champion +4.198  sigma 0.042  restart 0 pop 24  [688 s]
+gen    79  best +4.213  mean +4.106  champion +4.198  sigma 0.042  restart 0 pop 24  [696 s]
+
+Champion (running_champion): fitness +4.198
+        linoleum#0: forward +4.454 m in 15.0 s (29.7 cm/s), lateral -0.003 m, yaw +0.4 deg, body >= 2.6 cm above the floor, legs >= 2.0 cm apart
+        linoleum#1: forward +4.432 m in 15.0 s (29.5 cm/s), lateral -0.023 m, yaw +1.2 deg, body >= 2.4 cm above the floor, legs >= 8.0 cm apart
+        linoleum#2: forward +4.749 m in 15.0 s (31.7 cm/s), lateral -0.009 m, yaw -0.4 deg, body >= 2.9 cm above the floor, legs >= 1.5 cm apart
+        linoleum#3: forward +4.670 m in 15.0 s (31.1 cm/s), lateral -0.005 m, yaw -0.3 deg, body >= 3.1 cm above the floor, legs >= 0.6 cm apart (too close 0.4% of the time)
+          carpet#0: forward +4.205 m in 15.0 s (28.0 cm/s), lateral -0.011 m, yaw -0.1 deg, body >= 2.9 cm above the floor, legs >= 2.1 cm apart
+          carpet#1: forward +4.202 m in 15.0 s (28.0 cm/s), lateral -0.015 m, yaw +0.5 deg, body >= 2.4 cm above the floor, legs >= 7.5 cm apart
+          carpet#2: forward +4.372 m in 15.0 s (29.1 cm/s), lateral -0.004 m, yaw -0.1 deg, body >= 3.2 cm above the floor, legs >= 1.8 cm apart
+          carpet#3: forward +4.319 m in 15.0 s (28.8 cm/s), lateral +0.014 m, yaw -0.0 deg, body >= 3.1 cm above the floor, legs >= 1.3 cm apart
+   rugged_carpet#0: forward +3.930 m in 15.0 s (26.2 cm/s), lateral +0.036 m, yaw +1.2 deg, body >= 2.7 cm above the floor, legs >= 2.7 cm apart
+   rugged_carpet#1: forward +3.857 m in 15.0 s (25.7 cm/s), lateral -0.035 m, yaw -0.3 deg, body >= 2.4 cm above the floor, legs >= 5.8 cm apart
+   rugged_carpet#2: forward +4.171 m in 15.0 s (27.8 cm/s), lateral -0.100 m, yaw -3.7 deg, body >= 3.0 cm above the floor, legs >= 1.3 cm apart
+   rugged_carpet#3: forward +3.886 m in 15.0 s (25.9 cm/s), lateral -0.028 m, yaw -0.4 deg, body >= 2.8 cm above the floor, legs >= 3.4 cm apart
+            flat#0: forward +4.047 m in 15.0 s (27.0 cm/s), lateral -0.006 m, yaw +0.3 deg, body >= 2.8 cm above the floor, legs >= 2.0 cm apart
+            flat#1: forward +4.032 m in 15.0 s (26.9 cm/s), lateral -0.012 m, yaw +1.1 deg, body >= 2.3 cm above the floor, legs >= 8.9 cm apart
+            flat#2: forward +4.403 m in 15.0 s (29.4 cm/s), lateral +0.004 m, yaw -0.2 deg, body >= 3.0 cm above the floor, legs >= 1.4 cm apart
+            flat#3: forward +4.142 m in 15.0 s (27.6 cm/s), lateral +0.008 m, yaw -0.3 deg, body >= 3.0 cm above the floor, legs >= 1.7 cm apart
+Saved to runs/fast-l-robust/best.json
+exit=0

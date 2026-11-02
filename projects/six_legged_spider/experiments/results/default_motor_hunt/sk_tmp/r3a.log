@@ -1,0 +1,74 @@
+Branching from /Users/user/Desktop/Research Robotics/runs/race24-legs-forever (champion, training fitness +5.227); changed: evolution.generations, evolution.sigma0, evolution.workers, spec.sim.max_joint_speed, spec.terrains
+Evolving 179 genes | pop 24 x 60 generations | 1 rollout(s) of 15 s per genome | 1 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase6/sk/runs/sk-L-ns
+gen     0  best +2.404  mean +1.818  champion +2.404  sigma 0.030  restart 0 pop 24  [5 s]  * new champion
+gen     1  best +3.225  mean +2.090  champion +3.225  sigma 0.029  restart 0 pop 24  [10 s]  * new champion
+gen     2  best +3.622  mean +2.549  champion +3.622  sigma 0.028  restart 0 pop 24  [15 s]  * new champion
+gen     3  best +3.607  mean +2.973  champion +3.622  sigma 0.028  restart 0 pop 24  [20 s]
+gen     4  best +3.868  mean +3.307  champion +3.868  sigma 0.027  restart 0 pop 24  [25 s]  * new champion
+gen     5  best +4.287  mean +3.712  champion +4.287  sigma 0.027  restart 0 pop 24  [30 s]  * new champion
+gen     6  best +4.349  mean +3.449  champion +4.349  sigma 0.026  restart 0 pop 24  [35 s]  * new champion
+gen     7  best +4.622  mean +3.602  champion +4.622  sigma 0.026  restart 0 pop 24  [40 s]  * new champion
+gen     8  best +4.715  mean +3.979  champion +4.715  sigma 0.026  restart 0 pop 24  [44 s]  * new champion
+gen     9  best +4.922  mean +4.204  champion +4.922  sigma 0.025  restart 0 pop 24  [49 s]  * new champion
+gen    10  best +5.024  mean +4.350  champion +5.024  sigma 0.025  restart 0 pop 24  [54 s]  * new champion
+gen    11  best +5.158  mean +4.641  champion +5.158  sigma 0.025  restart 0 pop 24  [59 s]  * new champion
+gen    12  best +5.354  mean +4.819  champion +5.354  sigma 0.025  restart 0 pop 24  [64 s]  * new champion
+gen    13  best +5.603  mean +4.912  champion +5.603  sigma 0.025  restart 0 pop 24  [69 s]  * new champion
+gen    14  best +5.607  mean +5.252  champion +5.607  sigma 0.025  restart 0 pop 24  [74 s]  * new champion
+gen    15  best +5.660  mean +5.216  champion +5.660  sigma 0.025  restart 0 pop 24  [79 s]  * new champion
+gen    16  best +5.781  mean +5.325  champion +5.781  sigma 0.025  restart 0 pop 24  [84 s]  * new champion
+gen    17  best +5.853  mean +5.570  champion +5.853  sigma 0.025  restart 0 pop 24  [89 s]  * new champion
+gen    18  best +5.841  mean +5.524  champion +5.853  sigma 0.025  restart 0 pop 24  [93 s]
+gen    19  best +6.021  mean +5.644  champion +6.021  sigma 0.025  restart 0 pop 24  [98 s]  * new champion
+gen    20  best +6.065  mean +5.666  champion +6.065  sigma 0.025  restart 0 pop 24  [103 s]  * new champion
+gen    21  best +6.098  mean +5.798  champion +6.098  sigma 0.025  restart 0 pop 24  [108 s]  * new champion
+gen    22  best +6.191  mean +5.668  champion +6.191  sigma 0.025  restart 0 pop 24  [113 s]  * new champion
+gen    23  best +6.220  mean +5.639  champion +6.220  sigma 0.025  restart 0 pop 24  [118 s]  * new champion
+gen    24  best +6.399  mean +5.631  champion +6.399  sigma 0.025  restart 0 pop 24  [123 s]  * new champion
+gen    25  best +6.438  mean +5.723  champion +6.438  sigma 0.025  restart 0 pop 24  [128 s]  * new champion
+gen    26  best +6.620  mean +5.646  champion +6.620  sigma 0.026  restart 0 pop 24  [133 s]  * new champion
+gen    27  best +7.199  mean +6.245  champion +7.199  sigma 0.026  restart 0 pop 24  [138 s]  * new champion
+/Users/user/Desktop/Research Robotics/.venv/lib/python3.12/site-packages/cma/transformations.py:816: UserWarning: elements of z2[k] are larger than 55: [(k, idx, values)]=[(np.int64(0), [np.int64(178)], array([63.12203108]))]
+  _warnings.warn("elements of z2[k] are larger than 55: "
+gen    28  best +7.246  mean +6.411  champion +7.246  sigma 0.026  restart 0 pop 24  [142 s]  * new champion
+/Users/user/Desktop/Research Robotics/.venv/lib/python3.12/site-packages/cma/transformations.py:816: UserWarning: elements of z2[k] are larger than 55: [(k, idx, values)]=[(np.int64(0), [np.int64(178)], array([72.51004123]))]
+  _warnings.warn("elements of z2[k] are larger than 55: "
+gen    29  best +7.337  mean +6.558  champion +7.337  sigma 0.026  restart 0 pop 24  [147 s]  * new champion
+/Users/user/Desktop/Research Robotics/.venv/lib/python3.12/site-packages/cma/transformations.py:816: UserWarning: elements of z2[k] are larger than 55: [(k, idx, values)]=[(np.int64(0), [np.int64(178)], array([67.68238592]))]
+  _warnings.warn("elements of z2[k] are larger than 55: "
+gen    30  best +7.363  mean +6.447  champion +7.363  sigma 0.026  restart 0 pop 24  [152 s]  * new champion
+/Users/user/Desktop/Research Robotics/.venv/lib/python3.12/site-packages/cma/transformations.py:816: UserWarning: elements of z2[k] are larger than 55: [(k, idx, values)]=[(np.int64(0), [np.int64(178)], array([59.96378822]))]
+  _warnings.warn("elements of z2[k] are larger than 55: "
+gen    31  best +7.339  mean +6.957  champion +7.363  sigma 0.026  restart 0 pop 24  [157 s]
+gen    32  best +7.422  mean +6.565  champion +7.422  sigma 0.027  restart 0 pop 24  [162 s]  * new champion
+gen    33  best +7.361  mean +6.512  champion +7.422  sigma 0.027  restart 0 pop 24  [167 s]
+gen    34  best +7.455  mean +6.346  champion +7.455  sigma 0.027  restart 0 pop 24  [172 s]  * new champion
+gen    35  best +7.417  mean +6.038  champion +7.455  sigma 0.027  restart 0 pop 24  [177 s]
+gen    36  best +7.483  mean +6.232  champion +7.483  sigma 0.027  restart 0 pop 24  [182 s]  * new champion
+gen    37  best +7.467  mean +6.649  champion +7.483  sigma 0.028  restart 0 pop 24  [187 s]
+gen    38  best +7.447  mean +6.179  champion +7.483  sigma 0.028  restart 0 pop 24  [192 s]
+gen    39  best +7.390  mean +6.632  champion +7.483  sigma 0.028  restart 0 pop 24  [197 s]
+gen    40  best +7.416  mean +6.718  champion +7.483  sigma 0.028  restart 0 pop 24  [202 s]
+gen    41  best +7.454  mean +6.431  champion +7.483  sigma 0.028  restart 0 pop 24  [207 s]
+gen    42  best +7.436  mean +6.854  champion +7.483  sigma 0.028  restart 0 pop 24  [212 s]
+gen    43  best +7.429  mean +6.733  champion +7.483  sigma 0.028  restart 0 pop 24  [217 s]
+gen    44  best +7.437  mean +6.568  champion +7.483  sigma 0.028  restart 0 pop 24  [222 s]
+gen    45  best +7.424  mean +6.284  champion +7.483  sigma 0.028  restart 0 pop 24  [227 s]
+gen    46  best +7.430  mean +6.392  champion +7.483  sigma 0.028  restart 0 pop 24  [232 s]
+gen    47  best +7.481  mean +6.637  champion +7.483  sigma 0.029  restart 0 pop 24  [237 s]
+gen    48  best +7.496  mean +6.304  champion +7.496  sigma 0.029  restart 0 pop 24  [242 s]  * new champion
+gen    49  best +7.476  mean +5.803  champion +7.496  sigma 0.029  restart 0 pop 24  [247 s]
+gen    50  best +7.413  mean +5.520  champion +7.496  sigma 0.029  restart 0 pop 24  [252 s]
+gen    51  best +7.467  mean +6.984  champion +7.496  sigma 0.029  restart 0 pop 24  [257 s]
+gen    52  best +7.479  mean +6.549  champion +7.496  sigma 0.029  restart 0 pop 24  [262 s]
+gen    53  best +7.511  mean +5.155  champion +7.511  sigma 0.029  restart 0 pop 24  [268 s]  * new champion
+gen    54  best +7.578  mean +6.310  champion +7.578  sigma 0.029  restart 0 pop 24  [273 s]  * new champion
+gen    55  best +7.526  mean +6.645  champion +7.578  sigma 0.029  restart 0 pop 24  [278 s]
+gen    56  best +7.570  mean +6.564  champion +7.578  sigma 0.029  restart 0 pop 24  [283 s]
+gen    57  best +7.622  mean +6.635  champion +7.622  sigma 0.029  restart 0 pop 24  [288 s]  * new champion
+gen    58  best +7.607  mean +6.133  champion +7.622  sigma 0.029  restart 0 pop 24  [293 s]
+gen    59  best +7.590  mean +6.437  champion +7.622  sigma 0.029  restart 0 pop 24  [298 s]
+
+Champion (cma_mean): fitness +7.630
+              flat: forward +7.636 m in 15.0 s (50.9 cm/s), lateral +0.005 m, yaw -0.9 deg, body >= 2.6 cm above the floor, legs >= 4.5 cm apart
+Saved to /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase6/sk/runs/sk-L-ns/best.json

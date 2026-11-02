@@ -1,0 +1,5 @@
+15 s tripod rollout: plane 271.3 ms, course 359.8 ms (1.327 x), build 35.8 ms
+=========================== short test summary info ============================
+FAILED tests/test_course.py::test_benchmark_course_rollout_overhead - assert ...
+1 failed, 721 passed in 1744.52s (0:29:04)
+exit=1

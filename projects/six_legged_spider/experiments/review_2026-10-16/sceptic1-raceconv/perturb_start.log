@@ -1,0 +1,28 @@
+fast-l-robust        drop 0.0 cm            3m  11.28 s  min leg gap to 3m   1.9 cm  min clr (1s..3m)  2.8 cm
+fast-l-robust        drop 1.0 cm            3m  11.26 s  min leg gap to 3m   2.0 cm  min clr (1s..3m)  2.8 cm
+fast-l-robust        drop 2.0 cm            3m  11.24 s  min leg gap to 3m   2.3 cm  min clr (1s..3m)  2.8 cm
+fast-l-robust        drop 3.0 cm            3m  11.22 s  min leg gap to 3m   2.5 cm  min clr (1s..3m)  2.8 cm
+fast-l-robust        drop 5.0 cm            3m  11.20 s  min leg gap to 3m   2.7 cm  min clr (1s..3m)  2.8 cm
+fast-l-robust        joint noise sd 0.05 rad s0 3m  11.68 s  min leg gap to 3m   1.2 cm  min clr (1s..3m)  2.5 cm
+fast-l-robust        joint noise sd 0.05 rad s1 3m  11.26 s  min leg gap to 3m   1.7 cm  min clr (1s..3m)  2.9 cm
+fast-l-robust        joint noise sd 0.05 rad s2 3m  11.62 s  min leg gap to 3m   2.5 cm  min clr (1s..3m)  2.5 cm
+fast-l-robust        joint noise sd 0.10 rad s0 3m  12.30 s  min leg gap to 3m   0.6 cm  min clr (1s..3m)  2.2 cm
+fast-l-robust        joint noise sd 0.10 rad s1 3m  11.50 s  min leg gap to 3m   1.6 cm  min clr (1s..3m)  2.9 cm
+fast-l-robust        joint noise sd 0.10 rad s2 3m  12.22 s  min leg gap to 3m   3.5 cm  min clr (1s..3m)  2.1 cm
+fast-l-robust        joint noise sd 0.20 rad s0 3m  14.52 s  min leg gap to 3m  -0.3 cm  min clr (1s..3m)  1.4 cm
+fast-l-robust        joint noise sd 0.20 rad s1 3m  17.24 s  min leg gap to 3m  -0.3 cm  min clr (1s..3m)  2.7 cm
+fast-l-robust        joint noise sd 0.20 rad s2 3m  16.60 s  min leg gap to 3m   4.2 cm  min clr (1s..3m)  1.8 cm
+race24-legs-forever  drop 0.0 cm            3m   9.02 s  min leg gap to 3m   1.1 cm  min clr (1s..3m)  2.2 cm
+race24-legs-forever  drop 1.0 cm            3m   9.02 s  min leg gap to 3m   1.1 cm  min clr (1s..3m)  2.2 cm
+race24-legs-forever  drop 2.0 cm            3m   9.02 s  min leg gap to 3m   1.0 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  drop 3.0 cm            3m   9.02 s  min leg gap to 3m   1.1 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  drop 5.0 cm            3m   9.00 s  min leg gap to 3m   1.0 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  joint noise sd 0.05 rad s0 3m   8.98 s  min leg gap to 3m  -0.2 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  joint noise sd 0.05 rad s1 3m   9.06 s  min leg gap to 3m   0.9 cm  min clr (1s..3m)  2.2 cm
+race24-legs-forever  joint noise sd 0.05 rad s2 3m   9.08 s  min leg gap to 3m   0.1 cm  min clr (1s..3m)  1.9 cm
+race24-legs-forever  joint noise sd 0.10 rad s0 3m  10.84 s  min leg gap to 3m  -0.4 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  joint noise sd 0.10 rad s1 3m   9.14 s  min leg gap to 3m   0.6 cm  min clr (1s..3m)  2.2 cm
+race24-legs-forever  joint noise sd 0.10 rad s2 3m  13.04 s  min leg gap to 3m  -0.4 cm  min clr (1s..3m)  1.8 cm
+race24-legs-forever  joint noise sd 0.20 rad s0 3m  19.76 s  min leg gap to 3m  -0.7 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  joint noise sd 0.20 rad s1 3m  11.56 s  min leg gap to 3m  -0.4 cm  min clr (1s..3m)  2.1 cm
+race24-legs-forever  joint noise sd 0.20 rad s2 3m  20.84 s  min leg gap to 3m  -0.4 cm  min clr (1s..3m)  1.7 cm

@@ -1,0 +1,8 @@
+rollouts of 30 simulated seconds; the body must stay 2 cm above the floor after the first 1 s
+calibration: /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic2-slew/no_slew.json
+legs cm = smallest gap between two legs of one side (< 0: they overlap; measured up to 10 cm); the run requires 1 cm from the start
+       terrain  fitness  forward   cm/s  lateral  yaw deg  clear cm  too low  legs cm  3 m in
+          flat   +9.015   +9.036   30.1   +0.035     -1.1       2.9     0.0%      3.4  10.2 s
+      linoleum   +9.712   +9.728   32.4   +0.026     -1.1       2.6     0.0%      3.2   9.4 s
+        carpet   +9.310   +9.330   31.1   +0.034     -0.7       3.1     0.0%      3.3  10.0 s
+ rugged_carpet   +8.685   +8.697   29.0   +0.016     -1.0       2.8     0.0%      4.3  10.7 s
