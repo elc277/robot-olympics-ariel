@@ -1,0 +1,101 @@
+Branching from /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/parent/race-ds-legs-forever (champion, validated fitness +16.589); changed: evolution.generations, evolution.sigma0, evolution.workers, spec.sim.rules_penalty, spec.sim.rules_until_m
+Evolving 179 genes | pop 24 x 80 generations | 4 rollout(s) of 15 s per genome (+13 per champion check) | 4 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/branches/rules-x8
+Course bands of 'race' (slot 0 keeps bumpmat, the others shuffled): bumpmat friction 0.45-1; cardboard friction 0.25-0.5; turf friction 0.25-0.6, height 0.006-0.014 m. All sections: torsional 0.005-0.03.
+Note: the ramp of 'race' is tied to its 'turf' section (foot 0 m into it, under every drawn section order): the ramp_at band 1-2 m is drawn into every scenario and ignored.
+Note: 0 of 13 validation scenarios of 'race' start on the slope: the ramp's foot is nearer than 0.52 m to the start line, under the robot's front, so it drops onto the ramp at t = 0 (surface_design.md 3.3).
+gen     0  best +0.791  mean -15.760  champion +2.516  sigma 0.100  restart 0 pop 24  [26 s]  * new champion
+gen     1  best +1.092  mean -8.700  champion +2.516  sigma 0.097  restart 0 pop 24  [49 s]
+gen     2  best +0.993  mean -12.234  champion +3.151  sigma 0.094  restart 0 pop 24  [72 s]  * new champion
+gen     3  best +6.925  mean -2.290  champion +4.043  sigma 0.092  restart 0 pop 24  [95 s]  * new champion
+gen     4  best +4.025  mean -2.911  champion +4.043  sigma 0.090  restart 0 pop 24  [118 s]
+gen     5  best -1.027  mean -18.343  champion +4.043  sigma 0.088  restart 0 pop 24  [142 s]
+gen     6  best +8.076  mean +0.522  champion +4.043  sigma 0.087  restart 0 pop 24  [165 s]
+gen     7  best +0.628  mean -8.240  champion +4.043  sigma 0.085  restart 0 pop 24  [188 s]
+gen     8  best +4.566  mean -3.325  champion +4.043  sigma 0.084  restart 0 pop 24  [211 s]
+gen     9  best +3.196  mean -5.426  champion +4.043  sigma 0.083  restart 0 pop 24  [234 s]
+gen    10  best +4.321  mean -3.913  champion +4.043  sigma 0.082  restart 0 pop 24  [257 s]
+gen    11  best +6.858  mean +1.509  champion +4.043  sigma 0.081  restart 0 pop 24  [281 s]
+gen    12  best +3.677  mean -6.192  champion +4.043  sigma 0.080  restart 0 pop 24  [305 s]
+gen    13  best +1.546  mean -4.271  champion +4.043  sigma 0.079  restart 0 pop 24  [328 s]
+gen    14  best +4.825  mean -2.250  champion +4.043  sigma 0.078  restart 0 pop 24  [351 s]
+gen    15  best +4.878  mean +0.627  champion +5.186  sigma 0.077  restart 0 pop 24  [375 s]  * new champion
+gen    16  best +3.215  mean -0.927  champion +5.186  sigma 0.076  restart 0 pop 24  [397 s]
+gen    17  best -0.343  mean -10.720  champion +5.186  sigma 0.076  restart 0 pop 24  [421 s]
+gen    18  best +7.038  mean +0.266  champion +5.186  sigma 0.075  restart 0 pop 24  [444 s]
+gen    19  best +7.356  mean +0.306  champion +5.186  sigma 0.075  restart 0 pop 24  [467 s]
+gen    20  best +3.411  mean -4.076  champion +5.186  sigma 0.074  restart 0 pop 24  [490 s]
+gen    21  best +8.763  mean +3.392  champion +5.186  sigma 0.074  restart 0 pop 24  [514 s]
+gen    22  best +1.909  mean -4.973  champion +5.186  sigma 0.073  restart 0 pop 24  [537 s]
+gen    23  best +3.726  mean -5.881  champion +5.186  sigma 0.073  restart 0 pop 24  [560 s]
+gen    24  best +3.961  mean -2.035  champion +5.186  sigma 0.073  restart 0 pop 24  [583 s]
+gen    25  best +7.936  mean +2.793  champion +5.186  sigma 0.072  restart 0 pop 24  [606 s]
+gen    26  best +3.501  mean -2.923  champion +5.186  sigma 0.072  restart 0 pop 24  [629 s]
+gen    27  best +9.586  mean +3.711  champion +5.186  sigma 0.072  restart 0 pop 24  [652 s]
+gen    28  best +7.013  mean +2.000  champion +5.186  sigma 0.072  restart 0 pop 24  [675 s]
+gen    29  best +5.610  mean -0.741  champion +5.186  sigma 0.072  restart 0 pop 24  [698 s]
+gen    30  best +6.153  mean +1.917  champion +5.186  sigma 0.072  restart 0 pop 24  [721 s]
+gen    31  best +3.511  mean -7.459  champion +5.186  sigma 0.072  restart 0 pop 24  [744 s]
+gen    32  best +2.364  mean -4.501  champion +5.186  sigma 0.072  restart 0 pop 24  [767 s]
+gen    33  best +7.064  mean +1.069  champion +5.186  sigma 0.071  restart 0 pop 24  [789 s]
+gen    34  best +5.235  mean -2.373  champion +5.186  sigma 0.071  restart 0 pop 24  [812 s]
+gen    35  best +4.681  mean -1.560  champion +5.186  sigma 0.071  restart 0 pop 24  [835 s]
+gen    36  best +1.315  mean -7.839  champion +5.186  sigma 0.071  restart 0 pop 24  [858 s]
+gen    37  best +4.766  mean -4.615  champion +5.186  sigma 0.071  restart 0 pop 24  [881 s]
+gen    38  best +2.347  mean -6.154  champion +5.186  sigma 0.071  restart 0 pop 24  [903 s]
+gen    39  best +5.672  mean -0.475  champion +5.186  sigma 0.071  restart 0 pop 24  [926 s]
+gen    40  best +3.906  mean -2.499  champion +5.186  sigma 0.071  restart 0 pop 24  [949 s]
+gen    41  best +0.299  mean -7.802  champion +5.186  sigma 0.071  restart 0 pop 24  [972 s]
+gen    42  best +4.205  mean -1.700  champion +6.061  sigma 0.070  restart 0 pop 24  [994 s]  * new champion
+gen    43  best +5.718  mean +0.792  champion +6.417  sigma 0.070  restart 0 pop 24  [1018 s]  * new champion
+gen    44  best +5.252  mean -1.492  champion +6.417  sigma 0.070  restart 0 pop 24  [1040 s]
+gen    45  best +8.753  mean +2.688  champion +6.417  sigma 0.070  restart 0 pop 24  [1062 s]
+gen    46  best +2.642  mean -5.597  champion +6.417  sigma 0.069  restart 0 pop 24  [1085 s]
+gen    47  best +9.624  mean +5.035  champion +6.417  sigma 0.069  restart 0 pop 24  [1107 s]
+gen    48  best +8.184  mean +2.971  champion +6.417  sigma 0.069  restart 0 pop 24  [1129 s]
+gen    49  best +5.685  mean +1.312  champion +6.417  sigma 0.068  restart 0 pop 24  [1151 s]
+gen    50  best +4.988  mean +1.517  champion +6.417  sigma 0.068  restart 0 pop 24  [1173 s]
+gen    51  best +4.938  mean +0.400  champion +6.417  sigma 0.068  restart 0 pop 24  [1196 s]
+gen    52  best +10.739  mean +3.892  champion +6.417  sigma 0.067  restart 0 pop 24  [1218 s]
+gen    53  best +4.411  mean -2.290  champion +6.417  sigma 0.067  restart 0 pop 24  [1240 s]
+gen    54  best +2.727  mean -5.059  champion +6.417  sigma 0.067  restart 0 pop 24  [1262 s]
+gen    55  best +6.307  mean +1.416  champion +6.417  sigma 0.067  restart 0 pop 24  [1285 s]
+gen    56  best +3.401  mean -4.265  champion +6.417  sigma 0.066  restart 0 pop 24  [1307 s]
+gen    57  best +6.172  mean -0.266  champion +6.417  sigma 0.066  restart 0 pop 24  [1329 s]
+gen    58  best +10.122  mean +4.288  champion +6.417  sigma 0.066  restart 0 pop 24  [1351 s]
+gen    59  best +6.850  mean +1.015  champion +6.417  sigma 0.065  restart 0 pop 24  [1373 s]
+gen    60  best +6.596  mean -1.405  champion +6.417  sigma 0.065  restart 0 pop 24  [1394 s]
+gen    61  best +6.448  mean +0.543  champion +6.417  sigma 0.065  restart 0 pop 24  [1416 s]
+gen    62  best +1.919  mean -3.764  champion +6.417  sigma 0.065  restart 0 pop 24  [1438 s]
+gen    63  best +9.658  mean +5.588  champion +6.417  sigma 0.065  restart 0 pop 24  [1460 s]
+gen    64  best +7.231  mean +1.902  champion +6.417  sigma 0.064  restart 0 pop 24  [1482 s]
+gen    65  best +7.534  mean +4.483  champion +6.417  sigma 0.064  restart 0 pop 24  [1504 s]
+gen    66  best +5.475  mean +0.816  champion +6.417  sigma 0.064  restart 0 pop 24  [1526 s]
+gen    67  best +5.945  mean -2.365  champion +6.417  sigma 0.064  restart 0 pop 24  [1547 s]
+gen    68  best +4.039  mean -2.379  champion +6.417  sigma 0.064  restart 0 pop 24  [1569 s]
+gen    69  best +4.152  mean -0.329  champion +6.417  sigma 0.063  restart 0 pop 24  [1591 s]
+gen    70  best +6.202  mean -7.005  champion +6.620  sigma 0.063  restart 0 pop 24  [1614 s]  * new champion
+gen    71  best +4.126  mean -3.802  champion +6.620  sigma 0.063  restart 0 pop 24  [1636 s]
+gen    72  best +3.518  mean -2.504  champion +6.620  sigma 0.063  restart 0 pop 24  [1658 s]
+gen    73  best +7.365  mean -1.817  champion +7.280  sigma 0.064  restart 0 pop 24  [1679 s]  * new champion
+gen    74  best +10.490  mean +6.599  champion +7.280  sigma 0.064  restart 0 pop 24  [1701 s]
+gen    75  best +7.782  mean +1.838  champion +7.280  sigma 0.064  restart 0 pop 24  [1723 s]
+gen    76  best +8.258  mean -0.890  champion +7.280  sigma 0.064  restart 0 pop 24  [1744 s]
+gen    77  best +7.081  mean -1.776  champion +7.280  sigma 0.064  restart 0 pop 24  [1766 s]
+gen    78  best +5.840  mean +1.182  champion +7.280  sigma 0.064  restart 0 pop 24  [1788 s]
+gen    79  best +6.494  mean -2.612  champion +7.297  sigma 0.064  restart 0 pop 24  [1809 s]  * new champion
+
+Champion (cma_mean): fitness +7.366
+            race#0: forward +15.508 m in 15.0 s (103.4 cm/s), lateral -0.219 m, yaw -2.9 deg, up to 3 m: body >= 3.1 cm, legs >= -0.7 cm apart (too close 4.3%); whole rollout: body >= 3.1 cm, legs >= -1.3 cm
+            race#1: forward +15.683 m in 15.0 s (104.6 cm/s), lateral -0.294 m, yaw -6.7 deg, up to 3 m: body >= 2.7 cm, legs >= -0.7 cm apart (too close 12.6%); whole rollout: body >= 2.7 cm, legs >= -0.8 cm
+            race#2: forward +15.124 m in 15.0 s (100.8 cm/s), lateral -0.034 m, yaw -6.1 deg, up to 3 m: body >= 2.2 cm, legs >= -1.3 cm apart (too close 8.9%); whole rollout: body >= 2.2 cm, legs >= -1.3 cm
+            race#3: forward +15.179 m in 15.0 s (101.2 cm/s), lateral +0.332 m, yaw +12.1 deg, up to 3 m: body >= 2.2 cm, legs >= -0.4 cm apart (too close 8.5%); whole rollout: body >= 2.2 cm, legs >= -0.5 cm
+            race#4: forward +15.471 m in 15.0 s (103.1 cm/s), lateral +0.023 m, yaw +2.0 deg, up to 3 m: body >= 2.8 cm, legs >= -0.8 cm apart (too close 2.1%); whole rollout: body >= 2.8 cm, legs >= -1.4 cm
+            race#5: forward +15.723 m in 15.0 s (104.8 cm/s), lateral +0.335 m, yaw +8.2 deg, up to 3 m: body >= 3.2 cm, legs >= -1.5 cm apart (too close 8.2%); whole rollout: body >= 4.4 cm, legs >= -1.5 cm
+            race#6: forward +16.263 m in 15.0 s (108.4 cm/s), lateral -0.208 m, yaw -0.2 deg, up to 3 m: body >= 3.0 cm, legs >= -0.7 cm apart (too close 9.3%); whole rollout: body >= 4.0 cm, legs >= -0.7 cm
+            race#7: forward +16.843 m in 15.0 s (112.3 cm/s), lateral -0.069 m, yaw -4.7 deg, up to 3 m: body >= 4.1 cm, legs >= -1.0 cm apart (too close 6.1%); whole rollout: body >= 4.1 cm, legs >= -1.2 cm
+            race#8: forward +13.316 m in 15.0 s (88.8 cm/s), lateral -0.258 m, yaw +6.1 deg, up to 3 m: body >= 2.5 cm, legs >= -0.9 cm apart (too close 7.2%); whole rollout: body >= 2.5 cm, legs >= -0.9 cm
+            race#9: forward +14.447 m in 15.0 s (96.3 cm/s), lateral -0.134 m, yaw +3.6 deg, up to 3 m: body >= 1.6 cm (too low 3.0%), legs >= -0.5 cm apart (too close 3.3%); whole rollout: body >= 1.6 cm, legs >= -0.6 cm
+           race#10: forward +16.031 m in 15.0 s (106.9 cm/s), lateral +0.208 m, yaw +1.5 deg, up to 3 m: body >= 3.9 cm, legs >= -1.3 cm apart (too close 15.7%); whole rollout: body >= 3.9 cm, legs >= -1.3 cm
+           race#11: forward +14.302 m in 15.0 s (95.3 cm/s), lateral +0.278 m, yaw +3.8 deg, up to 3 m: body >= 1.9 cm (too low 1.4%), legs >= -1.0 cm apart (too close 7.0%); whole rollout: body >= 1.9 cm, legs >= -1.0 cm
+           race#12: forward +14.699 m in 15.0 s (98.0 cm/s), lateral +0.034 m, yaw +0.7 deg, up to 3 m: body >= 2.4 cm, legs >= -0.3 cm apart (too close 5.8%); whole rollout: body >= 2.4 cm, legs >= -0.9 cm
+Saved to /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/branches/rules-x8/best.json

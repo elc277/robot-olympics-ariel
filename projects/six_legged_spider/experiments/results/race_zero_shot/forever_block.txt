@@ -1,0 +1,44 @@
+
+78 rollouts of 30 s on the race course (race): per champion, the nominal race course + 12 random race courses (seed 2029: the mat first, then cardboard and turf in both orders, per-surface friction, the 8-12 deg ramp in the turf in 12, the mat shifted and squeezed, the turf's top 6-14 mm; nothing else perturbed)
+ramps = random courses with a ramp inside the first 3 m; lane m = widest lane needed over the rollout (the real lane is 1.5 m)
+champion                   courses        3 m nominal 3 m median  DNF  too low lowest cm |lateral|  legs cm  lane m ramps
+lab-legs-forever           all 12              12.4 s     12.4 s    0   8 of 12       0.8    0.10 m     -0.5    1.69    12
+lab-legs-forever           ramp                           12.4 s    0   8 of 12       0.8    0.10 m     -0.5    1.69    12
+lab-legs-forever           nominal lane                                                                        1.54
+lab-fl-forever             all 12              22.3 s     22.6 s    2   4 of 12      -0.8    0.03 m     -0.2    1.45    12
+lab-fl-forever             ramp                           22.6 s    2   4 of 12      -0.8    0.03 m     -0.2    1.45    12
+lab-fl-forever             nominal lane                                                                        1.30
+lab-fl-forever-b1          all 12              22.1 s     21.2 s    3   5 of 12      -0.6    0.05 m     -0.1    1.45    12
+lab-fl-forever-b1          ramp                           21.2 s    3   5 of 12      -0.6    0.05 m     -0.1    1.45    12
+lab-fl-forever-b1          nominal lane                                                                        1.36
+lab-cpg-forever            all 12                 DNF     28.6 s   11   6 of 12      -0.0    0.03 m     -0.1    1.34    12
+lab-cpg-forever            ramp                           28.6 s   11   6 of 12      -0.0    0.03 m     -0.1    1.34    12
+lab-cpg-forever            nominal lane                                                                        1.28
+lab-contact-forever        all 12                 DNF          -   12   7 of 12      -0.0    0.12 m     -0.3    1.66    12
+lab-contact-forever        ramp                                -   12   7 of 12      -0.0    0.12 m     -0.3    1.66    12
+lab-contact-forever        nominal lane                                                                        1.42
+course-legs                all 12              11.4 s     12.0 s    2  12 of 12      -0.8    0.17 m     -0.6    2.57    12
+course-legs                ramp                           12.0 s    2  12 of 12      -0.8    0.17 m     -0.6    2.57    12
+course-legs                nominal lane                                                                        2.09
+
+78 rollouts of 30 s on the real course model (lab): per champion, the nominal lab course + 12 random lab courses (seed 2028: section order, per-surface friction, the 8-12 deg ramp in the turf in 12, the mat shifted and squeezed; nothing else perturbed)
+ramps = random courses with a ramp inside the first 3 m; lane m = widest lane needed over the rollout (the real lane is 1.5 m)
+champion                   courses        3 m nominal 3 m median  DNF  too low lowest cm |lateral|  legs cm  lane m ramps
+lab-legs-forever           all 12              11.7 s     11.8 s    0   4 of 12       1.2    0.10 m     -0.3    1.60    12
+lab-legs-forever           ramp                           11.8 s    0   4 of 12       1.2    0.10 m     -0.3    1.60    12
+lab-legs-forever           nominal lane                                                                        1.46
+lab-fl-forever             all 12              21.5 s     21.0 s    1   4 of 12      -0.7    0.03 m      0.9    1.45    12
+lab-fl-forever             ramp                           21.0 s    1   4 of 12      -0.7    0.03 m      0.9    1.45    12
+lab-fl-forever             nominal lane                                                                        1.29
+lab-fl-forever-b1          all 12              21.1 s     20.1 s    1   6 of 12      -0.4    0.05 m      1.0    1.38    12
+lab-fl-forever-b1          ramp                           20.1 s    1   6 of 12      -0.4    0.05 m      1.0    1.38    12
+lab-fl-forever-b1          nominal lane                                                                        1.32
+lab-cpg-forever            all 12                 DNF     28.0 s    8   7 of 12      -0.1    0.05 m     -0.1    1.42    12
+lab-cpg-forever            ramp                           28.0 s    8   7 of 12      -0.1    0.05 m     -0.1    1.42    12
+lab-cpg-forever            nominal lane                                                                        1.25
+lab-contact-forever        all 12                 DNF          -   12   3 of 12       0.2    0.15 m     -0.2    1.60    12
+lab-contact-forever        ramp                                -   12   3 of 12       0.2    0.15 m     -0.2    1.60    12
+lab-contact-forever        nominal lane                                                                        1.26
+course-legs                all 12              11.8 s     11.6 s    1  11 of 12      -0.0    0.18 m     -0.6    2.08    12
+course-legs                ramp                           11.6 s    1  11 of 12      -0.0    0.18 m     -0.6    2.08    12
+course-legs                nominal lane                                                                        1.38

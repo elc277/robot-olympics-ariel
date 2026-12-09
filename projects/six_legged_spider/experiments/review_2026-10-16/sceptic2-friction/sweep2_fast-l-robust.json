@@ -1,0 +1,200 @@
+[
+ {
+  "case": "carpet tors=0.01",
+  "t3m": 10.8,
+  "forward": 8.612370964093294,
+  "lateral": -0.016712139473559196,
+  "min_leg_gap": 0.020679668709248582,
+  "min_clearance": 0.02853352931184104,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet tors=0.03",
+  "t3m": 11.3,
+  "forward": 8.304347301214708,
+  "lateral": 0.004668588255493065,
+  "min_leg_gap": 0.022434533051199516,
+  "min_clearance": 0.030264523038601096,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet tors=0.05",
+  "t3m": 14.72,
+  "forward": 6.085416582162503,
+  "lateral": 0.007505504357170546,
+  "min_leg_gap": 0.025055736916974977,
+  "min_clearance": 0.0329461121463696,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet rolling=0.001",
+  "t3m": 10.84,
+  "forward": 8.607827060252903,
+  "lateral": -0.014971768723666542,
+  "min_leg_gap": 0.021299226407575565,
+  "min_clearance": 0.0292752200350071,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet rolling=0.005",
+  "t3m": 10.84,
+  "forward": 8.607827060252903,
+  "lateral": -0.014971768723666542,
+  "min_leg_gap": 0.021299226407575565,
+  "min_clearance": 0.0292752200350071,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "flat solref=0.01",
+  "t3m": 11.36,
+  "forward": 8.207499609787245,
+  "lateral": -0.014725742341301095,
+  "min_leg_gap": 0.02230983586195686,
+  "min_clearance": 0.030177525778488257,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "linoleum solref=0.01",
+  "t3m": 10.48,
+  "forward": 8.793882364206294,
+  "lateral": -0.008949641763922857,
+  "min_leg_gap": 0.021794575243393902,
+  "min_clearance": 0.027812257060398554,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet solref=0.01",
+  "t3m": 11.14,
+  "forward": 8.375494412567608,
+  "lateral": -0.02867945288710993,
+  "min_leg_gap": 0.02184105741091355,
+  "min_clearance": 0.031084696063942596,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "flat solref=0.03",
+  "t3m": 11.78,
+  "forward": 7.867272450435835,
+  "lateral": 0.0030140022307109295,
+  "min_leg_gap": 0.024609951123257555,
+  "min_clearance": 0.02652245054303514,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "linoleum solref=0.03",
+  "t3m": 10.120000000000001,
+  "forward": 9.10315297559626,
+  "lateral": -0.01347990749835114,
+  "min_leg_gap": 0.023578387475474943,
+  "min_clearance": 0.023645425378707383,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet solref=0.03",
+  "t3m": 11.1,
+  "forward": 8.387223281375503,
+  "lateral": -0.0025437500162307984,
+  "min_leg_gap": 0.021436416794135636,
+  "min_clearance": 0.027838209681875482,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "flat solref=0.04",
+  "t3m": 13.1,
+  "forward": 6.991711967019625,
+  "lateral": 0.010627057006960039,
+  "min_leg_gap": 0.030519044582748466,
+  "min_clearance": 0.02260780476027832,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "linoleum solref=0.04",
+  "t3m": 10.120000000000001,
+  "forward": 9.16853435748315,
+  "lateral": -0.01616929832666472,
+  "min_leg_gap": 0.02300451735985102,
+  "min_clearance": 0.021531225016353094,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet solref=0.04",
+  "t3m": 11.38,
+  "forward": 8.087196286511277,
+  "lateral": 0.01157939623128143,
+  "min_leg_gap": 0.025011612003577877,
+  "min_clearance": 0.02622764652769647,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "rugged solref=0.05",
+  "t3m": 15.120000000000001,
+  "forward": 6.050213373659836,
+  "lateral": -0.0526701738679403,
+  "min_leg_gap": 0.0009070990833462256,
+  "min_clearance": 0.023255509802731552,
+  "legs_too_close": 0.006,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "rugged tors=0.05",
+  "t3m": 14.76,
+  "forward": 6.169565677289717,
+  "lateral": 0.05030212770181146,
+  "min_leg_gap": -0.0020265475579887217,
+  "min_clearance": 0.033454292775440195,
+  "legs_too_close": 0.04133333333333333,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "carpet solimp=0.5,0.8",
+  "t3m": 11.84,
+  "forward": 7.767965101846068,
+  "lateral": 0.004569697747510059,
+  "min_leg_gap": 0.025184922355401505,
+  "min_clearance": 0.024876119674278087,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ },
+ {
+  "case": "flat solimp=0.5,0.8",
+  "t3m": 13.56,
+  "forward": 6.7204988071786325,
+  "lateral": 0.0070151368884721794,
+  "min_leg_gap": 0.026444110326233915,
+  "min_clearance": 0.022052981683205165,
+  "legs_too_close": 0.0,
+  "body_too_low": 0.0,
+  "failed": false
+ }
+]

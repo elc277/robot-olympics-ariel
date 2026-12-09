@@ -1,0 +1,11 @@
+tc 0.0580: pen 2.977 mm, settle 474 ms, Fn 12.00, ncon 1, normal [0.0, 0.0, -1.0], dist -2.977 mm
+tc 0.0600: pen 3.186 mm, settle 508 ms, Fn 12.00, ncon 1, normal [0.0, 0.0, -1.0], dist -3.186 mm
+tc 0.0610: pen 3.293 mm, settle 532 ms, Fn 12.00, ncon 1, normal [-0.0, 0.0, -1.0], dist -3.293 mm
+tc 0.0620: pen 3.402 mm, settle 572 ms, Fn 12.00, ncon 1, normal [-0.0, 0.0, -1.0], dist -3.402 mm
+tc 0.0630: pen 3.512 mm, settle 646 ms, Fn 12.00, ncon 1, normal [0.0, 0.0, -1.0], dist -3.512 mm
+tc 0.0640: pen 4.451 mm, settle 416 ms, Fn 14.72, ncon 1, normal [0.2995, 0.4953, -0.8154], dist -4.445 mm
+tc 0.0650: pen 4.623 mm, settle 414 ms, Fn 14.72, ncon 1, normal [-0.5788, 0.0001, -0.8154], dist -4.585 mm
+tc 0.0675: pen 5.064 mm, settle 406 ms, Fn 14.72, ncon 1, normal [-0.5788, 0.0001, -0.8154], dist -4.945 mm
+tc 0.0700: pen 5.521 mm, settle 396 ms, Fn 14.72, ncon 1, normal [0.2792, -0.5071, -0.8154], dist -5.318 mm
+tc 0.0725: pen 5.995 mm, settle 380 ms, Fn 14.72, ncon 1, normal [0.2792, -0.5071, -0.8154], dist -5.704 mm
+tc 0.0750: pen 6.487 mm, settle 358 ms, Fn 14.72, ncon 1, normal [-0.5789, -0.0048, -0.8154], dist -6.105 mm

@@ -1,0 +1,186 @@
+{
+ "heading_only": {
+  "flat": {
+   "t3m": 9.06,
+   "lat3": 0.009,
+   "lat30": 0.018,
+   "yaw30": -1.0,
+   "fit15eq": null,
+   "gap_cm": 1.02,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "linoleum": {
+   "t3m": 8.34,
+   "lat3": 0.038,
+   "lat30": 0.056,
+   "yaw30": -1.4,
+   "fit15eq": null,
+   "gap_cm": 0.52,
+   "close": 0.0147,
+   "low": 0.0,
+   "ok": true
+  },
+  "carpet": {
+   "t3m": 9.02,
+   "lat3": 0.011,
+   "lat30": 0.009,
+   "yaw30": -0.6,
+   "fit15eq": null,
+   "gap_cm": 1.35,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "rugged_carpet": {
+   "t3m": 9.040000000000001,
+   "lat3": 0.018,
+   "lat30": -0.057,
+   "yaw30": -5.2,
+   "fit15eq": null,
+   "gap_cm": -0.16,
+   "close": 0.0227,
+   "low": 0.0,
+   "ok": true
+  }
+ },
+ "gyroz_heading": {
+  "flat": {
+   "t3m": 9.040000000000001,
+   "lat3": 0.018,
+   "lat30": 0.022,
+   "yaw30": -0.8,
+   "fit15eq": null,
+   "gap_cm": 1.48,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "linoleum": {
+   "t3m": 8.3,
+   "lat3": 0.033,
+   "lat30": 0.042,
+   "yaw30": -0.9,
+   "fit15eq": null,
+   "gap_cm": 0.89,
+   "close": 0.0013,
+   "low": 0.0,
+   "ok": true
+  },
+  "carpet": {
+   "t3m": 8.98,
+   "lat3": 0.017,
+   "lat30": 0.01,
+   "yaw30": -0.5,
+   "fit15eq": null,
+   "gap_cm": 0.48,
+   "close": 0.012,
+   "low": 0.0,
+   "ok": true
+  },
+  "rugged_carpet": {
+   "t3m": 9.14,
+   "lat3": -0.052,
+   "lat30": -0.166,
+   "yaw30": -0.2,
+   "fit15eq": null,
+   "gap_cm": -0.14,
+   "close": 0.054,
+   "low": 0.0048,
+   "ok": true
+  }
+ },
+ "gyro3_heading": {
+  "flat": {
+   "t3m": 9.02,
+   "lat3": 0.016,
+   "lat30": 0.019,
+   "yaw30": -1.3,
+   "fit15eq": null,
+   "gap_cm": 1.39,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "linoleum": {
+   "t3m": 8.24,
+   "lat3": 0.032,
+   "lat30": 0.031,
+   "yaw30": -1.8,
+   "fit15eq": null,
+   "gap_cm": 0.6,
+   "close": 0.0033,
+   "low": 0.0,
+   "ok": true
+  },
+  "carpet": {
+   "t3m": 8.98,
+   "lat3": 0.014,
+   "lat30": 0.016,
+   "yaw30": -1.3,
+   "fit15eq": null,
+   "gap_cm": 0.98,
+   "close": 0.0013,
+   "low": 0.0,
+   "ok": true
+  },
+  "rugged_carpet": {
+   "t3m": 9.14,
+   "lat3": -0.053,
+   "lat30": -0.097,
+   "yaw30": -2.3,
+   "fit15eq": null,
+   "gap_cm": -0.23,
+   "close": 0.046,
+   "low": 0.0186,
+   "ok": true
+  }
+ },
+ "tilt_only": {
+  "flat": {
+   "t3m": 9.08,
+   "lat3": 0.073,
+   "lat30": 0.381,
+   "yaw30": 1.4,
+   "fit15eq": null,
+   "gap_cm": 1.25,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "linoleum": {
+   "t3m": 8.36,
+   "lat3": 0.075,
+   "lat30": 0.257,
+   "yaw30": -0.4,
+   "fit15eq": null,
+   "gap_cm": 1.04,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "carpet": {
+   "t3m": 8.98,
+   "lat3": 0.066,
+   "lat30": 0.142,
+   "yaw30": 0.2,
+   "fit15eq": null,
+   "gap_cm": 1.18,
+   "close": 0.0,
+   "low": 0.0,
+   "ok": true
+  },
+  "rugged_carpet": {
+   "t3m": 9.16,
+   "lat3": -0.017,
+   "lat30": 0.158,
+   "yaw30": 2.4,
+   "fit15eq": null,
+   "gap_cm": -0.28,
+   "close": 0.0247,
+   "low": 0.0007,
+   "ok": true
+  }
+ }
+}

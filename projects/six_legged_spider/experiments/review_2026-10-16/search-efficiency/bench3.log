@@ -1,0 +1,21 @@
+   race24-legs-forever@100                    training +3.790 | 4-floor: layout0 +3.790 unseen +3.674 (sd 0.083) | rugged unseen +3.111 | flat+lino+carpet +3.861
+   race24-legs-forever@250                    training +4.933 | 4-floor: layout0 +4.933 unseen +4.788 (sd 0.094) | rugged unseen +4.139 | flat+lino+carpet +5.004
+   race24-legs-forever@500                    training +5.150 | 4-floor: layout0 +5.150 unseen +4.899 (sd 0.073) | rugged unseen +4.011 | flat+lino+carpet +5.195
+   race24-legs-forever@750                    training +5.187 | 4-floor: layout0 +5.187 unseen +4.908 (sd 0.057) | rugged unseen +3.889 | flat+lino+carpet +5.247
+   race24-legs-forever@1000                   training +5.195 | 4-floor: layout0 +5.195 unseen +4.892 (sd 0.114) | rugged unseen +3.815 | flat+lino+carpet +5.251
+   race24-legs-forever@1500                   training +5.213 | 4-floor: layout0 +5.213 unseen +4.972 (sd 0.109) | rugged unseen +4.100 | flat+lino+carpet +5.263
+   race24-legs-forever@2000                   training +5.219 | 4-floor: layout0 +5.219 unseen +4.892 (sd 0.075) | rugged unseen +3.761 | flat+lino+carpet +5.269
+   race24-legs-forever@2500                   training +5.224 | 4-floor: layout0 +5.224 unseen +4.950 (sd 0.074) | rugged unseen +3.985 | flat+lino+carpet +5.272
+   race24-legs-forever@3003                   training +5.227 | 4-floor: layout0 +5.227 unseen +4.928 (sd 0.056) | rugged unseen +3.872 | flat+lino+carpet +5.280
+   race24-cpg@50                              training +3.998 | 4-floor: layout0 +3.998 unseen +3.854 (sd 0.067) | rugged unseen +3.099 | flat+lino+carpet +4.106
+   race24-cpg@100                             training +4.348 | 4-floor: layout0 +4.348 unseen +4.143 (sd 0.070) | rugged unseen +3.308 | flat+lino+carpet +4.421
+   race24-cpg@200                             training +4.420 | 4-floor: layout0 +4.420 unseen +4.146 (sd 0.086) | rugged unseen +3.113 | flat+lino+carpet +4.491
+   race24-cpg@400                             training +4.420 | 4-floor: layout0 +4.420 unseen +4.146 (sd 0.086) | rugged unseen +3.113 | flat+lino+carpet +4.491
+   race24-cpg@799                             training +4.422 | 4-floor: layout0 +4.422 unseen +4.100 (sd 0.082) | rugged unseen +2.899 | flat+lino+carpet +4.500
+   race24-contact-seeded-forever@100          training +4.649 | 4-floor: layout0 +4.649 unseen +4.599 (sd 0.090) | rugged unseen +3.843 | flat+lino+carpet +4.851
+   race24-contact-seeded-forever@500          training +4.943 | 4-floor: layout0 +4.943 unseen +4.790 (sd 0.108) | rugged unseen +3.985 | flat+lino+carpet +5.059
+   race24-contact-seeded-forever@1000         training +5.091 | 4-floor: layout0 +5.091 unseen +4.815 (sd 0.128) | rugged unseen +3.708 | flat+lino+carpet +5.184
+   race24-contact-seeded-forever@1901         training +5.154 | 4-floor: layout0 +5.154 unseen +5.022 (sd 0.081) | rugged unseen +4.437 | flat+lino+carpet +5.217
+   race24-legs-forever-b1 champion            training +5.152 | 4-floor: layout0 +5.152 unseen +4.959 (sd 0.086) | rugged unseen +4.183 | flat+lino+carpet +5.218
+   race24-legs-forever-b2 champion            training +5.118 | 4-floor: layout0 +5.118 unseen +4.970 (sd 0.056) | rugged unseen +4.326 | flat+lino+carpet +5.185
+   race24-contact-seeded-forever-b1 champion  training +4.671 | 4-floor: layout0 +4.671 unseen +4.520 (sd 0.078) | rugged unseen +3.853 | flat+lino+carpet +4.742

@@ -1,0 +1,140 @@
+{
+  "spec": {
+    "morphology": {
+      "upper_leg_bricks": 2,
+      "lower_leg_bricks": 1,
+      "hip_rotation_deg": 0,
+      "knee_rotation_deg": 45,
+      "spine_spacer_bricks": 2
+    },
+    "terrains": [
+      {
+        "name": "carpet",
+        "friction": 0.9,
+        "torsional": 0.02,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0
+      }
+    ],
+    "sim": {
+      "control_hz": 50.0,
+      "max_joint_speed": 5.817764173314432,
+      "foot_friction_scale": 1.0,
+      "min_body_clearance": 0.02,
+      "min_leg_gap": 0.01,
+      "leg_gap_from_start": true,
+      "servo_kp": 1.0,
+      "servo_kv": 1.0,
+      "servo_torque_limit": null,
+      "servo_armature": 0.0,
+      "servo_frictionloss": 0.0,
+      "control_delay": 0.0,
+      "payload_mass": 0.0,
+      "soft_start": 0.0,
+      "steering_gain": 2.0,
+      "measure_from": 0.0
+    },
+    "controller": "oscillator",
+    "symmetry": "bilateral",
+    "duration": 15.0,
+    "aggregate": "mean",
+    "calibration": null
+  },
+  "evolution": {
+    "generations": 60,
+    "popsize": 24,
+    "sigma0": 0.1,
+    "seed": 1,
+    "workers": 4,
+    "friction_range": null,
+    "friction_samples": 2,
+    "stall_generations": null,
+    "randomization": {
+      "samples": 3,
+      "friction": 0.2,
+      "servo_strength": 0.15,
+      "delay": 0.03,
+      "payload": 0.2,
+      "start_phase": true,
+      "bump_seeds": 3
+    },
+    "start": "prior",
+    "cma_diagonal": false
+  },
+  "branched_from": {
+    "run": "runs/fast-l-robust",
+    "start": "champion",
+    "parent_generations": 80,
+    "parent_fitness": 4.197550884566727,
+    "parent_fitness_kind": "validated",
+    "changes": {
+      "evolution.generations": [
+        80,
+        60
+      ],
+      "evolution.workers": [
+        16,
+        4
+      ],
+      "spec.terrains": [
+        [
+          {
+            "name": "linoleum",
+            "friction": 0.4,
+            "torsional": 0.005,
+            "rolling": 0.0001,
+            "condim": 3,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0
+          },
+          {
+            "name": "carpet",
+            "friction": 0.9,
+            "torsional": 0.02,
+            "rolling": 0.0001,
+            "condim": 4,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0
+          },
+          {
+            "name": "rugged_carpet",
+            "friction": 0.9,
+            "torsional": 0.02,
+            "rolling": 0.0001,
+            "condim": 4,
+            "relief": 0.03,
+            "feature_size": 0.4,
+            "seed": 0
+          },
+          {
+            "name": "flat",
+            "friction": 1.0,
+            "torsional": 0.005,
+            "rolling": 0.0001,
+            "condim": 3,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0
+          }
+        ],
+        [
+          {
+            "name": "carpet",
+            "friction": 0.9,
+            "torsional": 0.02,
+            "rolling": 0.0001,
+            "condim": 4,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# The ARIEL repository ignores these file types. This project keeps its graphs and its
+# training logs, which METHODOLOGY.md cites as evidence and some tests read.
+!*.png
+!*.log

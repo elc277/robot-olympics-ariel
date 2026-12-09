@@ -1,0 +1,12 @@
+fast-l-robust  spine=2 steer=2 flat           t3m=11.26 legs= 2.03cm clear=2.84cm low=0.00 close=0.00 yaw30= -0.8 strip@3m=1.242m strip@30s=1.246m failed=False
+fast-l-robust  spine=2 steer=2 linoleum       t3m=10.200000000000001 legs= 2.01cm clear=2.58cm low=0.00 close=0.00 yaw30= -1.1 strip@3m=1.239m strip@30s=1.241m failed=False
+fast-l-robust  spine=2 steer=2 carpet         t3m=10.84 legs= 2.13cm clear=2.93cm low=0.00 close=0.00 yaw30= -0.8 strip@3m=1.240m strip@30s=1.250m failed=False
+fast-l-robust  spine=2 steer=2 rugged_carpet  t3m=11.52 legs= 2.67cm clear=2.66cm low=0.00 close=0.00 yaw30= -3.6 strip@3m=1.268m strip@30s=1.289m failed=False
+fast-l-robust  spine=3 steer=2 flat           t3m=11.44 legs=10.00cm clear=2.62cm low=0.00 close=0.00 yaw30= -0.8 strip@3m=1.244m strip@30s=1.247m failed=False
+fast-l-robust  spine=3 steer=2 linoleum       t3m=10.36 legs=10.00cm clear=2.43cm low=0.00 close=0.00 yaw30= -0.9 strip@3m=1.239m strip@30s=1.244m failed=False
+fast-l-robust  spine=3 steer=2 carpet         t3m=10.96 legs=10.00cm clear=2.87cm low=0.00 close=0.00 yaw30= -0.9 strip@3m=1.242m strip@30s=1.253m failed=False
+fast-l-robust  spine=3 steer=2 rugged_carpet  t3m=11.94 legs=10.00cm clear=2.44cm low=0.00 close=0.00 yaw30= -1.9 strip@3m=1.254m strip@30s=1.278m failed=False
+speed-ariel-knee45-thigh2-spine3 spine=3 steer=2 flat           t3m=9.96 legs= 4.58cm clear=2.10cm low=0.00 close=0.00 yaw30=  0.2 strip@3m=1.270m strip@30s=1.282m failed=False
+speed-ariel-knee45-thigh2-spine3 spine=3 steer=2 linoleum       t3m=9.28 legs= 3.91cm clear=2.16cm low=0.00 close=0.00 yaw30=  0.3 strip@3m=1.265m strip@30s=1.274m failed=False
+speed-ariel-knee45-thigh2-spine3 spine=3 steer=2 carpet         t3m=10.0 legs= 4.77cm clear=2.40cm low=0.00 close=0.00 yaw30=  0.2 strip@3m=1.255m strip@30s=1.266m failed=False
+speed-ariel-knee45-thigh2-spine3 spine=3 steer=2 rugged_carpet  t3m=10.36 legs= 4.65cm clear=2.12cm low=0.00 close=0.00 yaw30= -1.1 strip@3m=1.264m strip@30s=1.275m failed=False

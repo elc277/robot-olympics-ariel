@@ -1,0 +1,11 @@
+Evolving 19 genes | pop 24 x 2 generations | 4 rollout(s) of 15 s per genome | 2 worker(s) -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic1/dryrun/final-dry
+gen     0  best +1.878  mean -1.778  champion +1.878  sigma 0.250  restart 0 pop 24  [19 s]  * new champion
+gen     1  best +7.047  mean +1.037  champion +7.047  sigma 0.240  restart 0 pop 24  [35 s]  * new champion
+
+Champion (best_ever): fitness +7.047
+              flat: forward +6.999 m in 15.0 s (46.7 cm/s), lateral +0.073 m, yaw -0.5 deg, body >= 4.7 cm above the floor, legs >= 0.5 cm apart (too close 0.9% of the time)
+          linoleum: forward +8.937 m in 15.0 s (59.6 cm/s), lateral +0.026 m, yaw -2.9 deg, body >= 4.7 cm above the floor, legs >= 4.7 cm apart
+            carpet: forward +6.435 m in 15.0 s (42.9 cm/s), lateral +0.029 m, yaw -2.5 deg, body >= 4.7 cm above the floor, legs >= 5.0 cm apart
+     rugged_carpet: forward +6.494 m in 15.0 s (43.3 cm/s), lateral -0.064 m, yaw -3.8 deg, body >= 4.5 cm above the floor, legs >= 4.7 cm apart
+Saved to /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic1/dryrun/final-dry/best.json
+nice -n 10 .venv/bin/python -m hexapod.evolve --out $OUT --name final-dry      70.77s user 3.40s system 185% cpu 39.963 total

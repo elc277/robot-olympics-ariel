@@ -1,0 +1,8 @@
+{
+  "_about": "A guess at a weaker real servo, for a hedge run on the race course: experiments/geared_servo.json (datasheet stiffness plus gearbox inertia and friction) with the stall torque cut from 1.32 to 1.0 N m. Not a measurement; replace it with the fitted servo after the lab's sine test.",
+  "servo_kp": 13.0,
+  "servo_kv": 0.23,
+  "servo_torque_limit": 1.0,
+  "servo_armature": 0.005,
+  "servo_frictionloss": 0.1
+}

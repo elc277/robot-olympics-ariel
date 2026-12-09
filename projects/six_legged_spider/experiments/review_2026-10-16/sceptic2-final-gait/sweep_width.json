@@ -1,0 +1,93 @@
+[
+ {
+  "run": "fast-l-robust",
+  "floor": "flat",
+  "steering": 2.0,
+  "t3m": 11.26,
+  "strip_to_3m": 1.2423309341736573,
+  "strip_15s": 1.2441142635150606,
+  "lateral_end": -0.005726471703413499,
+  "yaw_end": 0.005764964024871588,
+  "min_leg_gap": 0.0202666599373772,
+  "min_clearance": 0.028396711142678492,
+  "failed": false
+ },
+ {
+  "run": "fast-l-robust",
+  "floor": "linoleum",
+  "steering": 2.0,
+  "t3m": 10.200000000000001,
+  "strip_to_3m": 1.2390623057812407,
+  "strip_15s": 1.2406897010991762,
+  "lateral_end": -0.0026315928775719898,
+  "yaw_end": 0.006627809626251313,
+  "min_leg_gap": 0.020086891725712264,
+  "min_clearance": 0.02577869685050392,
+  "failed": false
+ },
+ {
+  "run": "speed-geared-knee45-thigh2-spine2",
+  "floor": "flat",
+  "steering": 0.0,
+  "t3m": 3.2,
+  "strip_to_3m": 1.324103884619055,
+  "strip_15s": 2.083430180608467,
+  "lateral_end": 0.8616133904155712,
+  "yaw_end": 0.15216362270304318,
+  "min_leg_gap": 0.020133437092127237,
+  "min_clearance": 0.05108823442465716,
+  "failed": false
+ },
+ {
+  "run": "speed-geared-knee45-thigh2-spine2",
+  "floor": "linoleum",
+  "steering": 0.0,
+  "t3m": 3.06,
+  "strip_to_3m": 1.2652844074023262,
+  "strip_15s": 1.288520404449469,
+  "lateral_end": -0.044267853196992925,
+  "yaw_end": 0.0965228570168084,
+  "min_leg_gap": 0.018473416783671478,
+  "min_clearance": 0.052684023885173153,
+  "failed": false
+ },
+ {
+  "run": "speed-geared-knee45-thigh2-spine2",
+  "floor": "flat",
+  "steering": 2.0,
+  "t3m": 3.22,
+  "strip_to_3m": 1.2717810789227886,
+  "strip_15s": 1.2887320545822036,
+  "lateral_end": -0.005791621636753176,
+  "yaw_end": 0.0822555799529554,
+  "min_leg_gap": 0.032244336619355995,
+  "min_clearance": 0.04939173660726505,
+  "failed": false
+ },
+ {
+  "run": "speed-geared-knee45-thigh2-spine2",
+  "floor": "linoleum",
+  "steering": 2.0,
+  "t3m": 3.08,
+  "strip_to_3m": 1.2660881416798402,
+  "strip_15s": 1.2966646716226171,
+  "lateral_end": -0.04861453723622741,
+  "yaw_end": 0.0950769839097374,
+  "min_leg_gap": 0.004731735485282571,
+  "min_clearance": 0.051021706138414294,
+  "failed": false
+ },
+ {
+  "run": "speed-geared-knee45-thigh2-spine2",
+  "floor": "carpet",
+  "steering": 2.0,
+  "t3m": 3.24,
+  "strip_to_3m": 1.266229079778097,
+  "strip_15s": 1.2863378926149414,
+  "lateral_end": -0.012653201268714925,
+  "yaw_end": 0.09412284835910745,
+  "min_leg_gap": 0.019264730833693254,
+  "min_clearance": 0.051701882324436545,
+  "failed": false
+ }
+]

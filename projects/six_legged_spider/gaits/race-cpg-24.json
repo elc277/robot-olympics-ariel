@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "controller": "oscillator",
+ "joint_order": [
+  "L1_hip",
+  "L1_knee",
+  "L2_hip",
+  "L2_knee",
+  "L3_hip",
+  "L3_knee",
+  "R1_hip",
+  "R1_knee",
+  "R2_hip",
+  "R2_knee",
+  "R3_hip",
+  "R3_knee"
+ ],
+ "control_dt": 0.02,
+ "max_joint_speed": 5.817764173314432,
+ "steering_gain": 2.0,
+ "soft_start": 0.0,
+ "variant": null,
+ "parameters": {
+  "frequency": 1.7147434064974028,
+  "duty": 0.4426044304230392,
+  "leg_phase": [
+   0.0,
+   2.928963173784912,
+   0.5424271295902723,
+   3.141592653589793,
+   -0.2126294798048809,
+   3.6840197831800654
+  ],
+  "knee_lag": [
+   1.5810188505892078,
+   2.681257023837173,
+   2.118168456810497,
+   1.5810188505892078,
+   2.681257023837173,
+   2.118168456810497
+  ],
+  "amplitude": [
+   [
+    1.1830157329445579,
+    1.1922086652720545
+   ],
+   [
+    0.27924096870698195,
+    1.3214066580342612
+   ],
+   [
+    1.0314642126867362,
+    0.9374243702297346
+   ],
+   [
+    1.1830157329445579,
+    1.1922086652720545
+   ],
+   [
+    0.27924096870698195,
+    1.3214066580342612
+   ],
+   [
+    1.0314642126867362,
+    0.9374243702297346
+   ]
+  ],
+  "offset": [
+   [
+    0.05949537640623781,
+    -0.26208143864200295
+   ],
+   [
+    -0.10458370316219212,
+    -0.643707579121213
+   ],
+   [
+    -0.38036042489229305,
+    -0.7893006610071963
+   ],
+   [
+    0.05949537640623781,
+    -0.26208143864200295
+   ],
+   [
+    -0.10458370316219212,
+    -0.643707579121213
+   ],
+   [
+    -0.38036042489229305,
+    -0.7893006610071963
+   ]
+  ]
+ },
+ "morphology": {
+  "upper_leg_bricks": 2,
+  "lower_leg_bricks": 1,
+  "hip_rotation_deg": 0,
+  "knee_rotation_deg": 45,
+  "spine_spacer_bricks": 2
+ },
+ "servo": {
+  "soft": false,
+  "kp": 13.0,
+  "kv": 0.23,
+  "torque_limit": 1.32,
+  "armature": 0.005,
+  "frictionloss": 0.1,
+  "max_joint_speed": 5.817764173314432,
+  "control_delay": 0.0,
+  "payload_mass": 0.0,
+  "calibration": "experiments/geared_servo.json"
+ },
+ "warnings": [],
+ "source": {
+  "run": "runs/race-cpg-24-forever",
+  "best_json_sha256": "3ee32500bb68b64745508677aa79e091160d55f28c58c900929b9c303200a7d6",
+  "fitness": 14.011928862138136,
+  "fitness_kind": "validated",
+  "terrains": [
+   "race"
+  ],
+  "generations_completed": 536,
+  "in_progress": false,
+  "steering_gain_trained": 2.0,
+  "spec": {
+   "morphology": {
+    "upper_leg_bricks": 2,
+    "lower_leg_bricks": 1,
+    "hip_rotation_deg": 0,
+    "knee_rotation_deg": 45,
+    "spine_spacer_bricks": 2
+   },
+   "terrains": [
+    {
+     "name": "race",
+     "friction": 0.7,
+     "torsional": 0.01,
+     "rolling": 0.0001,
+     "condim": 4,
+     "relief": 0.0,
+     "feature_size": 0.4,
+     "seed": 0,
+     "sections": [
+      {
+       "name": "bumpmat",
+       "friction": 0.7,
+       "torsional": 0.01,
+       "rolling": 0.0001,
+       "condim": 4,
+       "relief": 0.0,
+       "feature_size": 0.4,
+       "seed": 0,
+       "height": 0.003,
+       "bumps": "sparse",
+       "bump_strips": "across",
+       "bump_patches": 2,
+       "bump_seed": 2027,
+       "bump_width": 1.6
+      },
+      {
+       "name": "cardboard",
+       "friction": 0.35,
+       "torsional": 0.005,
+       "rolling": 0.0001,
+       "condim": 3,
+       "relief": 0.0,
+       "feature_size": 0.4,
+       "seed": 0,
+       "height": 0.004
+      },
+      {
+       "name": "turf",
+       "friction": 0.4,
+       "torsional": 0.02,
+       "rolling": 0.0001,
+       "condim": 4,
+       "relief": 0.0,
+       "feature_size": 0.4,
+       "seed": 0,
+       "height": 0.008
+      }
+     ],
+     "ramp_angle_deg": 10.0,
+     "ramp_run": 0.5,
+     "ramp_at": 1.0,
+     "ramp_in": "turf",
+     "start_offset": 0.4
+    }
+   ],
+   "sim": {
+    "control_hz": 50.0,
+    "max_joint_speed": 5.817764173314432,
+    "foot_friction_scale": 1.0,
+    "min_body_clearance": 0.02,
+    "min_leg_gap": 0.01,
+    "leg_gap_from_start": false,
+    "servo_kp": 13.0,
+    "servo_kv": 0.23,
+    "servo_torque_limit": 1.32,
+    "servo_armature": 0.005,
+    "servo_frictionloss": 0.1,
+    "control_delay": 0.0,
+    "payload_mass": 0.0,
+    "soft_start": 0.0,
+    "steering_gain": 2.0,
+    "measure_from": 0.0
+   },
+   "controller": "oscillator",
+   "symmetry": "bilateral",
+   "duration": 15.0,
+   "aggregate": "mean",
+   "calibration": {
+    "servo_kp": 13.0,
+    "servo_kv": 0.23,
+    "servo_torque_limit": 1.32,
+    "servo_armature": 0.005,
+    "servo_frictionloss": 0.1,
+    "terrain_friction": {},
+    "_source": "experiments/geared_servo.json"
+   }
+  }
+ },
+ "checksum": "53382a8c66aeca3249caa410bdc94f5c040826d8bbc561480865f0f3f053d4e6"
+}

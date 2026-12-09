@@ -1,0 +1,24 @@
+sim: {'servo_kp': 13.0, 'servo_kv': 0.23, 'servo_torque_limit': 1.32, 'servo_armature': 0.005, 'servo_frictionloss': 0.1, 'max_joint_speed': 5.817764173314432, 'min_leg_gap': 0.01}
+knee offsets [-0.108 -0.616 -0.673 -0.108 -0.616 -0.673] knee amp [0.892 1.109 0.736 0.892 1.109 0.736] hip amp [1.187 0.514 0.879 1.187 0.514 0.879] freq 1.624
+mass kg 3.7600000000000002
+speed-geared-knee45-thigh2-spine2 linoleum: t3m 3.06 fit30 34.58 legs 0.018473416783671478 clear 0.053 failed False
+  knee stance p50/90/99 [0.92 1.23 1.32] swing [0.1  0.67 1.27] | hip stance [0.56 0.96 1.32] swing [0.64 1.32 1.32] | frac knee stance >=0.95*stall 0.094 | frac any joint >=0.95 stall 0.098
+  knee lever m [0.086 0.085 0.082 0.086 0.085 0.082] hip lever [0.383 0.381 0.374 0.383 0.381 0.374] contact frac [0.25 0.41 0.46 0.26 0.42 0.46]
+  |qvel| p50/90/99 hips [3.14 4.74 5.22] knees [4.31 5.69 7.19] rad/s; knee qpos mean [ 0.   -0.36 -0.53  0.01  0.35  0.53]
+  payload +0.25: t3m 3.1 fit30 34.10 legs 0.024657815204503112 clear 0.052 failed False
+  payload +0.5: t3m 3.16 fit30 30.47 legs 0.0288173474271414 clear 0.027 failed False
+  payload +0.7: t3m 3.36 fit30 28.74 legs 0.04439636075031601 clear 0.024 failed False
+  payload +1.0: t3m 3.62 fit30 26.75 legs 0.06072733697377357 clear 0.021 failed False
+  servo x0.85: t3m 3.68 fit30 26.54 legs 0.07980758476161721 clear 0.025 failed False
+  servo x0.7: t3m 4.98 fit30 13.42 legs 0.1 clear 0.010 failed False
+mass kg 3.7600000000000002
+speed-geared-knee45-thigh2-spine2 flat: t3m 3.2 fit30 31.45 legs 0.020133437092127237 clear 0.051 failed False
+  knee stance p50/90/99 [0.97 1.32 1.32] swing [0.09 0.58 1.22] | hip stance [0.61 1.08 1.32] swing [0.68 1.32 1.32] | frac knee stance >=0.95*stall 0.149 | frac any joint >=0.95 stall 0.111
+  knee lever m [0.086 0.085 0.082 0.086 0.085 0.082] hip lever [0.383 0.381 0.375 0.383 0.382 0.375] contact frac [0.28 0.45 0.51 0.29 0.44 0.51]
+  |qvel| p50/90/99 hips [3.05 4.72 5.53] knees [4.03 5.7  6.88] rad/s; knee qpos mean [-0.   -0.35 -0.52  0.01  0.34  0.52]
+  payload +0.25: t3m 3.2600000000000002 fit30 30.75 legs 0.027727428375319368 clear 0.048 failed False
+  payload +0.5: t3m 3.3000000000000003 fit30 30.36 legs 0.026710603248774927 clear 0.045 failed False
+  payload +0.7: t3m 3.34 fit30 29.79 legs 0.02597239754144962 clear 0.033 failed False
+  payload +1.0: t3m 3.52 fit30 28.37 legs 0.031265387448616344 clear 0.029 failed False
+  servo x0.85: t3m 3.7600000000000002 fit30 26.13 legs 0.06750876028981859 clear 0.030 failed False
+  servo x0.7: t3m 4.9 fit30 19.62 legs 0.1 clear 0.024 failed False

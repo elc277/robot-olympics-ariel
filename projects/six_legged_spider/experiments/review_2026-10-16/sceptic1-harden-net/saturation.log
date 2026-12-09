@@ -1,0 +1,4 @@
+race24-legs-forever              hip sat 0.20 knee sat 0.30 | mean |dcmd/step| hip 0.093 knee 0.078 rad | share of steps at slew limit (0.116) hip 0.76 knee 0.57
+race24-contact-seeded-forever    hip sat 0.23 knee sat 0.21 | mean |dcmd/step| hip 0.072 knee 0.058 rad | share of steps at slew limit (0.116) hip 0.55 knee 0.39
+race24-cpg                       hip sat 0.00 knee sat 0.24 | mean |dcmd/step| hip 0.085 knee 0.075 rad | share of steps at slew limit (0.116) hip 0.44 knee 0.36
+fast-l-robust                    hip sat 0.01 knee sat 0.27 | mean |dcmd/step| hip 0.092 knee 0.078 rad | share of steps at slew limit (0.116) hip 0.60 knee 0.57

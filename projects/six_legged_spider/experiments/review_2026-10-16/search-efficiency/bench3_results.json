@@ -1,0 +1,149 @@
+{
+  "race24-legs-forever@100": {
+    "training": 3.79003208128005,
+    "train_layout_mean4": 3.79003208128005,
+    "unseen_mean4": 3.673752401256544,
+    "unseen_rugged": 3.110627524757761,
+    "flat3": 3.861460693422805
+  },
+  "race24-legs-forever@250": {
+    "training": 4.933344417350854,
+    "train_layout_mean4": 4.933344417350854,
+    "unseen_mean4": 4.78767928274663,
+    "unseen_rugged": 4.139320760142918,
+    "flat3": 5.003798790281201
+  },
+  "race24-legs-forever@500": {
+    "training": 5.1504949540667235,
+    "train_layout_mean4": 5.1504949540667235,
+    "unseen_mean4": 4.899361187573975,
+    "unseen_rugged": 4.011148892489802,
+    "flat3": 5.195431952602033
+  },
+  "race24-legs-forever@750": {
+    "training": 5.186502158419565,
+    "train_layout_mean4": 5.186502158419565,
+    "unseen_mean4": 4.907844548601944,
+    "unseen_rugged": 3.8894915464597584,
+    "flat3": 5.247295549316006
+  },
+  "race24-legs-forever@1000": {
+    "training": 5.194572012079241,
+    "train_layout_mean4": 5.194572012079241,
+    "unseen_mean4": 4.8923010461218785,
+    "unseen_rugged": 3.8151180535426272,
+    "flat3": 5.251362043648295
+  },
+  "race24-legs-forever@1500": {
+    "training": 5.213107678203294,
+    "train_layout_mean4": 5.213107678203294,
+    "unseen_mean4": 4.9720321279252735,
+    "unseen_rugged": 4.099975711738442,
+    "flat3": 5.262717599987551
+  },
+  "race24-legs-forever@2000": {
+    "training": 5.218932722790707,
+    "train_layout_mean4": 5.218932722790707,
+    "unseen_mean4": 4.892057934548883,
+    "unseen_rugged": 3.761026006638987,
+    "flat3": 5.269068577185515
+  },
+  "race24-legs-forever@2500": {
+    "training": 5.22379460647713,
+    "train_layout_mean4": 5.22379460647713,
+    "unseen_mean4": 4.950200956918445,
+    "unseen_rugged": 3.984897041427213,
+    "flat3": 5.271968928748855
+  },
+  "race24-legs-forever@3003": {
+    "training": 5.226942962800047,
+    "train_layout_mean4": 5.226942962800047,
+    "unseen_mean4": 4.927963480848681,
+    "unseen_rugged": 3.8721178055336805,
+    "flat3": 5.279912039287015
+  },
+  "race24-cpg@50": {
+    "training": 3.9976174186788476,
+    "train_layout_mean4": 3.9976174186788476,
+    "unseen_mean4": 3.854120109302005,
+    "unseen_rugged": 3.099092449464833,
+    "flat3": 4.105795995914396
+  },
+  "race24-cpg@100": {
+    "training": 4.347911118582614,
+    "train_layout_mean4": 4.347911118582614,
+    "unseen_mean4": 4.142566114766365,
+    "unseen_rugged": 3.3076402064745123,
+    "flat3": 4.420874750863649
+  },
+  "race24-cpg@200": {
+    "training": 4.419710851153103,
+    "train_layout_mean4": 4.419710851153103,
+    "unseen_mean4": 4.1461310353698355,
+    "unseen_rugged": 3.112705772078941,
+    "flat3": 4.4906061231334675
+  },
+  "race24-cpg@400": {
+    "training": 4.419710851153103,
+    "train_layout_mean4": 4.419710851153103,
+    "unseen_mean4": 4.1461310353698355,
+    "unseen_rugged": 3.112705772078941,
+    "flat3": 4.4906061231334675
+  },
+  "race24-cpg@799": {
+    "training": 4.4222825904643015,
+    "train_layout_mean4": 4.4222825904643015,
+    "unseen_mean4": 4.099918586965595,
+    "unseen_rugged": 2.8986516278997407,
+    "flat3": 4.5003409066542135
+  },
+  "race24-contact-seeded-forever@100": {
+    "training": 4.64907592980746,
+    "train_layout_mean4": 4.64907592980746,
+    "unseen_mean4": 4.598860205110614,
+    "unseen_rugged": 3.843391833701715,
+    "flat3": 4.8506829955802475
+  },
+  "race24-contact-seeded-forever@500": {
+    "training": 4.943321795453917,
+    "train_layout_mean4": 4.943321795453917,
+    "unseen_mean4": 4.79018188907574,
+    "unseen_rugged": 3.985112350061594,
+    "flat3": 5.058538402080454
+  },
+  "race24-contact-seeded-forever@1000": {
+    "training": 5.09101387763226,
+    "train_layout_mean4": 5.09101387763226,
+    "unseen_mean4": 4.815259092909247,
+    "unseen_rugged": 3.7084277034877666,
+    "flat3": 5.184202889383075
+  },
+  "race24-contact-seeded-forever@1901": {
+    "training": 5.1541754856772855,
+    "train_layout_mean4": 5.1541754856772855,
+    "unseen_mean4": 5.021733046341036,
+    "unseen_rugged": 4.436718491086773,
+    "flat3": 5.216737898092458
+  },
+  "race24-legs-forever-b1 champion": {
+    "training": 5.152387219112713,
+    "train_layout_mean4": 5.152387219112713,
+    "unseen_mean4": 4.95935096577783,
+    "unseen_rugged": 4.182871016249746,
+    "flat3": 5.218177615620525
+  },
+  "race24-legs-forever-b2 champion": {
+    "training": 5.11813456280235,
+    "train_layout_mean4": 5.11813456280235,
+    "unseen_mean4": 4.970471606329791,
+    "unseen_rugged": 4.326447169977728,
+    "flat3": 5.185146418447146
+  },
+  "race24-contact-seeded-forever-b1 champion": {
+    "training": 4.6707532599142105,
+    "train_layout_mean4": 4.6707532599142105,
+    "unseen_mean4": 4.519724019703303,
+    "unseen_rugged": 3.853485359993059,
+    "flat3": 4.741803572940051
+  }
+}

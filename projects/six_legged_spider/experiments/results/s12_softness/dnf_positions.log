@@ -1,0 +1,31 @@
+27 DNF of 65 rollouts; forward (m) of the core at 15 / 20 / 25 / 30 s
+fast-l-robust c1 ramp 10.9 deg foot 2.00 crest 2.51 end 3.01 | 2.03 / 2.22 / 2.29 / 2.33 | lane 1.26 failed False | on the ramp
+fast-l-robust c4 ramp 10.1 deg foot 2.00 crest 2.52 end 3.04 | 2.01 / 2.00 / 2.00 / 2.00 | lane 1.25 failed False | on the ramp
+fast-l-robust c10 ramp 9.5 deg foot 1.00 crest 1.54 end 2.07 | 0.98 / 0.99 / 0.98 / 0.99 | lane 1.28 failed False | 0.01 m before the foot
+fast-l-robust c12 ramp 10.5 deg foot 2.00 crest 2.50 end 2.99 | 2.34 / 2.45 / 2.50 / 2.57 | lane 1.26 failed False | on the ramp
+race24-cpg c0 ramp 10.0 deg foot 1.00 crest 1.50 end 2.00 | 0.91 / 0.90 / 0.89 / 0.89 | lane 1.25 failed False | 0.11 m before the foot
+race24-cpg c1 ramp 10.9 deg foot 2.00 crest 2.51 end 3.01 | 1.89 / 1.89 / 1.89 / 1.89 | lane 1.25 failed False | 0.11 m before the foot
+race24-cpg c2 ramp 9.9 deg foot 1.00 crest 1.45 end 1.90 | 1.01 / 1.01 / 1.01 / 1.01 | lane 1.26 failed False | on the ramp
+race24-cpg c4 ramp 10.1 deg foot 2.00 crest 2.52 end 3.04 | 1.90 / 1.91 / 1.90 / 1.90 | lane 1.25 failed False | 0.10 m before the foot
+race24-cpg c6 ramp 10.1 deg foot 0.00 crest 0.50 end 1.00 | -0.01 / -0.02 / -0.03 / -0.04 | lane 1.23 failed False | 0.04 m before the foot
+race24-cpg c7 ramp 8.4 deg foot 2.00 crest 2.55 end 3.09 | 2.02 / 2.03 / 2.02 / 2.02 | lane 1.29 failed False | on the ramp
+race24-cpg c8 ramp 11.0 deg foot 1.00 crest 1.46 end 1.92 | 0.89 / 0.88 / 0.87 / 0.87 | lane 1.26 failed False | 0.13 m before the foot
+race24-cpg c9 ramp 10.6 deg foot 0.00 crest 0.46 end 0.93 | -0.02 / -0.03 / -0.04 / -0.05 | lane 1.23 failed False | 0.05 m before the foot
+race24-cpg c10 ramp 9.5 deg foot 1.00 crest 1.54 end 2.07 | 0.94 / 0.94 / 0.93 / 0.93 | lane 1.28 failed False | 0.07 m before the foot
+race24-cpg c11 ramp 9.8 deg foot 0.00 crest 0.47 end 0.93 | 0.02 / 0.02 / 0.02 / 0.01 | lane 1.23 failed False | on the ramp
+race24-cpg c12 ramp 10.5 deg foot 2.00 crest 2.50 end 2.99 | 1.90 / 1.89 / 1.89 / 1.90 | lane 1.27 failed False | 0.10 m before the foot
+race24-legs-forever c1 ramp 10.9 deg foot 2.00 crest 2.51 end 3.01 | 2.31 / 2.37 / 2.36 / 2.36 | lane 1.28 failed False | on the ramp
+race24-legs-forever c2 ramp 9.9 deg foot 1.00 crest 1.45 end 1.90 | 1.38 / 1.39 / 1.40 / 1.40 | lane 1.67 failed False | on the ramp
+race24-legs-forever c4 ramp 10.1 deg foot 2.00 crest 2.52 end 3.04 | 2.11 / 2.10 / 2.08 / 2.08 | lane 1.56 failed False | on the ramp
+race24-legs-forever c8 ramp 11.0 deg foot 1.00 crest 1.46 end 1.92 | 1.09 / 1.07 / 1.06 / 1.05 | lane 1.49 failed False | on the ramp
+race24-legs-forever c9 ramp 10.6 deg foot 0.00 crest 0.46 end 0.93 | 0.79 / 1.31 / 1.83 / 2.68 | lane 2.80 failed False | PAST THE RAMP
+race24-legs-forever c10 ramp 9.5 deg foot 1.00 crest 1.54 end 2.07 | 1.08 / 1.10 / 1.05 / 1.07 | lane 1.45 failed False | on the ramp
+race24-legs-forever c12 ramp 10.5 deg foot 2.00 crest 2.50 end 2.99 | 2.37 / 2.46 / 2.45 / 2.46 | lane 1.24 failed False | on the ramp
+course-fl c1 ramp 10.9 deg foot 2.00 crest 2.51 end 3.01 | 1.78 / 1.73 / 1.72 / 1.72 | lane 1.28 failed False | 0.28 m before the foot
+course-fl c4 ramp 10.1 deg foot 2.00 crest 2.52 end 3.04 | 1.79 / 1.79 / 1.80 / 1.80 | lane 1.23 failed False | 0.20 m before the foot
+course-fl c10 ramp 9.5 deg foot 1.00 crest 1.54 end 2.07 | 0.78 / 0.78 / 0.77 / 0.77 | lane 1.26 failed False | 0.23 m before the foot
+course-fl c12 ramp 10.5 deg foot 2.00 crest 2.50 end 2.99 | 1.77 / 1.75 / 1.72 / 1.72 | lane 1.28 failed False | 0.28 m before the foot
+course-legs c1 ramp 10.9 deg foot 2.00 crest 2.51 end 3.01 | 2.53 / 2.52 / 2.52 / 2.87 | lane 1.35 failed False | on the ramp
+
+race24-legs-forever c9, per second (ramp ends 0.93 m):
+  15s 0.79  16s 0.84  17s 0.97  18s 1.02  19s 1.15  20s 1.31  21s 1.43  22s 1.53  23s 1.62  24s 1.72  25s 1.83  26s 2.03  27s 2.18  28s 2.31  29s 2.50  30s 2.68

@@ -1,0 +1,164 @@
+{
+ "as_is_under_H": {
+  "flat": {
+   "t3m": 10.02,
+   "fwd15_est": null,
+   "forward30": 8.84,
+   "legs_cm": 10.0,
+   "clear_cm": 1.0,
+   "lateral": -0.31,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 1.0,
+   "fit15": -1.112,
+   "fwd15": 4.47
+  },
+  "linoleum": {
+   "t3m": 6.640000000000001,
+   "fwd15_est": null,
+   "forward30": 13.37,
+   "legs_cm": 10.0,
+   "clear_cm": 0.8,
+   "lateral": 0.07,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.748,
+   "fit15": 2.413,
+   "fwd15": 6.72
+  },
+  "carpet": {
+   "t3m": 8.56,
+   "fwd15_est": null,
+   "forward30": 10.41,
+   "legs_cm": 10.0,
+   "clear_cm": 1.0,
+   "lateral": -0.38,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.819,
+   "fit15": 0.412,
+   "fwd15": 5.22
+  },
+  "rugged_carpet": {
+   "t3m": 6.74,
+   "fwd15_est": null,
+   "forward30": 14.45,
+   "legs_cm": 10.0,
+   "clear_cm": 0.8,
+   "lateral": 0.59,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.191,
+   "fit15": 4.993,
+   "fwd15": 6.9
+  }
+ },
+ "branch50_under_H": {
+  "flat": {
+   "t3m": 4.24,
+   "fwd15_est": null,
+   "forward30": 24.93,
+   "legs_cm": 2.1,
+   "clear_cm": 4.0,
+   "lateral": -0.12,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.0,
+   "fit15": 12.084,
+   "fwd15": 12.17
+  },
+  "linoleum": {
+   "t3m": 3.98,
+   "fwd15_est": null,
+   "forward30": 26.36,
+   "legs_cm": 3.4,
+   "clear_cm": 5.2,
+   "lateral": 0.44,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.0,
+   "fit15": 12.745,
+   "fwd15": 12.9
+  },
+  "carpet": {
+   "t3m": 4.26,
+   "fwd15_est": null,
+   "forward30": 24.52,
+   "legs_cm": 2.6,
+   "clear_cm": 5.3,
+   "lateral": 0.1,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.0,
+   "fit15": 11.961,
+   "fwd15": 11.99
+  },
+  "rugged_carpet": {
+   "t3m": 4.2,
+   "fwd15_est": null,
+   "forward30": 0.0,
+   "legs_cm": null,
+   "clear_cm": 0.0,
+   "lateral": 0.0,
+   "failed": true,
+   "legs_too_close": 0.0,
+   "body_too_low": 1.0,
+   "fit15": 12.092,
+   "fwd15": 12.13
+  }
+ },
+ "scratch80_under_H": {
+  "flat": {
+   "t3m": 4.42,
+   "fwd15_est": null,
+   "forward30": 21.95,
+   "legs_cm": -0.6,
+   "clear_cm": 0.8,
+   "lateral": 1.71,
+   "failed": false,
+   "legs_too_close": 0.069,
+   "body_too_low": 0.041,
+   "fit15": 8.752,
+   "fwd15": 10.45
+  },
+  "linoleum": {
+   "t3m": 3.96,
+   "fwd15_est": null,
+   "forward30": 26.68,
+   "legs_cm": 1.3,
+   "clear_cm": 6.4,
+   "lateral": 0.16,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.0,
+   "fit15": 12.941,
+   "fwd15": 13.06
+  },
+  "carpet": {
+   "t3m": 4.36,
+   "fwd15_est": null,
+   "forward30": 25.39,
+   "legs_cm": 1.8,
+   "clear_cm": 6.6,
+   "lateral": -0.22,
+   "failed": false,
+   "legs_too_close": 0.0,
+   "body_too_low": 0.0,
+   "fit15": 12.285,
+   "fwd15": 12.3
+  },
+  "rugged_carpet": {
+   "t3m": 4.38,
+   "fwd15_est": null,
+   "forward30": 0.0,
+   "legs_cm": null,
+   "clear_cm": 0.0,
+   "lateral": 0.0,
+   "failed": true,
+   "legs_too_close": 0.0,
+   "body_too_low": 1.0,
+   "fit15": 11.986,
+   "fwd15": 12.01
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "notes": [
+    "EVERY VALUE HERE IS A GUESS. Copy to robot.json and let `python -m bridge.lab identify` and `imu` replace them.",
+    "The channels are a suggested wiring, not what is plugged in: 3 servos per DC/DC group and at most 2 knees (one of each tripod) per group under both of robohatlib's group definitions (channel % 4, channel // 4). hardware.dox limits a group to 5 A (assumption until the lab confirms).",
+    "Limits 0-180 are not the joints' mechanical limits: nobody has checked them by hand.",
+    "body_from_chip is the identity because nothing is known about the mount.",
+    "battery_min_volts is null because the pack is unknown (robohatlib's thresholds fit 3S, every photographed pack is 2S, 4S or 1S)."
+  ],
+  "joints": {
+    "L1_hip":  {"board": "P3", "channel": 1,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "L1_knee": {"board": "P3", "channel": 0,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "L2_hip":  {"board": "P3", "channel": 3,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "L2_knee": {"board": "P3", "channel": 7,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "L3_hip":  {"board": "P3", "channel": 6,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "L3_knee": {"board": "P3", "channel": 10, "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R1_hip":  {"board": "P3", "channel": 11, "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R1_knee": {"board": "P3", "channel": 8,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R2_hip":  {"board": "P3", "channel": 12, "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R2_knee": {"board": "P3", "channel": 5,  "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R3_hip":  {"board": "P3", "channel": 14, "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false},
+    "R3_knee": {"board": "P3", "channel": 13, "sign": 1, "trim_deg": 0.0, "min_deg": 0.0, "max_deg": 180.0, "verified": false}
+  },
+  "boards": {
+    "P3": {"i2c_bus": 1, "pwm_address": 64, "expander_address": 32, "spi_bus": 0, "spi_cs": 0},
+    "P4": {"i2c_bus": 1, "pwm_address": 65, "expander_address": 33, "spi_bus": 0, "spi_cs": 1}
+  },
+  "imu": {
+    "body_from_chip": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+    "verified": false, "i2c_bus": 5, "address": 107
+  },
+  "battery_min_volts": null,
+  "expander_init": false,
+  "pots": false
+}

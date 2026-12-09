@@ -1,0 +1,1404 @@
+[
+  {
+    "run": "speed-ariel-thigh0-spine0",
+    "servo": "ariel",
+    "body": "thigh0-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.2382835522214455,
+    "frequency_hz": 0.8365840633259449,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 18.0,
+        "t3m_carpet": 20.240000000000002,
+        "t3m_rugged_carpet": 20.8,
+        "failed": [],
+        "min_leg_gap_cm": 1.2067680079888903,
+        "min_clearance_cm": 2.021588780819296,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -1.8635590452376127,
+        "min_clearance_cm": 4.895954346618438,
+        "legs_too_close": 0.9993103448275862,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -1.596372112881608,
+        "min_clearance_cm": 6.605578356824557,
+        "legs_too_close": 1.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh0-spine1",
+    "servo": "ariel",
+    "body": "thigh0-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.33534248535608,
+    "frequency_hz": 0.7682194628846126,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 16.740000000000002,
+        "t3m_carpet": 19.400000000000002,
+        "t3m_rugged_carpet": 20.6,
+        "failed": [],
+        "min_leg_gap_cm": 1.4221707900942337,
+        "min_clearance_cm": 2.023447036359932,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 27.14,
+        "t3m_carpet": 20.42,
+        "t3m_rugged_carpet": 16.6,
+        "failed": [],
+        "min_leg_gap_cm": -1.0937039208672896,
+        "min_clearance_cm": 4.5536906321625725,
+        "legs_too_close": 0.7303448275862069,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": null,
+        "t3m_carpet": 29.64,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -1.0622569940376525,
+        "min_clearance_cm": 3.350003679959458,
+        "legs_too_close": 0.72,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh0-spine2",
+    "servo": "ariel",
+    "body": "thigh0-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.1395599156918177,
+    "frequency_hz": 0.7565875609820807,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 18.42,
+        "t3m_carpet": 21.72,
+        "t3m_rugged_carpet": 22.64,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": 2.0079701289281644,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 16.240000000000002,
+        "t3m_carpet": 13.700000000000001,
+        "t3m_rugged_carpet": 12.24,
+        "failed": [],
+        "min_leg_gap_cm": -0.5940651768824164,
+        "min_clearance_cm": 6.33173923944792,
+        "legs_too_close": 0.30758620689655175,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 12.4,
+        "t3m_carpet": 11.36,
+        "t3m_rugged_carpet": 9.48,
+        "failed": [],
+        "min_leg_gap_cm": -0.45680547185064213,
+        "min_clearance_cm": 5.8480470646213005,
+        "legs_too_close": 0.2689655172413793,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh1-spine0",
+    "servo": "ariel",
+    "body": "thigh1-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.32584440149923,
+    "frequency_hz": 0.8054020952814924,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 16.8,
+        "t3m_carpet": 20.1,
+        "t3m_rugged_carpet": 19.900000000000002,
+        "failed": [],
+        "min_leg_gap_cm": 1.182830105096327,
+        "min_clearance_cm": 2.2736732559512007,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 21.7,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": 28.2,
+        "failed": [],
+        "min_leg_gap_cm": -1.7614275738597684,
+        "min_clearance_cm": 6.543799532119602,
+        "legs_too_close": 0.9979310344827587,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -1.6552645484275734,
+        "min_clearance_cm": -0.9350463217182353,
+        "legs_too_close": 0.9979310344827587,
+        "body_too_low": 0.22344827586206897
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh1-spine1",
+    "servo": "ariel",
+    "body": "thigh1-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.6720009216598104,
+    "frequency_hz": 0.840080348365779,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 14.38,
+        "t3m_carpet": 18.02,
+        "t3m_rugged_carpet": 18.1,
+        "failed": [],
+        "min_leg_gap_cm": 2.10952905524574,
+        "min_clearance_cm": 2.1238632202110237,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": null,
+        "t3m_carpet": 8.64,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -1.408769152817529,
+        "min_clearance_cm": 4.127147880330777,
+        "legs_too_close": 0.9979310344827587,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 11.64,
+        "t3m_carpet": 12.540000000000001,
+        "t3m_rugged_carpet": 18.0,
+        "failed": [],
+        "min_leg_gap_cm": -1.523810969152283,
+        "min_clearance_cm": 6.717578989352798,
+        "legs_too_close": 0.8606896551724138,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh1-spine2",
+    "servo": "ariel",
+    "body": "thigh1-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.72466745745468,
+    "frequency_hz": 0.8075353245447519,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 14.44,
+        "t3m_carpet": 16.72,
+        "t3m_rugged_carpet": 19.38,
+        "failed": [],
+        "min_leg_gap_cm": 3.5276258073178615,
+        "min_clearance_cm": -0.010936533115576963,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.4862068965517241
+      },
+      "datasheet": {
+        "t3m_linoleum": 10.5,
+        "t3m_carpet": 10.98,
+        "t3m_rugged_carpet": 10.76,
+        "failed": [],
+        "min_leg_gap_cm": -1.639828975921401,
+        "min_clearance_cm": 5.96752745538237,
+        "legs_too_close": 0.8110344827586207,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 8.76,
+        "t3m_carpet": 9.14,
+        "t3m_rugged_carpet": 14.46,
+        "failed": [],
+        "min_leg_gap_cm": -1.4461473295015155,
+        "min_clearance_cm": 7.379718867057481,
+        "legs_too_close": 0.7268965517241379,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-spine1",
+    "servo": "ariel",
+    "body": "knee45-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.78457358699687,
+    "frequency_hz": 0.7494983628937963,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 14.24,
+        "t3m_carpet": 16.080000000000002,
+        "t3m_rugged_carpet": 17.94,
+        "failed": [],
+        "min_leg_gap_cm": 0.9076401641149608,
+        "min_clearance_cm": 2.093037287055434,
+        "legs_too_close": 0.001379310344827586,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 8.72,
+        "t3m_carpet": 8.22,
+        "t3m_rugged_carpet": 8.1,
+        "failed": [],
+        "min_leg_gap_cm": -1.0796235125391018,
+        "min_clearance_cm": 0.7063162396430906,
+        "legs_too_close": 0.9958620689655172,
+        "body_too_low": 0.03103448275862069
+      },
+      "geared": {
+        "t3m_linoleum": 7.640000000000001,
+        "t3m_carpet": 8.16,
+        "t3m_rugged_carpet": 7.98,
+        "failed": [],
+        "min_leg_gap_cm": -1.000777802147369,
+        "min_clearance_cm": 1.1427397131038444,
+        "legs_too_close": 1.0,
+        "body_too_low": 0.01793103448275862
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh1-spine1",
+    "servo": "ariel",
+    "body": "knee45-thigh1-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 3.477845981787263,
+    "frequency_hz": 0.8320548170615512,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 11.92,
+        "t3m_carpet": 13.06,
+        "t3m_rugged_carpet": 13.84,
+        "failed": [],
+        "min_leg_gap_cm": 1.2402026636325183,
+        "min_clearance_cm": 1.9663801113124835,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.001379310344827586
+      },
+      "datasheet": {
+        "t3m_linoleum": 8.24,
+        "t3m_carpet": 8.74,
+        "t3m_rugged_carpet": 10.02,
+        "failed": [],
+        "min_leg_gap_cm": -1.7860977697722848,
+        "min_clearance_cm": 2.983322579007135,
+        "legs_too_close": 0.9262068965517242,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 9.68,
+        "t3m_carpet": 13.24,
+        "t3m_rugged_carpet": 11.66,
+        "failed": [],
+        "min_leg_gap_cm": -1.3880454717333865,
+        "min_clearance_cm": 0.020464204437767308,
+        "legs_too_close": 0.6806896551724138,
+        "body_too_low": 0.013793103448275862
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh1-spine2",
+    "servo": "ariel",
+    "body": "knee45-thigh1-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 3.8703396049291503,
+    "frequency_hz": 0.7685320663034967,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 10.96,
+        "t3m_carpet": 11.88,
+        "t3m_rugged_carpet": 12.3,
+        "failed": [],
+        "min_leg_gap_cm": 2.510440851976847,
+        "min_clearance_cm": 1.5466884258881888,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.006896551724137931
+      },
+      "datasheet": {
+        "t3m_linoleum": 9.64,
+        "t3m_carpet": 9.28,
+        "t3m_rugged_carpet": 10.28,
+        "failed": [],
+        "min_leg_gap_cm": -1.8944689704823663,
+        "min_clearance_cm": 0.8480980580674438,
+        "legs_too_close": 0.92,
+        "body_too_low": 0.03103448275862069
+      },
+      "geared": {
+        "t3m_linoleum": 7.98,
+        "t3m_carpet": 9.620000000000001,
+        "t3m_rugged_carpet": 8.620000000000001,
+        "failed": [],
+        "min_leg_gap_cm": -1.4338606984883353,
+        "min_clearance_cm": 0.4201965451797265,
+        "legs_too_close": 0.6220689655172413,
+        "body_too_low": 0.22551724137931034
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh2-spine1",
+    "servo": "ariel",
+    "body": "knee45-thigh2-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 3.2391079234558036,
+    "frequency_hz": 0.8217032193989855,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 12.120000000000001,
+        "t3m_carpet": 13.88,
+        "t3m_rugged_carpet": 16.080000000000002,
+        "failed": [],
+        "min_leg_gap_cm": 1.222712585336612,
+        "min_clearance_cm": 2.0487755740022573,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 6.1000000000000005,
+        "t3m_carpet": 8.48,
+        "t3m_rugged_carpet": 8.72,
+        "failed": [],
+        "min_leg_gap_cm": -1.8531689679380448,
+        "min_clearance_cm": 3.204118459396839,
+        "legs_too_close": 0.7186206896551725,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 6.22,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": 10.120000000000001,
+        "failed": [],
+        "min_leg_gap_cm": -1.578532725419,
+        "min_clearance_cm": 3.8542951555726415,
+        "legs_too_close": 0.5227586206896552,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh2-spine2",
+    "servo": "ariel",
+    "body": "knee45-thigh2-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 4.260003136604368,
+    "frequency_hz": 0.8113369385214777,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 9.82,
+        "t3m_carpet": 10.700000000000001,
+        "t3m_rugged_carpet": 11.36,
+        "failed": [],
+        "min_leg_gap_cm": 1.1779490377910506,
+        "min_clearance_cm": 2.141201559228751,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 8.0,
+        "t3m_carpet": 9.32,
+        "t3m_rugged_carpet": 9.72,
+        "failed": [],
+        "min_leg_gap_cm": -2.1548015652721677,
+        "min_clearance_cm": 3.073278641676215,
+        "legs_too_close": 0.983448275862069,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 8.76,
+        "t3m_carpet": 8.3,
+        "t3m_rugged_carpet": 11.14,
+        "failed": [],
+        "min_leg_gap_cm": -1.875364759144954,
+        "min_clearance_cm": 3.1085351027412553,
+        "legs_too_close": 0.8255172413793104,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh3-spine2",
+    "servo": "ariel",
+    "body": "knee45-thigh3-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 4.549223077365091,
+    "frequency_hz": 0.7959151289898039,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 9.540000000000001,
+        "t3m_carpet": 9.74,
+        "t3m_rugged_carpet": 10.6,
+        "failed": [],
+        "min_leg_gap_cm": 1.7891320594253624,
+        "min_clearance_cm": 2.194537318988908,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 5.08,
+        "t3m_carpet": 5.36,
+        "t3m_rugged_carpet": 5.98,
+        "failed": [],
+        "min_leg_gap_cm": -2.375725645970969,
+        "min_clearance_cm": 3.4128065090263324,
+        "legs_too_close": 0.7917241379310345,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 5.18,
+        "t3m_carpet": 5.7,
+        "t3m_rugged_carpet": 6.32,
+        "failed": [],
+        "min_leg_gap_cm": -2.1676150713300713,
+        "min_clearance_cm": 3.5318017653122222,
+        "legs_too_close": 0.6786206896551724,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh2-spine3",
+    "servo": "ariel",
+    "body": "knee45-thigh2-spine3",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 4.639203888511077,
+    "frequency_hz": 0.6963482483132455,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 9.28,
+        "t3m_carpet": 9.98,
+        "t3m_rugged_carpet": 10.08,
+        "failed": [],
+        "min_leg_gap_cm": 3.695063274526805,
+        "min_clearance_cm": 1.6293307173344083,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.002758620689655172
+      },
+      "datasheet": {
+        "t3m_linoleum": 5.54,
+        "t3m_carpet": 7.08,
+        "t3m_rugged_carpet": 7.28,
+        "failed": [],
+        "min_leg_gap_cm": -2.0081017037776214,
+        "min_clearance_cm": 2.641708742407795,
+        "legs_too_close": 0.8731034482758621,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 5.18,
+        "t3m_carpet": 7.5600000000000005,
+        "t3m_rugged_carpet": 7.0200000000000005,
+        "failed": [],
+        "min_leg_gap_cm": -2.035328706429517,
+        "min_clearance_cm": 0.18384036631382064,
+        "legs_too_close": 0.54,
+        "body_too_low": 0.009655172413793104
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-knee45-thigh3-spine3",
+    "servo": "ariel",
+    "body": "knee45-thigh3-spine3",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 5.214802007326728,
+    "frequency_hz": 0.7588782546047064,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 8.28,
+        "t3m_carpet": 9.26,
+        "t3m_rugged_carpet": 9.620000000000001,
+        "failed": [],
+        "min_leg_gap_cm": 0.8445008622143069,
+        "min_clearance_cm": 2.7857034558241045,
+        "legs_too_close": 0.001379310344827586,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 5.58,
+        "t3m_carpet": 7.82,
+        "t3m_rugged_carpet": 6.9,
+        "failed": [],
+        "min_leg_gap_cm": -2.8367667862788686,
+        "min_clearance_cm": 5.5074742739027105,
+        "legs_too_close": 0.6593103448275862,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 7.96,
+        "t3m_carpet": 6.0600000000000005,
+        "t3m_rugged_carpet": 7.6000000000000005,
+        "failed": [],
+        "min_leg_gap_cm": -2.3211034341477204,
+        "min_clearance_cm": 5.979134868172933,
+        "legs_too_close": 0.6262068965517241,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-ariel-thigh2-spine2",
+    "servo": "ariel",
+    "body": "thigh2-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 2.731638297242272,
+    "frequency_hz": 0.7459992281433043,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 13.88,
+        "t3m_carpet": 18.1,
+        "t3m_rugged_carpet": 18.26,
+        "failed": [],
+        "min_leg_gap_cm": 6.875539482373881,
+        "min_clearance_cm": 2.146895281068151,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 6.04,
+        "t3m_carpet": 6.82,
+        "t3m_rugged_carpet": 7.9,
+        "failed": [],
+        "min_leg_gap_cm": -2.396075575631198,
+        "min_clearance_cm": 4.003498250098714,
+        "legs_too_close": 0.7593103448275862,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 5.9,
+        "t3m_carpet": 10.700000000000001,
+        "t3m_rugged_carpet": 11.48,
+        "failed": [],
+        "min_leg_gap_cm": -1.8060914271362336,
+        "min_clearance_cm": 0.1725822402859267,
+        "legs_too_close": 0.9062068965517242,
+        "body_too_low": 0.006206896551724138
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh0-spine0",
+    "servo": "datasheet",
+    "body": "thigh0-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 12.202803173013244,
+    "frequency_hz": 1.9781624627281191,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 7.530144234129953,
+        "min_clearance_cm": -0.024236544345746652,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.58,
+        "t3m_carpet": 4.1,
+        "t3m_rugged_carpet": 4.3,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.8998524891187492,
+        "min_clearance_cm": 3.9834260126471275,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 4.4,
+        "t3m_carpet": 5.8,
+        "t3m_rugged_carpet": 5.64,
+        "failed": [],
+        "min_leg_gap_cm": 3.603424122362795,
+        "min_clearance_cm": 2.706610771633037,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh0-spine1",
+    "servo": "datasheet",
+    "body": "thigh0-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 11.044669503453667,
+    "frequency_hz": 1.954545448990376,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": -0.013141904013994066,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.9,
+        "t3m_carpet": 4.46,
+        "t3m_rugged_carpet": 5.2,
+        "failed": [],
+        "min_leg_gap_cm": 8.047329856506106,
+        "min_clearance_cm": 4.379656217482553,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 5.14,
+        "t3m_carpet": 6.640000000000001,
+        "t3m_rugged_carpet": 7.640000000000001,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": 4.719783521094796,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh0-spine2",
+    "servo": "datasheet",
+    "body": "thigh0-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 13.370249902791002,
+    "frequency_hz": 1.9778606827170466,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": -0.019438887498764157,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.14,
+        "t3m_carpet": 3.68,
+        "t3m_rugged_carpet": 3.7800000000000002,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.017141265735823,
+        "min_clearance_cm": 2.373696479821762,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.68,
+        "t3m_carpet": 4.32,
+        "t3m_rugged_carpet": 4.64,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 5.321826369984547,
+        "min_clearance_cm": 4.100654981209278,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh1-spine0",
+    "servo": "datasheet",
+    "body": "thigh1-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 15.426096695640885,
+    "frequency_hz": 1.9867088617466861,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 1.4839657544684532,
+        "min_clearance_cm": 0.03689593945546618,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 2.96,
+        "t3m_carpet": 3.42,
+        "t3m_rugged_carpet": 3.66,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.622190430939336,
+        "min_clearance_cm": 4.702391155092149,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.56,
+        "t3m_carpet": 4.16,
+        "t3m_rugged_carpet": 4.28,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 5.946448198619409,
+        "min_clearance_cm": 4.779506048653102,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh1-spine1",
+    "servo": "datasheet",
+    "body": "thigh1-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 16.54713677251115,
+    "frequency_hz": 1.992413979405866,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": 0.002792021634848846,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 2.88,
+        "t3m_carpet": 3.3000000000000003,
+        "t3m_rugged_carpet": 3.44,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": -0.7905582949258941,
+        "min_clearance_cm": 4.44334586096764,
+        "legs_too_close": 0.000689655172413793,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.72,
+        "t3m_carpet": 4.3,
+        "t3m_rugged_carpet": 4.6000000000000005,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 8.563392417482314,
+        "min_clearance_cm": 4.8506580752559225,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-thigh1-spine2",
+    "servo": "datasheet",
+    "body": "thigh1-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 16.861329003665062,
+    "frequency_hz": 1.992189401159235,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": -0.013193992676561322,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 2.7800000000000002,
+        "t3m_carpet": 3.2,
+        "t3m_rugged_carpet": 3.44,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.3074701213394748,
+        "min_clearance_cm": 4.019356774626972,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.66,
+        "t3m_carpet": 4.32,
+        "t3m_rugged_carpet": 4.5600000000000005,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 7.231644143678125,
+        "min_clearance_cm": 5.359294311657793,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-datasheet-knee45-spine1",
+    "servo": "datasheet",
+    "body": "knee45-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 13.789498917995976,
+    "frequency_hz": 1.9833339976816957,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 3.2206715745668606,
+        "min_clearance_cm": 0.9332536754178059,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.06,
+        "t3m_carpet": 3.5,
+        "t3m_rugged_carpet": 3.9,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 3.5895720725194815,
+        "min_clearance_cm": 2.1210085481019822,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.88,
+        "t3m_carpet": 4.64,
+        "t3m_rugged_carpet": 4.62,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 5.0254657697778,
+        "min_clearance_cm": 1.9366287798072848,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0034482758620689655
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh0-spine0",
+    "servo": "geared",
+    "body": "thigh0-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 8.75881262606899,
+    "frequency_hz": 1.952227184323843,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 6.271173359865248,
+        "min_clearance_cm": 0.9683617951261085,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.3468965517241379
+      },
+      "datasheet": {
+        "t3m_linoleum": 5.0200000000000005,
+        "t3m_carpet": 5.46,
+        "t3m_rugged_carpet": 5.62,
+        "failed": [],
+        "min_leg_gap_cm": 1.2019584745722633,
+        "min_clearance_cm": 6.12082565546148,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 5.0200000000000005,
+        "t3m_carpet": 5.46,
+        "t3m_rugged_carpet": 5.62,
+        "failed": [],
+        "min_leg_gap_cm": 1.2019584745722633,
+        "min_clearance_cm": 6.12082565546148,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh0-spine1",
+    "servo": "geared",
+    "body": "thigh0-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 11.729732420664753,
+    "frequency_hz": 1.9596331778317826,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 6.255760673258899,
+        "min_clearance_cm": -0.01095634046343573,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.58,
+        "t3m_carpet": 4.16,
+        "t3m_rugged_carpet": 4.3,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.8280415361490308,
+        "min_clearance_cm": 2.934131287910924,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.58,
+        "t3m_carpet": 4.16,
+        "t3m_rugged_carpet": 4.3,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.8280415361490308,
+        "min_clearance_cm": 2.934131287910924,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh0-spine2",
+    "servo": "geared",
+    "body": "thigh0-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 12.058111978003462,
+    "frequency_hz": 1.9981911433987667,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": -0.014807051404307214,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.42,
+        "t3m_carpet": 4.04,
+        "t3m_rugged_carpet": 4.18,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 3.6876603719489,
+        "min_clearance_cm": 3.042228136193977,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.42,
+        "t3m_carpet": 4.04,
+        "t3m_rugged_carpet": 4.18,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 3.6876603719489,
+        "min_clearance_cm": 3.042228136193977,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh1-spine0",
+    "servo": "geared",
+    "body": "thigh1-spine0",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 11.263587979120862,
+    "frequency_hz": 1.9972606870428475,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 1.5707806818198187,
+        "min_clearance_cm": -0.030938158376645625,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 4.14,
+        "t3m_carpet": 4.58,
+        "t3m_rugged_carpet": 5.0600000000000005,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.617583048862709,
+        "min_clearance_cm": 6.737470206263431,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 4.14,
+        "t3m_carpet": 4.58,
+        "t3m_rugged_carpet": 5.0600000000000005,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.617583048862709,
+        "min_clearance_cm": 6.737470206263431,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh1-spine1",
+    "servo": "geared",
+    "body": "thigh1-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 14.443185957774505,
+    "frequency_hz": 1.9855350678093633,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": 0.005384604791772857,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.2,
+        "t3m_carpet": 3.7,
+        "t3m_rugged_carpet": 3.7800000000000002,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 3.0977861016792225,
+        "min_clearance_cm": 4.44152239718259,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.2,
+        "t3m_carpet": 3.7,
+        "t3m_rugged_carpet": 3.7800000000000002,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 3.0977861016792225,
+        "min_clearance_cm": 4.44152239718259,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-thigh1-spine2",
+    "servo": "geared",
+    "body": "thigh1-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 14.584014413146813,
+    "frequency_hz": 1.7452076743596323,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 10.0,
+        "min_clearance_cm": -0.008393818487125587,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.14,
+        "t3m_carpet": 3.6,
+        "t3m_rugged_carpet": 3.66,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.2362156024310549,
+        "min_clearance_cm": 3.02099322221,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.14,
+        "t3m_carpet": 3.6,
+        "t3m_rugged_carpet": 3.66,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.2362156024310549,
+        "min_clearance_cm": 3.02099322221,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-knee45-spine1",
+    "servo": "geared",
+    "body": "knee45-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 11.260168936552825,
+    "frequency_hz": 1.9191951750028855,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 7.116619674692322,
+        "min_clearance_cm": 1.4859609951460093,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.9,
+        "t3m_carpet": 4.46,
+        "t3m_rugged_carpet": 4.3,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.340691902942094,
+        "min_clearance_cm": 5.066710938651195,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.9,
+        "t3m_carpet": 4.46,
+        "t3m_rugged_carpet": 4.3,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 2.340691902942094,
+        "min_clearance_cm": 5.066710938651195,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-knee45-thigh1-spine1",
+    "servo": "geared",
+    "body": "knee45-thigh1-spine1",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 15.6955874363888,
+    "frequency_hz": 1.9840204201554479,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": -0.10636272962249423,
+        "min_clearance_cm": 0.13425993860404944,
+        "legs_too_close": 0.9462068965517242,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.02,
+        "t3m_carpet": 3.2600000000000002,
+        "t3m_rugged_carpet": 3.3000000000000003,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.2940254093033843,
+        "min_clearance_cm": 3.1731766955300826,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.02,
+        "t3m_carpet": 3.2600000000000002,
+        "t3m_rugged_carpet": 3.3000000000000003,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.2940254093033843,
+        "min_clearance_cm": 3.1731766955300826,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-knee45-thigh2-spine2",
+    "servo": "geared",
+    "body": "knee45-thigh2-spine2",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 16.136734025436464,
+    "frequency_hz": 1.623897192286466,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": null,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 9.130259585075764,
+        "min_clearance_cm": 0.43622252145095153,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.06,
+        "t3m_carpet": 3.22,
+        "t3m_rugged_carpet": 3.22,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.8473416783671477,
+        "min_clearance_cm": 5.268402388517315,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.06,
+        "t3m_carpet": 3.22,
+        "t3m_rugged_carpet": 3.22,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.8473416783671477,
+        "min_clearance_cm": 5.268402388517315,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  },
+  {
+    "run": "speed-geared-knee45-thigh3-spine3",
+    "servo": "geared",
+    "body": "knee45-thigh3-spine3",
+    "seed": 42,
+    "finished": true,
+    "generations": 100,
+    "fitness": 17.153929915903277,
+    "frequency_hz": 1.3193646250155917,
+    "race": {
+      "ariel": {
+        "t3m_linoleum": 27.36,
+        "t3m_carpet": null,
+        "t3m_rugged_carpet": null,
+        "failed": [],
+        "min_leg_gap_cm": 6.0861972375883,
+        "min_clearance_cm": -0.007310372663410156,
+        "legs_too_close": 0.0,
+        "body_too_low": 1.0
+      },
+      "datasheet": {
+        "t3m_linoleum": 3.08,
+        "t3m_carpet": 3.16,
+        "t3m_rugged_carpet": 3.12,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.9035292488345026,
+        "min_clearance_cm": 5.788429759718702,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      },
+      "geared": {
+        "t3m_linoleum": 3.08,
+        "t3m_carpet": 3.16,
+        "t3m_rugged_carpet": 3.12,
+        "failed": [
+          "rugged_carpet (off the floor after 3 m)"
+        ],
+        "min_leg_gap_cm": 1.9035292488345026,
+        "min_clearance_cm": 5.788429759718702,
+        "legs_too_close": 0.0,
+        "body_too_low": 0.0
+      }
+    }
+  }
+]

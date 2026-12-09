@@ -1,0 +1,342 @@
+[
+ {
+  "case": "baseline (as evolved)",
+  "floor": "flat",
+  "t3m": 3.2,
+  "min_leg_gap": 0.020133437092127237,
+  "min_clearance": 0.05108549525333214,
+  "lateral": 1.8043607282121061,
+  "failed": false,
+  "forward_30s": 32.35673424086038
+ },
+ {
+  "case": "baseline (as evolved)",
+  "floor": "linoleum",
+  "t3m": 3.06,
+  "min_leg_gap": 0.018473416783671478,
+  "min_clearance": 0.052684023885173153,
+  "lateral": 0.025568478764506145,
+  "failed": false,
+  "forward_30s": 34.60707865693061
+ },
+ {
+  "case": "stall 1.0 N m",
+  "floor": "flat",
+  "t3m": 4.5,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.026545704902304214,
+  "lateral": 1.7544173998739054,
+  "failed": false,
+  "forward_30s": 22.19413511642547
+ },
+ {
+  "case": "stall 1.0 N m",
+  "floor": "linoleum",
+  "t3m": 4.34,
+  "min_leg_gap": 0.09792064279991558,
+  "min_clearance": 0.008684547690627126,
+  "lateral": 0.04901847698323299,
+  "failed": false,
+  "forward_30s": 21.0358274571037
+ },
+ {
+  "case": "stall 0.8 N m",
+  "floor": "flat",
+  "t3m": 6.1000000000000005,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.020791611734952392,
+  "lateral": 0.4760471190393353,
+  "failed": false,
+  "forward_30s": 16.547488568115238
+ },
+ {
+  "case": "stall 0.8 N m",
+  "floor": "linoleum",
+  "t3m": 6.2,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.012873355237289948,
+  "lateral": -0.23629112595664736,
+  "failed": false,
+  "forward_30s": 14.90084931772881
+ },
+ {
+  "case": "stall 0.66 N m",
+  "floor": "flat",
+  "t3m": 23.1,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.018176554176967757,
+  "lateral": 0.06561347428388442,
+  "failed": false,
+  "forward_30s": 3.860260348818163
+ },
+ {
+  "case": "stall 0.66 N m",
+  "floor": "linoleum",
+  "t3m": 10.8,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.01595727246067631,
+  "lateral": 0.04559258894053497,
+  "failed": false,
+  "forward_30s": 8.240378124749233
+ },
+ {
+  "case": "no-load speed 4.5 rad/s",
+  "floor": "flat",
+  "t3m": 5.32,
+  "min_leg_gap": 0.07863227564060855,
+  "min_clearance": 0.010058483876271597,
+  "lateral": -0.7772490028292444,
+  "failed": false,
+  "forward_30s": 15.896595185320512
+ },
+ {
+  "case": "no-load speed 4.5 rad/s",
+  "floor": "linoleum",
+  "t3m": 3.7800000000000002,
+  "min_leg_gap": 0.04715753236549446,
+  "min_clearance": 0.01830059638852744,
+  "lateral": -3.590215908057793,
+  "failed": false,
+  "forward_30s": 24.735591061982486
+ },
+ {
+  "case": "no-load speed 3.5 rad/s",
+  "floor": "flat",
+  "t3m": 8.06,
+  "min_leg_gap": 0.098685421490488,
+  "min_clearance": 0.01078548080842924,
+  "lateral": -0.5075797589852059,
+  "failed": false,
+  "forward_30s": 11.133111518489557
+ },
+ {
+  "case": "no-load speed 3.5 rad/s",
+  "floor": "linoleum",
+  "t3m": 4.84,
+  "min_leg_gap": 0.08140867823652463,
+  "min_clearance": 0.014596417107564652,
+  "lateral": 0.09891963188050924,
+  "failed": false,
+  "forward_30s": 19.08466768775955
+ },
+ {
+  "case": "stall 1.0 + speed 4.5",
+  "floor": "flat",
+  "t3m": 10.02,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.00970991183573068,
+  "lateral": -0.31342551443295225,
+  "failed": false,
+  "forward_30s": 8.841758876898224
+ },
+ {
+  "case": "stall 1.0 + speed 4.5",
+  "floor": "linoleum",
+  "t3m": 6.640000000000001,
+  "min_leg_gap": 0.1,
+  "min_clearance": 0.008337045043049003,
+  "lateral": 0.06656429470936977,
+  "failed": false,
+  "forward_30s": 13.368681829934651
+ },
+ {
+  "case": "delay 20 ms",
+  "floor": "flat",
+  "t3m": 3.24,
+  "min_leg_gap": 0.025506860146632882,
+  "min_clearance": 0.051067247140467335,
+  "lateral": 1.034926509426253,
+  "failed": false,
+  "forward_30s": 32.350640893997685
+ },
+ {
+  "case": "delay 20 ms",
+  "floor": "linoleum",
+  "t3m": 3.08,
+  "min_leg_gap": 0.01839857793960432,
+  "min_clearance": 0.052171669486233654,
+  "lateral": -0.23826938242461196,
+  "failed": false,
+  "forward_30s": 34.57318837976602
+ },
+ {
+  "case": "delay 40 ms",
+  "floor": "flat",
+  "t3m": 3.3000000000000003,
+  "min_leg_gap": 0.028275945965939717,
+  "min_clearance": 0.05116651520631763,
+  "lateral": 0.2536317307158189,
+  "failed": false,
+  "forward_30s": 32.27393111936087
+ },
+ {
+  "case": "delay 40 ms",
+  "floor": "linoleum",
+  "t3m": 3.1,
+  "min_leg_gap": 0.018255057894190664,
+  "min_clearance": 0.05266585735354483,
+  "lateral": -0.34158265312827063,
+  "failed": false,
+  "forward_30s": 34.53641875614413
+ },
+ {
+  "case": "delay 60 ms",
+  "floor": "flat",
+  "t3m": 3.3000000000000003,
+  "min_leg_gap": 0.02219135093395025,
+  "min_clearance": 0.05090272597602801,
+  "lateral": 1.2469823173152628,
+  "failed": false,
+  "forward_30s": 32.26450877078898
+ },
+ {
+  "case": "delay 60 ms",
+  "floor": "linoleum",
+  "t3m": 3.12,
+  "min_leg_gap": 0.01882463390694382,
+  "min_clearance": 0.05364156162535519,
+  "lateral": -0.11311097698031329,
+  "failed": false,
+  "forward_30s": 34.53586309400757
+ },
+ {
+  "case": "kp 8 (kv 0.23)",
+  "floor": "flat",
+  "t3m": 3.22,
+  "min_leg_gap": 0.022373921962079667,
+  "min_clearance": 0.049559872934204205,
+  "lateral": 1.1561930728051193,
+  "failed": false,
+  "forward_30s": 32.188759937622606
+ },
+ {
+  "case": "kp 8 (kv 0.23)",
+  "floor": "linoleum",
+  "t3m": 3.06,
+  "min_leg_gap": 0.01293124310333558,
+  "min_clearance": 0.05166460541222673,
+  "lateral": -0.5224593914804201,
+  "failed": false,
+  "forward_30s": 34.4315165853324
+ },
+ {
+  "case": "kp 20 (kv 0.23)",
+  "floor": "flat",
+  "t3m": 3.22,
+  "min_leg_gap": 0.019238988251162943,
+  "min_clearance": 0.047327256294720316,
+  "lateral": 3.8020431314066707,
+  "failed": false,
+  "forward_30s": 31.006802777905357
+ },
+ {
+  "case": "kp 20 (kv 0.23)",
+  "floor": "linoleum",
+  "t3m": 3.08,
+  "min_leg_gap": 0.009525680464654879,
+  "min_clearance": 0.05179811901714686,
+  "lateral": 0.06022663229220175,
+  "failed": false,
+  "forward_30s": 34.257400455708044
+ },
+ {
+  "case": "kv 0.5",
+  "floor": "flat",
+  "t3m": 3.3200000000000003,
+  "min_leg_gap": 0.02480889124933446,
+  "min_clearance": 0.03419641854357876,
+  "lateral": 0.8551061354183972,
+  "failed": false,
+  "forward_30s": 29.928385847594306
+ },
+ {
+  "case": "kv 0.5",
+  "floor": "linoleum",
+  "t3m": 3.06,
+  "min_leg_gap": 0.012240123459236021,
+  "min_clearance": 0.03303732340108739,
+  "lateral": -0.6973197710556324,
+  "failed": false,
+  "forward_30s": 33.651829647792106
+ },
+ {
+  "case": "armature 0.01",
+  "floor": "flat",
+  "t3m": 3.52,
+  "min_leg_gap": 0.03890629022020779,
+  "min_clearance": 0.02782024793738367,
+  "lateral": -4.785157689587147,
+  "failed": false,
+  "forward_30s": 27.341590153638787
+ },
+ {
+  "case": "armature 0.01",
+  "floor": "linoleum",
+  "t3m": 3.24,
+  "min_leg_gap": 0.02717962825696698,
+  "min_clearance": 0.0263967887324367,
+  "lateral": 0.9700724642638603,
+  "failed": false,
+  "forward_30s": 30.58184488213689
+ },
+ {
+  "case": "frictionloss 0.2 N m",
+  "floor": "flat",
+  "t3m": 3.58,
+  "min_leg_gap": 0.05699632463163326,
+  "min_clearance": 0.027406273719737556,
+  "lateral": 0.635953343060137,
+  "failed": false,
+  "forward_30s": 27.629007246408882
+ },
+ {
+  "case": "frictionloss 0.2 N m",
+  "floor": "linoleum",
+  "t3m": 3.3000000000000003,
+  "min_leg_gap": 0.035718428518346876,
+  "min_clearance": 0.02581252279843864,
+  "lateral": 0.22218694030652633,
+  "failed": false,
+  "forward_30s": 30.291639387096456
+ },
+ {
+  "case": "payload 0.3 kg",
+  "floor": "flat",
+  "t3m": 3.2600000000000002,
+  "min_leg_gap": 0.026878268016153176,
+  "min_clearance": 0.04750640427904168,
+  "lateral": 2.6424044247591434,
+  "failed": false,
+  "forward_30s": 31.899845289050813
+ },
+ {
+  "case": "payload 0.3 kg",
+  "floor": "linoleum",
+  "t3m": 3.1,
+  "min_leg_gap": 0.025370129172545663,
+  "min_clearance": 0.05186052809046877,
+  "lateral": -0.1277610724555815,
+  "failed": false,
+  "forward_30s": 34.112823421070544
+ },
+ {
+  "case": "payload 0.6 kg",
+  "floor": "flat",
+  "t3m": 3.3200000000000003,
+  "min_leg_gap": 0.02385879682140397,
+  "min_clearance": 0.042920450782327174,
+  "lateral": 2.443466634382948,
+  "failed": false,
+  "forward_30s": 31.557164847871714
+ },
+ {
+  "case": "payload 0.6 kg",
+  "floor": "linoleum",
+  "t3m": 3.2800000000000002,
+  "min_leg_gap": 0.036139317456247634,
+  "min_clearance": 0.0253666401701423,
+  "lateral": 0.3946816071158331,
+  "failed": false,
+  "forward_30s": 29.812258927263432
+ }
+]

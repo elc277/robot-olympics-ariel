@@ -1,0 +1,40 @@
+== 1. single rollout cost per floor (s), in-process
+   cpg   flat           0.123 s  (fitness +4.360)
+   cpg   linoleum       0.130 s  (fitness +4.755)
+   cpg   carpet         0.128 s  (fitness +4.386)
+   cpg   rugged_carpet  0.280 s  (fitness +4.188)
+   legs  flat           0.130 s  (fitness +5.093)
+   legs  linoleum       0.138 s  (fitness +5.581)
+   legs  carpet         0.134 s  (fitness +5.165)
+   legs  rugged_carpet  0.275 s  (fitness +5.068)
+== 2. generation throughput vs workers (24 genomes x 4 floors)
+   cpg   workers 4: 96 rollouts in 5.6 s -> 17.18 rollouts/s, a 24x4 generation = 5.6 s
+   cpg   workers 2: 96 rollouts in 9.5 s -> 10.12 rollouts/s, a 24x4 generation = 9.5 s
+   cpg   workers 1: 32 rollouts in 5.5 s -> 5.84 rollouts/s, a 24x4 generation = 16.4 s
+   legs  workers 4: 96 rollouts in 6.0 s -> 16.13 rollouts/s, a 24x4 generation = 6.0 s
+   legs  workers 2: 96 rollouts in 11.4 s -> 8.43 rollouts/s, a 24x4 generation = 11.4 s
+   legs  workers 1: 32 rollouts in 6.5 s -> 4.93 rollouts/s, a 24x4 generation = 19.5 s
+== 3. per-floor Spearman correlation over the last population
+   cpg   flat           flat=+1.00 linole=+0.29 carpet=-0.21 rugged=+0.18  vs mean=+0.30  mean-without-it vs mean=+0.99  floor mean +4.361 std 0.001
+   cpg   linoleum       flat=+0.29 linole=+1.00 carpet=-0.07 rugged=-0.07  vs mean=+0.12  mean-without-it vs mean=+0.96  floor mean +4.753 std 0.003
+   cpg   carpet         flat=-0.21 linole=-0.07 carpet=+1.00 rugged=+0.03  vs mean=+0.01  mean-without-it vs mean=+1.00  floor mean +4.385 std 0.001
+   cpg   rugged_carpet  flat=+0.18 linole=-0.07 carpet=+0.03 rugged=+1.00  vs mean=+0.95  mean-without-it vs mean=+0.16  floor mean +3.892 std 0.301
+   cpg   population fitness std 0.075; best-by-floor == best-by-mean: {'flat': 0, 'linoleum': 0, 'carpet': 0, 'rugged_carpet': 0}
+   legs  flat           flat=+1.00 linole=-0.20 carpet=-0.15 rugged=-0.02  vs mean=-0.15  mean-without-it vs mean=+0.99  floor mean +5.078 std 0.003
+   legs  linoleum       flat=-0.20 linole=+1.00 carpet=-0.13 rugged=-0.05  vs mean=+0.43  mean-without-it vs mean=+0.76  floor mean +5.456 std 0.205
+   legs  carpet         flat=-0.15 linole=-0.13 carpet=+1.00 rugged=-0.47  vs mean=-0.46  mean-without-it vs mean=+0.97  floor mean +5.132 std 0.006
+   legs  rugged_carpet  flat=-0.02 linole=-0.05 carpet=-0.47 rugged=+1.00  vs mean=+0.75  mean-without-it vs mean=+0.19  floor mean +4.599 std 0.218
+   legs  population fitness std 0.064; best-by-floor == best-by-mean: {'flat': 0, 'linoleum': 0, 'carpet': 0, 'rugged_carpet': 0}
+== 4. ruggedness: champion + N(0, sigma^2 I), 6 samples per sigma, 4 floors
+   cpg   champion re-evaluated +4.4223 (best.json +4.4223)
+   cpg   sigma 0.0005  mean +4.282 std 0.104 min +4.150 max +4.411 (delta vs champion: mean -0.140, best -0.011)
+   cpg   sigma 0.002   mean +4.234 std 0.097 min +4.140 max +4.416 (delta vs champion: mean -0.188, best -0.006)
+   cpg   sigma 0.008   mean +4.139 std 0.142 min +3.851 max +4.254 (delta vs champion: mean -0.283, best -0.169)
+   cpg   sigma 0.03    mean +3.650 std 0.303 min +3.044 max +4.037 (delta vs champion: mean -0.773, best -0.386)
+   legs  champion re-evaluated +5.2269 (best.json +5.2269)
+   legs  sigma 0.0005  mean +4.987 std 0.136 min +4.770 max +5.206 (delta vs champion: mean -0.240, best -0.021)
+   legs  sigma 0.002   mean +4.947 std 0.081 min +4.796 max +5.074 (delta vs champion: mean -0.280, best -0.153)
+   legs  sigma 0.008   mean +4.751 std 0.264 min +4.429 max +5.068 (delta vs champion: mean -0.476, best -0.159)
+   legs  sigma 0.03    mean +3.861 std 0.581 min +2.864 max +4.491 (delta vs champion: mean -1.366, best -0.736)
+done
+exit 0

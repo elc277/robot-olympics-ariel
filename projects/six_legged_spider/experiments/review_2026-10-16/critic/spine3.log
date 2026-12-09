@@ -1,0 +1,20 @@
+2 thigh + 2 spine (fast-l, control)    flat           fwd15= 4.06 fit=  3.94 legs= 1.92cm clear= 2.85 low=0.00 close=0.00 yaw=  -3.5 t3m=11.200000000000001
+2 thigh + 2 spine (fast-l, control)    linoleum       fwd15= 4.46 fit=  4.40 legs= 1.97cm clear= 2.53 low=0.00 close=0.00 yaw=  -1.5 t3m=10.18
+2 thigh + 2 spine (fast-l, control)    carpet         fwd15= 4.23 fit=  4.11 legs= 2.02cm clear= 2.93 low=0.00 close=0.00 yaw=  -3.7 t3m=10.78
+2 thigh + 2 spine (fast-l, control)    rugged_carpet  fwd15= 3.88 fit=  3.87 legs= 2.69cm clear= 2.73 low=0.00 close=0.00 yaw=  -3.3 t3m=11.68
+2 thigh + 3 spine (26 bricks)          flat           fwd15= 3.97 fit=  3.88 legs=10.00cm clear= 2.57 low=0.00 close=0.00 yaw=  -2.9 t3m=11.4
+2 thigh + 3 spine (26 bricks)          linoleum       fwd15= 4.39 fit=  4.34 legs=10.00cm clear= 2.41 low=0.00 close=0.00 yaw=  -1.2 t3m=10.32
+2 thigh + 3 spine (26 bricks)          carpet         fwd15= 4.16 fit=  4.08 legs=10.00cm clear= 2.84 low=0.00 close=0.00 yaw=  -2.6 t3m=10.92
+2 thigh + 3 spine (26 bricks)          rugged_carpet  fwd15= 3.90 fit=  3.81 legs=10.00cm clear= 2.58 low=0.00 close=0.00 yaw=   3.7 t3m=11.64
+1 thigh + hip2, 2 spine, g2=0.5        flat           fwd15= 4.64 fit=  3.49 legs=-0.26cm clear= 2.57 low=0.00 close=0.05 yaw= -10.7 t3m=10.08
+1 thigh + hip2, 2 spine, g2=0.5        linoleum       fwd15= 5.39 fit=  4.55 legs=-0.01cm clear= 2.53 low=0.00 close=0.01 yaw=  -4.8 t3m=8.44
+1 thigh + hip2, 2 spine, g2=0.5        carpet         fwd15= 1.63 fit= -2.13 legs=-0.21cm clear=-0.02 low=0.36 close=0.18 yaw=  -5.8 t3m=None
+1 thigh + hip2, 2 spine, g2=0.5        rugged_carpet  fwd15= 4.44 fit=  3.52 legs=-0.30cm clear= 2.96 low=0.00 close=0.06 yaw=   8.2 t3m=10.540000000000001
+1 thigh + hip2, 3 spine, g2=0.5        flat           fwd15= 4.75 fit=  4.50 legs= 9.31cm clear= 2.53 low=0.00 close=0.00 yaw=  -6.5 t3m=9.6
+1 thigh + hip2, 3 spine, g2=0.5        linoleum       fwd15= 5.35 fit=  5.24 legs= 9.28cm clear= 2.28 low=0.00 close=0.00 yaw=  -1.0 t3m=8.6
+1 thigh + hip2, 3 spine, g2=0.5        carpet         fwd15= 3.13 fit=  3.06 legs= 9.27cm clear= 2.83 low=0.00 close=0.00 yaw=  -2.0 t3m=14.58
+1 thigh + hip2, 3 spine, g2=0.5        rugged_carpet  fwd15= 4.01 fit=  3.36 legs=-0.26cm clear= 2.96 low=0.00 close=0.02 yaw=  -3.8 t3m=11.96
+1 thigh + hip2, 3 spine, g2=0.75       flat           fwd15= 1.15 fit= -2.23 legs= 3.20cm clear=-0.06 low=0.57 close=0.00 yaw=  -6.8 t3m=None
+1 thigh + hip2, 3 spine, g2=0.75       linoleum       fwd15= 6.10 fit=  5.70 legs= 5.94cm clear= 2.65 low=0.00 close=0.00 yaw=  -5.6 t3m=7.78
+1 thigh + hip2, 3 spine, g2=0.75       carpet         fwd15= 1.10 fit= -2.42 legs= 3.55cm clear=-0.06 low=0.60 close=0.00 yaw=  -7.4 t3m=None
+1 thigh + hip2, 3 spine, g2=0.75       rugged_carpet  fwd15= 1.19 fit= -0.32 legs= 4.42cm clear=-0.02 low=0.17 close=0.00 yaw=  11.8 t3m=None

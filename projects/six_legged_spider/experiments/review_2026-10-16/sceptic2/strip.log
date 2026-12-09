@@ -1,0 +1,10 @@
+{"label": "A baseline fast-l-robust", "floor": "flat", "steer": 2.0, "t3m": 11.26, "yaw_deg": -0.8, "lateral": -0.007, "strip_3m": 1.242, "strip_30s": 1.245, "leg_gap_cm": 2.03, "clear_cm": 2.84}
+{"label": "D corrected 16-servo g2=0.5", "floor": "flat", "steer": 2.0, "t3m": 10.24, "yaw_deg": -2.6, "lateral": -0.023, "strip_3m": 1.244, "strip_30s": 1.256, "leg_gap_cm": 10.0, "clear_cm": 2.46}
+{"label": "E corrected 16-servo g2=0.75", "floor": "flat", "steer": 2.0, "t3m": 9.38, "yaw_deg": -3.1, "lateral": -0.05, "strip_3m": 1.242, "strip_30s": 1.285, "leg_gap_cm": 6.84, "clear_cm": 2.31}
+{"label": "A baseline fast-l-robust", "floor": "linoleum", "steer": 2.0, "t3m": 10.200000000000001, "yaw_deg": -1.1, "lateral": 0.002, "strip_3m": 1.239, "strip_30s": 1.24, "leg_gap_cm": 2.01, "clear_cm": 2.58}
+{"label": "D corrected 16-servo g2=0.5", "floor": "linoleum", "steer": 2.0, "t3m": 9.1, "yaw_deg": -2.2, "lateral": -0.01, "strip_3m": 1.246, "strip_30s": 1.261, "leg_gap_cm": 10.0, "clear_cm": 2.32}
+{"label": "E corrected 16-servo g2=0.75", "floor": "linoleum", "steer": 2.0, "t3m": 8.36, "yaw_deg": -2.7, "lateral": -0.031, "strip_3m": 1.244, "strip_30s": 1.279, "leg_gap_cm": 7.59, "clear_cm": 2.32}
+{"label": "A baseline fast-l-robust", "floor": "carpet", "steer": 2.0, "t3m": 10.84, "yaw_deg": -0.8, "lateral": -0.015, "strip_3m": 1.24, "strip_30s": 1.249, "leg_gap_cm": 2.13, "clear_cm": 2.93}
+{"label": "D corrected 16-servo g2=0.5", "floor": "carpet", "steer": 2.0, "t3m": 10.46, "yaw_deg": -2.4, "lateral": -0.015, "strip_3m": 1.23, "strip_30s": 1.248, "leg_gap_cm": 9.81, "clear_cm": 2.91}
+{"label": "E corrected 16-servo g2=0.75", "floor": "carpet", "steer": 2.0, "t3m": 12.22, "yaw_deg": -2.2, "lateral": 0.036, "strip_3m": 1.253, "strip_30s": 1.26, "leg_gap_cm": 6.33, "clear_cm": 3.06}
+{"label": "A baseline fast-l-robust (steer off)", "floor": "flat", "steer": 0.0, "t3m": 11.200000000000001, "yaw_deg": -4.5, "lateral": -0.498, "strip_3m": 1.368, "strip_30s": 1.725, "leg_gap_cm": 1.92, "clear_cm": 2.85}

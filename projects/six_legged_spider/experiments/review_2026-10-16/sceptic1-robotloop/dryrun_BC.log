@@ -1,0 +1,32 @@
+
+### B_datasheet->stall1.0: baseline {'t3m': 4.78, 'forward': 10.47, 'legs_cm': 0.4, 'clear_cm': 0.8, 'failed': False} reference None
+cmaes pop6x12 sigma0.05 noisy=False seed0: observed 3.7 -> handed back {'t3m': 3.7, 'forward': 15.01, 'legs_cm': 1.8, 'clear_cm': 3.2, 'failed': False} | mean {'t3m': 3.8000000000000003, 'forward': 14.43, 'legs_cm': 3.2, 'clear_cm': 5.0, 'failed': False} | curve [3.76, 3.7, 3.98, 4.08, 3.84, 3.96, 3.92, 3.84, 4.02, 4.14, 3.78, 3.78]
+cmaes pop6x12 sigma0.05 noisy=False seed1: observed 4.16 -> handed back {'t3m': 4.16, 'forward': 12.64, 'legs_cm': 0.1, 'clear_cm': 1.4, 'failed': False} | mean {'t3m': 4.14, 'forward': 12.55, 'legs_cm': -0.0, 'clear_cm': 1.4, 'failed': True} | curve [5.18, 4.72, 4.26, 4.7, 4.52, 4.44, 4.56, 4.42, 4.28, 4.24, 4.28, 4.16]
+cmaes pop6x12 sigma0.05 noisy=False seed2: observed 3.78 -> handed back {'t3m': 3.7800000000000002, 'forward': 15.08, 'legs_cm': 1.5, 'clear_cm': 6.8, 'failed': False} | mean {'t3m': 3.68, 'forward': 15.58, 'legs_cm': 2.2, 'clear_cm': 6.6, 'failed': False} | curve [4.74, 5.3, 5.98, 3.9, 3.86, 3.84, 3.86, 3.82, 3.9, 3.78, 3.86, 3.8]
+random72 sigma0.05 noisy=False seed0: observed 3.72 -> handed back {'t3m': 3.72, 'forward': 15.52, 'legs_cm': 0.1, 'clear_cm': 4.3, 'failed': False}
+random72 sigma0.05 noisy=False seed1: observed 3.52 -> handed back {'t3m': 3.52, 'forward': 16.28, 'legs_cm': 0.3, 'clear_cm': 5.6, 'failed': False}
+random72 sigma0.05 noisy=False seed2: observed 3.62 -> handed back {'t3m': 3.62, 'forward': 15.75, 'legs_cm': 3.0, 'clear_cm': 6.0, 'failed': False}
+cmaes pop6x12 sigma0.05 noisy=True seed0: observed 3.59 -> handed back {'t3m': 3.7600000000000002, 'forward': 16.15, 'legs_cm': 0.4, 'clear_cm': 4.4, 'failed': False} | mean {'t3m': 3.88, 'forward': 14.68, 'legs_cm': 2.5, 'clear_cm': 5.7, 'failed': False} | curve [3.59, 3.76, 4.0, 3.83, 4.01, 4.56, 3.97, 4.89, 4.22, 6.18, 4.76, 3.95]
+cmaes pop6x12 sigma0.05 noisy=True seed1: observed 4.24 -> handed back {'t3m': 4.84, 'forward': 10.55, 'legs_cm': 3.0, 'clear_cm': 0.9, 'failed': False} | mean {'t3m': 4.88, 'forward': 10.51, 'legs_cm': 1.7, 'clear_cm': 0.6, 'failed': False} | curve [4.44, 4.72, 4.44, 4.48, 4.7, 4.42, 4.55, 4.26, 4.65, 4.24, 4.33, 4.69]
+cmaes pop6x12 sigma0.05 noisy=True seed2: observed 3.08 -> handed back {'t3m': 3.52, 'forward': 16.04, 'legs_cm': 2.2, 'clear_cm': 5.4, 'failed': False} | mean {'t3m': 3.64, 'forward': 14.89, 'legs_cm': 5.6, 'clear_cm': 7.0, 'failed': False} | curve [4.41, 4.53, 4.61, 3.42, 4.13, 3.57, 3.42, 3.29, 3.41, 3.65, 3.08, 3.39]
+random72 sigma0.05 noisy=True seed0: observed 3.76 -> handed back {'t3m': 3.7800000000000002, 'forward': 14.82, 'legs_cm': 1.2, 'clear_cm': 4.4, 'failed': False}
+random72 sigma0.05 noisy=True seed1: observed 3.62 -> handed back {'t3m': 4.14, 'forward': 13.39, 'legs_cm': -1.7, 'clear_cm': 2.6, 'failed': True}
+random72 sigma0.05 noisy=True seed2: observed 3.72 -> handed back {'t3m': 3.6, 'forward': 16.24, 'legs_cm': 2.5, 'clear_cm': 5.1, 'failed': False}
+cmaes pop24x12 sigma0.05 det: observed 3.48 -> handed back {'t3m': 3.48, 'forward': 16.8, 'legs_cm': 3.1, 'clear_cm': 4.7, 'failed': False} | curve[::5] [3.76, 3.54, 3.58]
+
+### C_ariel(fast-l-robust)->geared: baseline {'t3m': 5.44, 'forward': 9.27, 'legs_cm': -2.0, 'clear_cm': 2.7, 'failed': True} reference None
+cmaes pop6x12 sigma0.05 noisy=False seed0: observed 40.0 -> handed back {'t3m': 4.82, 'forward': 10.0, 'legs_cm': -2.2, 'clear_cm': 4.4, 'failed': True} | mean {'t3m': 4.76, 'forward': 9.96, 'legs_cm': -2.0, 'clear_cm': 4.6, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+cmaes pop6x12 sigma0.05 noisy=False seed1: observed 40.0 -> handed back {'t3m': 4.58, 'forward': 10.93, 'legs_cm': -1.9, 'clear_cm': 4.4, 'failed': True} | mean {'t3m': 4.0, 'forward': 12.32, 'legs_cm': -1.4, 'clear_cm': 5.2, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+cmaes pop6x12 sigma0.05 noisy=False seed2: observed 40.0 -> handed back {'t3m': 4.66, 'forward': 11.53, 'legs_cm': -1.9, 'clear_cm': 4.2, 'failed': True} | mean {'t3m': 4.4, 'forward': 11.54, 'legs_cm': -1.8, 'clear_cm': 4.2, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+random72 sigma0.05 noisy=False seed0: observed 40.0 -> handed back {'t3m': 5.16, 'forward': 9.64, 'legs_cm': -1.8, 'clear_cm': 2.0, 'failed': True}
+random72 sigma0.05 noisy=False seed1: observed 40.0 -> handed back {'t3m': 5.8, 'forward': 8.83, 'legs_cm': -2.1, 'clear_cm': 4.1, 'failed': True}
+random72 sigma0.05 noisy=False seed2: observed 40.0 -> handed back {'t3m': 5.92, 'forward': 8.09, 'legs_cm': -1.7, 'clear_cm': 1.7, 'failed': True}
+cmaes pop6x12 sigma0.05 noisy=True seed0: observed 40.0 -> handed back {'t3m': 4.82, 'forward': 10.0, 'legs_cm': -2.2, 'clear_cm': 4.4, 'failed': True} | mean {'t3m': 4.76, 'forward': 9.96, 'legs_cm': -2.0, 'clear_cm': 4.6, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+cmaes pop6x12 sigma0.05 noisy=True seed1: observed 40.0 -> handed back {'t3m': 4.58, 'forward': 10.93, 'legs_cm': -1.9, 'clear_cm': 4.4, 'failed': True} | mean {'t3m': 4.0, 'forward': 12.32, 'legs_cm': -1.4, 'clear_cm': 5.2, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+cmaes pop6x12 sigma0.05 noisy=True seed2: observed 40.0 -> handed back {'t3m': 4.66, 'forward': 11.53, 'legs_cm': -1.9, 'clear_cm': 4.2, 'failed': True} | mean {'t3m': 4.4, 'forward': 11.54, 'legs_cm': -1.8, 'clear_cm': 4.2, 'failed': True} | curve [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+random72 sigma0.05 noisy=True seed0: observed 40.0 -> handed back {'t3m': 5.16, 'forward': 9.64, 'legs_cm': -1.8, 'clear_cm': 2.0, 'failed': True}
+random72 sigma0.05 noisy=True seed1: observed 40.0 -> handed back {'t3m': 5.8, 'forward': 8.83, 'legs_cm': -2.1, 'clear_cm': 4.1, 'failed': True}
+random72 sigma0.05 noisy=True seed2: observed 40.0 -> handed back {'t3m': 5.92, 'forward': 8.09, 'legs_cm': -1.7, 'clear_cm': 1.7, 'failed': True}
+cmaes pop24x12 sigma0.05 det: observed 40.0 -> handed back {'t3m': 4.82, 'forward': 10.0, 'legs_cm': -2.2, 'clear_cm': 4.4, 'failed': True} | curve[::5] [40.0, 40.0, 40.0]
+
+DONE in 646 s -> /private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/review2/sceptic1-robotloop/dryrun_trim_B_C.json

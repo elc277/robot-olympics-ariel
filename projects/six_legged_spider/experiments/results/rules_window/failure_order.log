@@ -1,0 +1,16 @@
+rules-x4.best.json sigma 0.1: 24 candidates x 12 courses = 288 rollouts, 0 failed; walking: median forward 12.5 m, lowest distance term -1.27 m, under -1: 1
+  x2: failure score -23; walking below the old -1: 56, below the new failure score: 0; lowest walking score -13.58; candidate means below a robot that always fails: old -1 4, new 0 of 24
+  x4: failure score -45; walking below the old -1: 90, below the new failure score: 0; lowest walking score -28.12; candidate means below a robot that always fails: old -1 6, new 0 of 24
+  x8: failure score -89; walking below the old -1: 184, below the new failure score: 0; lowest walking score -57.20; candidate means below a robot that always fails: old -1 19, new 0 of 24
+rules-x8.best.json sigma 0.09: 24 candidates x 12 courses = 288 rollouts, 0 failed; walking: median forward 12.0 m, lowest distance term -2.80 m, under -1: 4
+  x2: failure score -23; walking below the old -1: 68, below the new failure score: 0; lowest walking score -12.26; candidate means below a robot that always fails: old -1 3, new 0 of 24
+  x4: failure score -45; walking below the old -1: 78, below the new failure score: 0; lowest walking score -25.42; candidate means below a robot that always fails: old -1 7, new 0 of 24
+  x8: failure score -89; walking below the old -1: 145, below the new failure score: 0; lowest walking score -51.73; candidate means below a robot that always fails: old -1 20, new 0 of 24
+best.json sigma 0.1: 24 candidates x 12 courses = 288 rollouts, 0 failed; walking: median forward 13.2 m, lowest distance term -1.75 m, under -1: 1
+  x2: failure score -23; walking below the old -1: 50, below the new failure score: 0; lowest walking score -13.08; candidate means below a robot that always fails: old -1 3, new 0 of 24
+  x4: failure score -45; walking below the old -1: 128, below the new failure score: 0; lowest walking score -26.95; candidate means below a robot that always fails: old -1 10, new 0 of 24
+  x8: failure score -89; walking below the old -1: 235, below the new failure score: 0; lowest walking score -54.68; candidate means below a robot that always fails: old -1 21, new 0 of 24
+best.json sigma 0.5: 24 candidates x 12 courses = 288 rollouts, 0 failed; walking: median forward 0.3 m, lowest distance term -1.76 m, under -1: 10
+  x2: failure score -23; walking below the old -1: 288, below the new failure score: 0; lowest walking score -20.30; candidate means below a robot that always fails: old -1 24, new 0 of 24
+  x4: failure score -45; walking below the old -1: 288, below the new failure score: 0; lowest walking score -40.41; candidate means below a robot that always fails: old -1 24, new 0 of 24
+  x8: failure score -89; walking below the old -1: 288, below the new failure score: 0; lowest walking score -80.62; candidate means below a robot that always fails: old -1 24, new 0 of 24

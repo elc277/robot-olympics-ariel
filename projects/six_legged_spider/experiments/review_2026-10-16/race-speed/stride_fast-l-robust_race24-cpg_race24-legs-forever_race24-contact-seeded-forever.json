@@ -1,0 +1,506 @@
+[
+ {
+  "run": "fast-l-robust",
+  "floor": "flat",
+  "t3m": 11.26,
+  "v_body_5_15": 0.278,
+  "median_stance_stride_m": [
+   0.157,
+   0.129,
+   0.155,
+   0.16,
+   0.13,
+   0.16
+  ],
+  "slip_median_m_s": 0.03699569167238525,
+  "slip_p90_m_s": 0.09219953499839735,
+  "frac_contact_slipping_gt_2cm_s": 0.8012383900928792,
+  "frac_contact_slipping_gt_5cm_s": 0.3541795665634675,
+  "stance_frac": [
+   0.536,
+   0.58,
+   0.564,
+   0.526,
+   0.574,
+   0.576
+  ],
+  "foot_y_range_body_m": [
+   0.167,
+   0.14,
+   0.168,
+   0.167,
+   0.138,
+   0.173
+  ],
+  "foot_x_range_body_m": [
+   0.015,
+   0.011,
+   0.032,
+   0.019,
+   0.008,
+   0.029
+  ]
+ },
+ {
+  "run": "fast-l-robust",
+  "floor": "linoleum",
+  "t3m": 10.200000000000001,
+  "v_body_5_15": 0.304,
+  "median_stance_stride_m": [
+   0.154,
+   0.131,
+   0.16,
+   0.165,
+   0.103,
+   0.15
+  ],
+  "slip_median_m_s": 0.04848697673506667,
+  "slip_p90_m_s": 0.11589965185151482,
+  "frac_contact_slipping_gt_2cm_s": 0.833861762840837,
+  "frac_contact_slipping_gt_5cm_s": 0.487000634115409,
+  "stance_frac": [
+   0.522,
+   0.562,
+   0.576,
+   0.536,
+   0.554,
+   0.576
+  ],
+  "foot_y_range_body_m": [
+   0.169,
+   0.142,
+   0.163,
+   0.169,
+   0.137,
+   0.171
+  ],
+  "foot_x_range_body_m": [
+   0.014,
+   0.012,
+   0.029,
+   0.016,
+   0.01,
+   0.028
+  ]
+ },
+ {
+  "run": "fast-l-robust",
+  "floor": "carpet",
+  "t3m": 10.84,
+  "v_body_5_15": 0.293,
+  "median_stance_stride_m": [
+   0.156,
+   0.129,
+   0.148,
+   0.161,
+   0.128,
+   0.156
+  ],
+  "slip_median_m_s": 0.03688527356570921,
+  "slip_p90_m_s": 0.09177562496257642,
+  "frac_contact_slipping_gt_2cm_s": 0.7894736842105263,
+  "frac_contact_slipping_gt_5cm_s": 0.36644736842105263,
+  "stance_frac": [
+   0.516,
+   0.542,
+   0.538,
+   0.512,
+   0.53,
+   0.554
+  ],
+  "foot_y_range_body_m": [
+   0.167,
+   0.14,
+   0.156,
+   0.166,
+   0.145,
+   0.175
+  ],
+  "foot_x_range_body_m": [
+   0.015,
+   0.015,
+   0.021,
+   0.019,
+   0.011,
+   0.019
+  ]
+ },
+ {
+  "run": "race24-cpg",
+  "floor": "flat",
+  "t3m": 10.52,
+  "v_body_5_15": 0.302,
+  "median_stance_stride_m": [
+   0.173,
+   0.158,
+   0.17,
+   0.173,
+   0.157,
+   0.172
+  ],
+  "slip_median_m_s": 0.038816720093872124,
+  "slip_p90_m_s": 0.09491471945493345,
+  "frac_contact_slipping_gt_2cm_s": 0.8481505515898767,
+  "frac_contact_slipping_gt_5cm_s": 0.4068786502271252,
+  "stance_frac": [
+   0.512,
+   0.568,
+   0.498,
+   0.534,
+   0.536,
+   0.534
+  ],
+  "foot_y_range_body_m": [
+   0.176,
+   0.174,
+   0.176,
+   0.18,
+   0.163,
+   0.177
+  ],
+  "foot_x_range_body_m": [
+   0.013,
+   0.012,
+   0.021,
+   0.015,
+   0.01,
+   0.022
+  ]
+ },
+ {
+  "run": "race24-cpg",
+  "floor": "linoleum",
+  "t3m": 9.620000000000001,
+  "v_body_5_15": 0.328,
+  "median_stance_stride_m": [
+   0.173,
+   0.13,
+   0.157,
+   0.167,
+   0.149,
+   0.171
+  ],
+  "slip_median_m_s": 0.050288273709523205,
+  "slip_p90_m_s": 0.1089520139884242,
+  "frac_contact_slipping_gt_2cm_s": 0.8912304554724677,
+  "frac_contact_slipping_gt_5cm_s": 0.5023793337865398,
+  "stance_frac": [
+   0.484,
+   0.546,
+   0.49,
+   0.516,
+   0.506,
+   0.522
+  ],
+  "foot_y_range_body_m": [
+   0.181,
+   0.173,
+   0.173,
+   0.181,
+   0.172,
+   0.173
+  ],
+  "foot_x_range_body_m": [
+   0.014,
+   0.013,
+   0.02,
+   0.014,
+   0.013,
+   0.02
+  ]
+ },
+ {
+  "run": "race24-cpg",
+  "floor": "carpet",
+  "t3m": 10.48,
+  "v_body_5_15": 0.306,
+  "median_stance_stride_m": [
+   0.164,
+   0.165,
+   0.168,
+   0.166,
+   0.164,
+   0.166
+  ],
+  "slip_median_m_s": 0.04046944588536165,
+  "slip_p90_m_s": 0.08978252006035223,
+  "frac_contact_slipping_gt_2cm_s": 0.8403973509933775,
+  "frac_contact_slipping_gt_5cm_s": 0.42450331125827817,
+  "stance_frac": [
+   0.498,
+   0.57,
+   0.492,
+   0.516,
+   0.542,
+   0.506
+  ],
+  "foot_y_range_body_m": [
+   0.171,
+   0.177,
+   0.172,
+   0.175,
+   0.172,
+   0.177
+  ],
+  "foot_x_range_body_m": [
+   0.014,
+   0.014,
+   0.018,
+   0.015,
+   0.013,
+   0.018
+  ]
+ },
+ {
+  "run": "race24-legs-forever",
+  "floor": "flat",
+  "t3m": 9.02,
+  "v_body_5_15": 0.35,
+  "median_stance_stride_m": [
+   0.224,
+   0.193,
+   0.218,
+   0.222,
+   0.189,
+   0.217
+  ],
+  "slip_median_m_s": 0.053176270424874925,
+  "slip_p90_m_s": 0.11587050193841687,
+  "frac_contact_slipping_gt_2cm_s": 0.8722721437740694,
+  "frac_contact_slipping_gt_5cm_s": 0.5282413350449294,
+  "stance_frac": [
+   0.52,
+   0.548,
+   0.552,
+   0.512,
+   0.568,
+   0.514
+  ],
+  "foot_y_range_body_m": [
+   0.232,
+   0.198,
+   0.228,
+   0.231,
+   0.201,
+   0.226
+  ],
+  "foot_x_range_body_m": [
+   0.021,
+   0.014,
+   0.032,
+   0.02,
+   0.015,
+   0.031
+  ]
+ },
+ {
+  "run": "race24-legs-forever",
+  "floor": "linoleum",
+  "t3m": 8.24,
+  "v_body_5_15": 0.381,
+  "median_stance_stride_m": [
+   0.203,
+   0.181,
+   0.209,
+   0.202,
+   0.201,
+   0.21
+  ],
+  "slip_median_m_s": 0.0566739198318285,
+  "slip_p90_m_s": 0.16123497988390573,
+  "frac_contact_slipping_gt_2cm_s": 0.9166666666666666,
+  "frac_contact_slipping_gt_5cm_s": 0.5548780487804879,
+  "stance_frac": [
+   0.51,
+   0.518,
+   0.532,
+   0.494,
+   0.538,
+   0.498
+  ],
+  "foot_y_range_body_m": [
+   0.226,
+   0.209,
+   0.22,
+   0.225,
+   0.208,
+   0.222
+  ],
+  "foot_x_range_body_m": [
+   0.02,
+   0.018,
+   0.026,
+   0.019,
+   0.019,
+   0.028
+  ]
+ },
+ {
+  "run": "race24-legs-forever",
+  "floor": "carpet",
+  "t3m": 8.96,
+  "v_body_5_15": 0.357,
+  "median_stance_stride_m": [
+   0.105,
+   0.195,
+   0.208,
+   0.14,
+   0.194,
+   0.189
+  ],
+  "slip_median_m_s": 0.04785402181017043,
+  "slip_p90_m_s": 0.10993106665067998,
+  "frac_contact_slipping_gt_2cm_s": 0.863013698630137,
+  "frac_contact_slipping_gt_5cm_s": 0.4650324441240086,
+  "stance_frac": [
+   0.476,
+   0.462,
+   0.538,
+   0.47,
+   0.488,
+   0.498
+  ],
+  "foot_y_range_body_m": [
+   0.229,
+   0.205,
+   0.218,
+   0.228,
+   0.203,
+   0.216
+  ],
+  "foot_x_range_body_m": [
+   0.025,
+   0.017,
+   0.025,
+   0.024,
+   0.017,
+   0.024
+  ]
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "floor": "flat",
+  "t3m": 9.16,
+  "v_body_5_15": 0.35,
+  "median_stance_stride_m": [
+   0.279,
+   0.234,
+   0.246,
+   0.258,
+   0.235,
+   0.261
+  ],
+  "slip_median_m_s": 0.043107023083672494,
+  "slip_p90_m_s": 0.10506122140317932,
+  "frac_contact_slipping_gt_2cm_s": 0.9044222539229672,
+  "frac_contact_slipping_gt_5cm_s": 0.38373751783166904,
+  "stance_frac": [
+   0.556,
+   0.436,
+   0.514,
+   0.482,
+   0.372,
+   0.588
+  ],
+  "foot_y_range_body_m": [
+   0.32,
+   0.282,
+   0.282,
+   0.305,
+   0.276,
+   0.297
+  ],
+  "foot_x_range_body_m": [
+   0.079,
+   0.076,
+   0.045,
+   0.068,
+   0.068,
+   0.061
+  ]
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "floor": "linoleum",
+  "t3m": 8.26,
+  "v_body_5_15": 0.384,
+  "median_stance_stride_m": [
+   0.054,
+   0.104,
+   0.175,
+   0.217,
+   0.139,
+   0.141
+  ],
+  "slip_median_m_s": 0.06249244659853309,
+  "slip_p90_m_s": 0.1957434310141449,
+  "frac_contact_slipping_gt_2cm_s": 0.8998548621190131,
+  "frac_contact_slipping_gt_5cm_s": 0.590711175616836,
+  "stance_frac": [
+   0.526,
+   0.42,
+   0.546,
+   0.492,
+   0.402,
+   0.578
+  ],
+  "foot_y_range_body_m": [
+   0.323,
+   0.286,
+   0.283,
+   0.309,
+   0.287,
+   0.293
+  ],
+  "foot_x_range_body_m": [
+   0.082,
+   0.071,
+   0.06,
+   0.072,
+   0.055,
+   0.067
+  ]
+ },
+ {
+  "run": "race24-contact-seeded-forever",
+  "floor": "carpet",
+  "t3m": 9.200000000000001,
+  "v_body_5_15": 0.356,
+  "median_stance_stride_m": [
+   0.29,
+   0.24,
+   0.252,
+   0.274,
+   0.237,
+   0.262
+  ],
+  "slip_median_m_s": 0.03958080538546628,
+  "slip_p90_m_s": 0.10674590703706928,
+  "frac_contact_slipping_gt_2cm_s": 0.8995568685376661,
+  "frac_contact_slipping_gt_5cm_s": 0.35081240768094535,
+  "stance_frac": [
+   0.552,
+   0.43,
+   0.494,
+   0.462,
+   0.356,
+   0.576
+  ],
+  "foot_y_range_body_m": [
+   0.322,
+   0.296,
+   0.281,
+   0.311,
+   0.286,
+   0.298
+  ],
+  "foot_x_range_body_m": [
+   0.082,
+   0.073,
+   0.049,
+   0.076,
+   0.068,
+   0.056
+  ]
+ }
+]

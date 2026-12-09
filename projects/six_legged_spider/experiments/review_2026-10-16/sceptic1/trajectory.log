@@ -1,0 +1,23 @@
+132 rollouts
+== race24-legs-forever best-so-far genomes (training layout 0 vs 15 other layouts, 15 s)
+gen300_best  gen  286 train 4.942 | rugged layout0 fit 4.795 fwd 4.800 t3m 9.54 | others fit 4.258+-0.373 fwd 4.733 t3m med 9.68 legs<1cm 9/15 body<2cm 3/15 | smooth fit flat 4.821/9.48s lino 5.264/8.62s carp 4.887/9.36s | 4-floor unseen mean 4.808
+gen500_best  gen  470 train 5.150 | rugged layout0 fit 5.016 fwd 5.030 t3m 9.10 | others fit 3.973+-0.255 fwd 4.934 t3m med 9.28 legs<1cm 12/15 body<2cm 13/15 | smooth fit flat 4.997/9.14s lino 5.481/8.36s carp 5.108/9.02s | 4-floor unseen mean 4.890
+gen1000_best gen  954 train 5.195 | rugged layout0 fit 5.024 fwd 5.038 t3m 9.06 | others fit 3.934+-0.382 fwd 4.909 t3m med 9.40 legs<1cm 15/15 body<2cm 10/15 | smooth fit flat 5.066/9.06s lino 5.531/8.28s carp 5.156/8.96s | 4-floor unseen mean 4.922
+gen2000_best gen 1969 train 5.219 | rugged layout0 fit 5.069 fwd 5.074 t3m 9.06 | others fit 3.869+-0.285 fwd 4.935 t3m med 9.28 legs<1cm 15/15 body<2cm 12/15 | smooth fit flat 5.089/9.02s lino 5.590/8.24s carp 5.128/9.00s | 4-floor unseen mean 4.919
+== winner's curse (4 training floors, layout 0)
+  race24-cpg wc_champion  4-floor 4.422  flat 4.360 lino 4.755 carp 4.386 rugg 4.188
+  race24-cpg wc_nb0       4-floor 4.283  flat 4.360 lino 4.755 carp 4.384 rugg 3.632
+  race24-cpg wc_nb1       4-floor 4.147  flat 4.364 lino 4.753 carp 4.384 rugg 3.088
+  race24-cpg wc_nb2       4-floor 4.277  flat 4.361 lino 4.750 carp 4.385 rugg 3.613
+  race24-cpg wc_nb3       4-floor 4.271  flat 4.357 lino 4.753 carp 4.385 rugg 3.588
+  race24-cpg wc_nb4       4-floor 4.284  flat 4.363 lino 4.753 carp 4.385 rugg 3.635
+  race24-cpg wc_nb5       4-floor 4.286  flat 4.362 lino 4.756 carp 4.385 rugg 3.643
+  race24-cpg: champion 4.422 vs neighbours 4.258 +- 0.050 -> +0.164
+  race24-legs-forever wc_champion  4-floor 5.227  flat 5.093 lino 5.581 carp 5.165 rugg 5.068
+  race24-legs-forever wc_nb0       4-floor 4.799  flat 5.078 lino 4.495 carp 5.163 rugg 4.460
+  race24-legs-forever wc_nb1       4-floor 4.414  flat 4.375 lino 4.341 carp 4.610 rugg 4.331
+  race24-legs-forever wc_nb2       4-floor 5.060  flat 5.081 lino 5.557 carp 5.155 rugg 4.446
+  race24-legs-forever wc_nb3       4-floor 4.673  flat 4.505 lino 5.041 carp 4.657 rugg 4.489
+  race24-legs-forever wc_nb4       4-floor 4.802  flat 5.104 lino 5.050 carp 4.617 rugg 4.436
+  race24-legs-forever wc_nb5       4-floor 4.869  flat 5.101 lino 5.014 carp 5.177 rugg 4.185
+  race24-legs-forever: champion 5.227 vs neighbours 4.770 +- 0.196 -> +0.457

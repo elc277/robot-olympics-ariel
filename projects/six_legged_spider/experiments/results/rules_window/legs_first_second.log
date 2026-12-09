@@ -1,0 +1,6 @@
+race-cpg-24 from_start False first-second: courses with gap<1cm 4 with contact 2 mean knocks 0.16666666666666666 min cm -1.04
+   judged legs% (window as run sets) 7.69 judged closest cm -1.71 | from t=0: legs% 6.11 closest cm -1.71 mean window steps 200.16666666666666
+race-cpg-short from_start False first-second: courses with gap<1cm 12 with contact 12 mean knocks 2.0 min cm -0.33
+   judged legs% (window as run sets) 7.47 judged closest cm -1.22 | from t=0: legs% 9.02 closest cm -1.22 mean window steps 185.33333333333334
+race-ds-legs-forever from_start True first-second: courses with gap<1cm 11 with contact 7 mean knocks 0.5833333333333334 min cm -0.9
+   judged legs% (window as run sets) 11.64 judged closest cm -1.78 | from t=0: legs% 11.64 closest cm -1.78 mean window steps 158.75

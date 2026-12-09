@@ -1,0 +1,16 @@
+== baseline: rows with legs < 1.2 cm or body too low (scenario fields: friction_scale, servo_scale, extra_delay, extra_payload, phase)
+  linoleum       scen# 8 fs=0.91 ss=1.06 dl=0.013 pl=0.07 ph=0.70  legs 1.19 cm  too_low 0.0000  lowest 2.62 cm  3m 9.8 s
+  rugged_carpet  scen# 1 fs=0.84 ss=1.04 dl=0.019 pl=0.09 ph=0.35  legs 4.91 cm  too_low 0.0014  lowest 1.88 cm  3m 11.0 s
+  rugged_carpet  scen# 2 fs=1.20 ss=0.90 dl=0.026 pl=0.07 ph=0.97  legs 1.75 cm  too_low 0.0041  lowest 1.67 cm  3m 12.82 s
+  rugged_carpet  scen# 7 fs=1.05 ss=0.95 dl=0.038 pl=0.14 ph=0.43  legs 2.81 cm  too_low 0.0007  lowest 2.00 cm  3m 13.0 s
+  TOTAL held-out: too_low 3 of 36, lowest 1.67 cm, legs min 1.19 cm, median 3 m lin/car/rug [10.57, 11.24, 12.12]
+== noslew: rows with legs < 1.2 cm or body too low (scenario fields: friction_scale, servo_scale, extra_delay, extra_payload, phase)
+  linoleum       scen# 5 fs=1.08 ss=0.85 dl=0.018 pl=0.09 ph=0.20  legs 1.12 cm  too_low 0.0000  lowest 2.45 cm  3m 10.52 s
+  linoleum       scen# 8 fs=0.91 ss=1.06 dl=0.013 pl=0.07 ph=0.70  legs -0.28 cm  too_low 0.0000  lowest 2.60 cm  3m 9.0 s
+  linoleum       scen# 9 fs=0.86 ss=1.00 dl=0.023 pl=0.05 ph=0.73  legs -0.17 cm  too_low 0.0000  lowest 2.46 cm  3m 9.26 s
+  linoleum       scen#11 fs=1.09 ss=1.02 dl=0.017 pl=0.00 ph=0.79  legs 1.16 cm  too_low 0.0000  lowest 2.66 cm  3m 9.18 s
+  carpet         scen# 8 fs=0.91 ss=1.06 dl=0.013 pl=0.07 ph=0.70  legs -0.10 cm  too_low 0.0000  lowest 3.18 cm  3m 9.76 s
+  carpet         scen# 9 fs=0.86 ss=1.00 dl=0.023 pl=0.05 ph=0.73  legs 0.45 cm  too_low 0.0000  lowest 3.09 cm  3m 9.94 s
+  rugged_carpet  scen# 8 fs=0.91 ss=1.06 dl=0.013 pl=0.07 ph=0.70  legs -0.25 cm  too_low 0.0014  lowest 1.92 cm  3m 10.040000000000001 s
+  rugged_carpet  scen# 9 fs=0.86 ss=1.00 dl=0.023 pl=0.05 ph=0.73  legs 0.15 cm  too_low 0.0000  lowest 2.82 cm  3m 10.18 s
+  TOTAL held-out: too_low 1 of 36, lowest 1.92 cm, legs min -0.28 cm, median 3 m lin/car/rug [9.67, 10.26, 10.88]

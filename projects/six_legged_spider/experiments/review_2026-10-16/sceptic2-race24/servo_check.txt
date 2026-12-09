@@ -1,0 +1,24 @@
+runs/race24-legs-forever on flat: forward 5.100 m, fitness 5.093, steps 750 qlog 750
+  hips: cmd p2p 3.112 rad, joint p2p 0.609 rad (20%), slew-limited ticks 76%, at +-pi/2 0% of ticks, max |qvel| 1.55 rad/s (limit 5.82)
+  knees: cmd p2p 2.586 rad, joint p2p 0.413 rad (16%), slew-limited ticks 57%, at +-pi/2 0% of ticks, max |qvel| 1.58 rad/s (limit 5.82)
+  hip L1 command freq ~0.75 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.60)
+runs/race24-legs-forever on linoleum: forward 5.584 m, fitness 5.581, steps 750 qlog 750
+  hips: cmd p2p 3.115 rad, joint p2p 0.599 rad (19%), slew-limited ticks 76%, at +-pi/2 0% of ticks, max |qvel| 1.55 rad/s (limit 5.82)
+  knees: cmd p2p 2.609 rad, joint p2p 0.393 rad (15%), slew-limited ticks 59%, at +-pi/2 0% of ticks, max |qvel| 1.62 rad/s (limit 5.82)
+  hip L1 command freq ~0.75 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.65)
+runs/race24-cpg on flat: forward 4.368 m, fitness 4.360, steps 750 qlog 750
+  hips: cmd p2p 2.599 rad, joint p2p 0.489 rad (19%), slew-limited ticks 42%, at +-pi/2 0% of ticks, max |qvel| 1.47 rad/s (limit 5.82)
+  knees: cmd p2p 2.274 rad, joint p2p 0.316 rad (14%), slew-limited ticks 35%, at +-pi/2 20% of ticks, max |qvel| 1.13 rad/s (limit 5.82)
+  hip L1 command freq ~0.83 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.70)
+runs/race24-cpg on linoleum: forward 4.757 m, fitness 4.755, steps 750 qlog 750
+  hips: cmd p2p 2.599 rad, joint p2p 0.478 rad (18%), slew-limited ticks 42%, at +-pi/2 0% of ticks, max |qvel| 1.46 rad/s (limit 5.82)
+  knees: cmd p2p 2.274 rad, joint p2p 0.292 rad (13%), slew-limited ticks 35%, at +-pi/2 20% of ticks, max |qvel| 1.38 rad/s (limit 5.82)
+  hip L1 command freq ~0.83 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.74)
+runs/fast-l-robust on flat: forward 4.047 m, fitness 4.043, steps 750 qlog 750
+  hips: cmd p2p 2.570 rad, joint p2p 0.442 rad (17%), slew-limited ticks 61%, at +-pi/2 0% of ticks, max |qvel| 1.39 rad/s (limit 5.82)
+  knees: cmd p2p 2.187 rad, joint p2p 0.273 rad (12%), slew-limited ticks 56%, at +-pi/2 25% of ticks, max |qvel| 1.32 rad/s (limit 5.82)
+  hip L1 command freq ~0.92 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.97)
+runs/fast-l-robust on linoleum: forward 4.454 m, fitness 4.451, steps 750 qlog 750
+  hips: cmd p2p 2.570 rad, joint p2p 0.446 rad (17%), slew-limited ticks 61%, at +-pi/2 0% of ticks, max |qvel| 1.36 rad/s (limit 5.82)
+  knees: cmd p2p 2.187 rad, joint p2p 0.262 rad (12%), slew-limited ticks 56%, at +-pi/2 25% of ticks, max |qvel| 1.32 rad/s (limit 5.82)
+  hip L1 command freq ~0.92 Hz; joint L1 hip lag vs command: 780 ms (max corr 0.98)

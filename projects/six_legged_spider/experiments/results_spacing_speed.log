@@ -1,0 +1,1560 @@
+
+=== speed-ariel-thigh0-spine0: hexapod.evolve --name speed-ariel-thigh0-spine0 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 0
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh0-spine0
+gen     0  best -0.414  mean -3.785  champion -0.414  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +0.280  mean -3.468  champion +0.280  sigma 0.233  restart 0 pop 24  [5 s]  * new champion
+gen     2  best +0.519  mean -1.448  champion +0.519  sigma 0.223  restart 0 pop 24  [7 s]  * new champion
+gen     3  best +0.180  mean -1.960  champion +0.519  sigma 0.224  restart 0 pop 24  [8 s]
+gen     4  best +0.376  mean -1.610  champion +0.519  sigma 0.234  restart 0 pop 24  [9 s]
+gen     5  best +0.346  mean -0.688  champion +0.519  sigma 0.240  restart 0 pop 24  [11 s]
+gen     6  best +0.478  mean -1.027  champion +0.519  sigma 0.246  restart 0 pop 24  [12 s]
+gen     7  best +0.704  mean -0.758  champion +0.704  sigma 0.259  restart 0 pop 24  [13 s]  * new champion
+gen     8  best +0.502  mean -0.416  champion +0.704  sigma 0.267  restart 0 pop 24  [15 s]
+gen     9  best +0.536  mean -1.180  champion +0.704  sigma 0.279  restart 0 pop 24  [16 s]
+gen    10  best +0.550  mean -0.297  champion +0.704  sigma 0.287  restart 0 pop 24  [18 s]
+gen    11  best +0.496  mean -1.108  champion +0.704  sigma 0.294  restart 0 pop 24  [19 s]
+gen    12  best +0.508  mean -0.889  champion +0.704  sigma 0.286  restart 0 pop 24  [21 s]
+gen    13  best +0.574  mean -0.306  champion +0.704  sigma 0.287  restart 0 pop 24  [22 s]
+gen    14  best +0.721  mean -0.898  champion +0.721  sigma 0.287  restart 0 pop 24  [24 s]  * new champion
+gen    15  best +0.498  mean -1.454  champion +0.721  sigma 0.276  restart 0 pop 24  [25 s]
+gen    16  best +0.654  mean +0.138  champion +0.721  sigma 0.263  restart 0 pop 24  [26 s]
+gen    17  best +0.837  mean -0.171  champion +0.837  sigma 0.262  restart 0 pop 24  [28 s]  * new champion
+gen    18  best +0.758  mean -0.100  champion +0.837  sigma 0.256  restart 0 pop 24  [29 s]
+gen    19  best +1.069  mean -0.374  champion +1.069  sigma 0.256  restart 0 pop 24  [31 s]  * new champion
+gen    20  best +0.675  mean -0.572  champion +1.069  sigma 0.250  restart 0 pop 24  [32 s]
+gen    21  best +0.816  mean +0.304  champion +1.069  sigma 0.250  restart 0 pop 24  [34 s]
+gen    22  best +0.807  mean +0.070  champion +1.069  sigma 0.254  restart 0 pop 24  [36 s]
+gen    23  best +1.016  mean -0.657  champion +1.069  sigma 0.254  restart 0 pop 24  [37 s]
+gen    24  best +1.068  mean +0.310  champion +1.069  sigma 0.260  restart 0 pop 24  [39 s]
+gen    25  best +0.971  mean -0.520  champion +1.069  sigma 0.255  restart 0 pop 24  [40 s]
+gen    26  best +0.992  mean +0.200  champion +1.069  sigma 0.248  restart 0 pop 24  [42 s]
+gen    27  best +1.364  mean +0.496  champion +1.364  sigma 0.240  restart 0 pop 24  [43 s]  * new champion
+gen    28  best +0.993  mean -0.407  champion +1.364  sigma 0.231  restart 0 pop 24  [45 s]
+gen    29  best +1.119  mean +0.342  champion +1.364  sigma 0.230  restart 0 pop 24  [46 s]
+gen    30  best +1.319  mean +0.663  champion +1.364  sigma 0.228  restart 0 pop 24  [48 s]
+gen    31  best +1.392  mean -0.263  champion +1.392  sigma 0.235  restart 0 pop 24  [49 s]  * new champion
+gen    32  best +1.302  mean +0.139  champion +1.392  sigma 0.243  restart 0 pop 24  [51 s]
+gen    33  best +1.362  mean +0.378  champion +1.392  sigma 0.242  restart 0 pop 24  [53 s]
+gen    34  best +1.200  mean +0.402  champion +1.392  sigma 0.243  restart 0 pop 24  [54 s]
+gen    35  best +1.278  mean +0.401  champion +1.392  sigma 0.251  restart 0 pop 24  [56 s]
+gen    36  best +1.266  mean +0.433  champion +1.392  sigma 0.251  restart 0 pop 24  [57 s]
+gen    37  best +1.299  mean +0.398  champion +1.392  sigma 0.241  restart 0 pop 24  [59 s]
+gen    38  best +1.288  mean +0.367  champion +1.392  sigma 0.224  restart 0 pop 24  [60 s]
+gen    39  best +1.367  mean +0.619  champion +1.392  sigma 0.215  restart 0 pop 24  [62 s]
+gen    40  best +1.606  mean +0.491  champion +1.606  sigma 0.203  restart 0 pop 24  [63 s]  * new champion
+gen    41  best +1.331  mean +0.503  champion +1.606  sigma 0.199  restart 0 pop 24  [65 s]
+gen    42  best +1.474  mean +0.914  champion +1.606  sigma 0.195  restart 0 pop 24  [66 s]
+gen    43  best +1.491  mean +0.296  champion +1.606  sigma 0.185  restart 0 pop 24  [68 s]
+gen    44  best +1.612  mean +0.999  champion +1.612  sigma 0.174  restart 0 pop 24  [70 s]  * new champion
+gen    45  best +1.489  mean +0.868  champion +1.612  sigma 0.176  restart 0 pop 24  [71 s]
+gen    46  best +1.532  mean +0.717  champion +1.612  sigma 0.178  restart 0 pop 24  [73 s]
+gen    47  best +1.553  mean +0.567  champion +1.612  sigma 0.183  restart 0 pop 24  [74 s]
+gen    48  best +1.607  mean +0.814  champion +1.612  sigma 0.188  restart 0 pop 24  [76 s]
+gen    49  best +1.499  mean +0.028  champion +1.612  sigma 0.197  restart 0 pop 24  [78 s]
+gen    50  best +1.452  mean +0.480  champion +1.612  sigma 0.206  restart 0 pop 24  [79 s]
+gen    51  best +1.558  mean +0.811  champion +1.612  sigma 0.200  restart 0 pop 24  [81 s]
+gen    52  best +1.551  mean +0.795  champion +1.612  sigma 0.190  restart 0 pop 24  [82 s]
+gen    53  best +1.708  mean +0.687  champion +1.708  sigma 0.182  restart 0 pop 24  [84 s]  * new champion
+gen    54  best +1.725  mean +0.417  champion +1.725  sigma 0.174  restart 0 pop 24  [86 s]  * new champion
+gen    55  best +1.449  mean +0.610  champion +1.725  sigma 0.168  restart 0 pop 24  [87 s]
+gen    56  best +1.649  mean +0.770  champion +1.725  sigma 0.161  restart 0 pop 24  [89 s]
+gen    57  best +1.679  mean +1.077  champion +1.725  sigma 0.151  restart 0 pop 24  [91 s]
+gen    58  best +1.706  mean +1.182  champion +1.725  sigma 0.144  restart 0 pop 24  [92 s]
+gen    59  best +1.643  mean +1.255  champion +1.725  sigma 0.139  restart 0 pop 24  [94 s]
+gen    60  best +1.663  mean +1.183  champion +1.725  sigma 0.139  restart 0 pop 24  [96 s]
+gen    61  best +1.763  mean +1.185  champion +1.763  sigma 0.140  restart 0 pop 24  [97 s]  * new champion
+gen    62  best +1.781  mean +1.337  champion +1.781  sigma 0.143  restart 0 pop 24  [99 s]  * new champion
+gen    63  best +1.833  mean +1.309  champion +1.833  sigma 0.146  restart 0 pop 24  [100 s]  * new champion
+gen    64  best +1.985  mean +1.249  champion +1.985  sigma 0.145  restart 0 pop 24  [102 s]  * new champion
+gen    65  best +1.892  mean +1.104  champion +1.985  sigma 0.142  restart 0 pop 24  [104 s]
+gen    66  best +1.943  mean +0.884  champion +1.985  sigma 0.141  restart 0 pop 24  [105 s]
+gen    67  best +1.826  mean +1.044  champion +1.985  sigma 0.135  restart 0 pop 24  [107 s]
+gen    68  best +1.877  mean +1.191  champion +1.985  sigma 0.126  restart 0 pop 24  [109 s]
+gen    69  best +1.939  mean +1.594  champion +1.985  sigma 0.123  restart 0 pop 24  [110 s]
+gen    70  best +1.990  mean +1.584  champion +1.990  sigma 0.118  restart 0 pop 24  [112 s]  * new champion
+gen    71  best +1.871  mean +1.545  champion +1.990  sigma 0.114  restart 0 pop 24  [114 s]
+gen    72  best +2.008  mean +1.583  champion +2.008  sigma 0.111  restart 0 pop 24  [115 s]  * new champion
+gen    73  best +1.956  mean +1.563  champion +2.008  sigma 0.104  restart 0 pop 24  [117 s]
+gen    74  best +2.015  mean +1.567  champion +2.015  sigma 0.099  restart 0 pop 24  [118 s]  * new champion
+gen    75  best +1.952  mean +1.600  champion +2.015  sigma 0.095  restart 0 pop 24  [120 s]
+gen    76  best +1.960  mean +1.759  champion +2.015  sigma 0.091  restart 0 pop 24  [122 s]
+gen    77  best +2.027  mean +1.704  champion +2.027  sigma 0.087  restart 0 pop 24  [123 s]  * new champion
+gen    78  best +2.022  mean +1.714  champion +2.027  sigma 0.086  restart 0 pop 24  [125 s]
+gen    79  best +2.046  mean +1.770  champion +2.046  sigma 0.083  restart 0 pop 24  [127 s]  * new champion
+gen    80  best +2.077  mean +1.783  champion +2.077  sigma 0.080  restart 0 pop 24  [128 s]  * new champion
+gen    81  best +2.150  mean +1.845  champion +2.150  sigma 0.078  restart 0 pop 24  [130 s]  * new champion
+gen    82  best +2.038  mean +1.856  champion +2.150  sigma 0.079  restart 0 pop 24  [131 s]
+gen    83  best +2.093  mean +1.918  champion +2.150  sigma 0.076  restart 0 pop 24  [133 s]
+gen    84  best +2.074  mean +1.862  champion +2.150  sigma 0.073  restart 0 pop 24  [135 s]
+gen    85  best +2.067  mean +1.945  champion +2.150  sigma 0.071  restart 0 pop 24  [136 s]
+gen    86  best +2.094  mean +1.873  champion +2.150  sigma 0.074  restart 0 pop 24  [138 s]
+gen    87  best +2.124  mean +1.827  champion +2.150  sigma 0.075  restart 0 pop 24  [140 s]
+gen    88  best +2.149  mean +1.848  champion +2.150  sigma 0.077  restart 0 pop 24  [141 s]
+gen    89  best +2.136  mean +1.779  champion +2.150  sigma 0.078  restart 0 pop 24  [143 s]
+gen    90  best +2.123  mean +1.932  champion +2.150  sigma 0.077  restart 0 pop 24  [144 s]
+gen    91  best +2.098  mean +1.838  champion +2.150  sigma 0.075  restart 0 pop 24  [146 s]
+gen    92  best +2.125  mean +1.804  champion +2.150  sigma 0.075  restart 0 pop 24  [147 s]
+gen    93  best +2.061  mean +1.922  champion +2.150  sigma 0.075  restart 0 pop 24  [149 s]
+gen    94  best +2.035  mean +1.782  champion +2.150  sigma 0.077  restart 0 pop 24  [151 s]
+gen    95  best +2.106  mean +1.800  champion +2.150  sigma 0.076  restart 0 pop 24  [152 s]
+gen    96  best +2.111  mean +1.953  champion +2.150  sigma 0.073  restart 0 pop 24  [154 s]
+gen    97  best +2.131  mean +1.989  champion +2.150  sigma 0.069  restart 0 pop 24  [156 s]
+gen    98  best +2.145  mean +1.979  champion +2.150  sigma 0.068  restart 0 pop 24  [157 s]
+gen    99  best +2.238  mean +2.044  champion +2.238  sigma 0.066  restart 0 pop 24  [159 s]  * new champion
+
+Champion (best_ever): fitness +2.238
+          linoleum: forward +2.521 m in 15.0 s (16.8 cm/s), lateral +0.127 m, yaw +2.5 deg, body >= 2.4 cm above the floor, legs >= 1.2 cm apart
+            carpet: forward +2.193 m in 15.0 s (14.6 cm/s), lateral +0.105 m, yaw +2.5 deg, body >= 2.2 cm above the floor, legs >= 1.2 cm apart
+     rugged_carpet: forward +2.167 m in 15.0 s (14.4 cm/s), lateral +0.057 m, yaw +1.4 deg, body >= 2.0 cm above the floor, legs >= 1.2 cm apart
+Saved to runs/speed-ariel-thigh0-spine0/best.json
+
+=== speed-ariel-thigh0-spine1: hexapod.evolve --name speed-ariel-thigh0-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 1
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh0-spine1
+gen     0  best +0.293  mean -1.087  champion +0.293  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +0.626  mean -0.882  champion +0.626  sigma 0.235  restart 0 pop 24  [6 s]  * new champion
+gen     2  best +0.554  mean -0.480  champion +0.626  sigma 0.233  restart 0 pop 24  [8 s]
+gen     3  best +0.565  mean -0.603  champion +0.626  sigma 0.245  restart 0 pop 24  [10 s]
+gen     4  best +0.695  mean -0.449  champion +0.695  sigma 0.252  restart 0 pop 24  [12 s]  * new champion
+gen     5  best +0.671  mean -0.279  champion +0.695  sigma 0.278  restart 0 pop 24  [14 s]
+gen     6  best +0.973  mean -0.259  champion +0.973  sigma 0.286  restart 0 pop 24  [16 s]  * new champion
+gen     7  best +0.905  mean -0.521  champion +0.973  sigma 0.287  restart 0 pop 24  [18 s]
+gen     8  best +1.300  mean -0.377  champion +1.300  sigma 0.287  restart 0 pop 24  [19 s]  * new champion
+gen     9  best +0.946  mean +0.057  champion +1.300  sigma 0.295  restart 0 pop 24  [21 s]
+gen    10  best +0.873  mean -0.154  champion +1.300  sigma 0.304  restart 0 pop 24  [23 s]
+gen    11  best +1.426  mean +0.051  champion +1.426  sigma 0.310  restart 0 pop 24  [25 s]  * new champion
+gen    12  best +1.287  mean +0.332  champion +1.426  sigma 0.304  restart 0 pop 24  [27 s]
+gen    13  best +0.849  mean -0.361  champion +1.426  sigma 0.304  restart 0 pop 24  [29 s]
+gen    14  best +1.030  mean -0.194  champion +1.426  sigma 0.288  restart 0 pop 24  [30 s]
+gen    15  best +0.917  mean -0.258  champion +1.426  sigma 0.283  restart 0 pop 24  [32 s]
+gen    16  best +0.896  mean -0.020  champion +1.426  sigma 0.285  restart 0 pop 24  [34 s]
+gen    17  best +0.799  mean +0.074  champion +1.426  sigma 0.284  restart 0 pop 24  [36 s]
+gen    18  best +1.023  mean +0.151  champion +1.426  sigma 0.296  restart 0 pop 24  [38 s]
+gen    19  best +0.960  mean +0.194  champion +1.426  sigma 0.295  restart 0 pop 24  [40 s]
+gen    20  best +1.131  mean +0.031  champion +1.426  sigma 0.298  restart 0 pop 24  [42 s]
+gen    21  best +1.249  mean +0.086  champion +1.426  sigma 0.290  restart 0 pop 24  [44 s]
+gen    22  best +1.157  mean +0.392  champion +1.426  sigma 0.280  restart 0 pop 24  [46 s]
+gen    23  best +1.325  mean +0.482  champion +1.426  sigma 0.266  restart 0 pop 24  [48 s]
+gen    24  best +1.238  mean +0.016  champion +1.426  sigma 0.248  restart 0 pop 24  [49 s]
+gen    25  best +1.252  mean +0.694  champion +1.426  sigma 0.236  restart 0 pop 24  [51 s]
+gen    26  best +1.332  mean +0.219  champion +1.426  sigma 0.229  restart 0 pop 24  [53 s]
+gen    27  best +1.297  mean +0.473  champion +1.426  sigma 0.217  restart 0 pop 24  [55 s]
+gen    28  best +1.406  mean +0.456  champion +1.426  sigma 0.212  restart 0 pop 24  [57 s]
+gen    29  best +1.481  mean +0.521  champion +1.481  sigma 0.212  restart 0 pop 24  [58 s]  * new champion
+gen    30  best +1.498  mean +0.719  champion +1.498  sigma 0.208  restart 0 pop 24  [60 s]  * new champion
+gen    31  best +1.458  mean +0.966  champion +1.498  sigma 0.206  restart 0 pop 24  [62 s]
+gen    32  best +1.555  mean +0.340  champion +1.555  sigma 0.208  restart 0 pop 24  [64 s]  * new champion
+gen    33  best +1.502  mean +0.613  champion +1.555  sigma 0.201  restart 0 pop 24  [66 s]
+gen    34  best +1.612  mean +1.199  champion +1.612  sigma 0.191  restart 0 pop 24  [67 s]  * new champion
+gen    35  best +1.681  mean +1.085  champion +1.681  sigma 0.178  restart 0 pop 24  [69 s]  * new champion
+gen    36  best +1.727  mean +1.122  champion +1.727  sigma 0.167  restart 0 pop 24  [71 s]  * new champion
+gen    37  best +1.669  mean +1.178  champion +1.727  sigma 0.155  restart 0 pop 24  [73 s]
+gen    38  best +1.702  mean +1.414  champion +1.727  sigma 0.142  restart 0 pop 24  [74 s]
+gen    39  best +1.765  mean +1.472  champion +1.765  sigma 0.139  restart 0 pop 24  [76 s]  * new champion
+gen    40  best +1.814  mean +1.417  champion +1.814  sigma 0.140  restart 0 pop 24  [78 s]  * new champion
+gen    41  best +1.791  mean +1.505  champion +1.814  sigma 0.135  restart 0 pop 24  [80 s]
+gen    42  best +1.773  mean +1.589  champion +1.814  sigma 0.132  restart 0 pop 24  [81 s]
+gen    43  best +1.788  mean +1.427  champion +1.814  sigma 0.128  restart 0 pop 24  [83 s]
+gen    44  best +1.917  mean +1.495  champion +1.917  sigma 0.124  restart 0 pop 24  [85 s]  * new champion
+gen    45  best +1.868  mean +1.484  champion +1.917  sigma 0.118  restart 0 pop 24  [87 s]
+gen    46  best +1.992  mean +1.171  champion +1.992  sigma 0.116  restart 0 pop 24  [88 s]  * new champion
+gen    47  best +1.911  mean +1.720  champion +1.992  sigma 0.112  restart 0 pop 24  [90 s]
+gen    48  best +2.045  mean +1.593  champion +2.045  sigma 0.109  restart 0 pop 24  [92 s]  * new champion
+gen    49  best +1.953  mean +1.440  champion +2.045  sigma 0.108  restart 0 pop 24  [94 s]
+gen    50  best +2.024  mean +1.721  champion +2.045  sigma 0.107  restart 0 pop 24  [96 s]
+gen    51  best +1.981  mean +1.631  champion +2.045  sigma 0.103  restart 0 pop 24  [97 s]
+gen    52  best +2.049  mean +1.757  champion +2.049  sigma 0.101  restart 0 pop 24  [99 s]  * new champion
+gen    53  best +2.061  mean +1.485  champion +2.061  sigma 0.101  restart 0 pop 24  [101 s]  * new champion
+gen    54  best +2.061  mean +1.732  champion +2.061  sigma 0.099  restart 0 pop 24  [103 s]  * new champion
+gen    55  best +2.024  mean +1.734  champion +2.061  sigma 0.094  restart 0 pop 24  [105 s]
+gen    56  best +2.061  mean +1.073  champion +2.061  sigma 0.091  restart 0 pop 24  [107 s]  * new champion
+gen    57  best +2.144  mean +1.834  champion +2.144  sigma 0.087  restart 0 pop 24  [109 s]  * new champion
+gen    58  best +2.109  mean +1.787  champion +2.144  sigma 0.086  restart 0 pop 24  [111 s]
+gen    59  best +2.110  mean +1.368  champion +2.144  sigma 0.086  restart 0 pop 24  [112 s]
+gen    60  best +2.174  mean +1.842  champion +2.174  sigma 0.086  restart 0 pop 24  [114 s]  * new champion
+gen    61  best +2.053  mean +1.922  champion +2.174  sigma 0.084  restart 0 pop 24  [116 s]
+gen    62  best +2.152  mean +1.868  champion +2.174  sigma 0.085  restart 0 pop 24  [117 s]
+gen    63  best +2.142  mean +1.975  champion +2.174  sigma 0.084  restart 0 pop 24  [119 s]
+gen    64  best +2.157  mean +1.931  champion +2.174  sigma 0.085  restart 0 pop 24  [121 s]
+gen    65  best +2.199  mean +1.846  champion +2.199  sigma 0.084  restart 0 pop 24  [122 s]  * new champion
+gen    66  best +2.162  mean +1.870  champion +2.199  sigma 0.084  restart 0 pop 24  [124 s]
+gen    67  best +2.225  mean +1.942  champion +2.225  sigma 0.083  restart 0 pop 24  [126 s]  * new champion
+gen    68  best +2.128  mean +1.882  champion +2.225  sigma 0.086  restart 0 pop 24  [128 s]
+gen    69  best +2.212  mean +2.000  champion +2.225  sigma 0.082  restart 0 pop 24  [129 s]
+gen    70  best +2.164  mean +1.835  champion +2.225  sigma 0.078  restart 0 pop 24  [131 s]
+gen    71  best +2.186  mean +1.963  champion +2.225  sigma 0.074  restart 0 pop 24  [133 s]
+gen    72  best +2.209  mean +2.085  champion +2.225  sigma 0.072  restart 0 pop 24  [135 s]
+gen    73  best +2.157  mean +2.047  champion +2.225  sigma 0.070  restart 0 pop 24  [136 s]
+gen    74  best +2.229  mean +2.073  champion +2.229  sigma 0.069  restart 0 pop 24  [138 s]  * new champion
+gen    75  best +2.252  mean +2.076  champion +2.252  sigma 0.067  restart 0 pop 24  [140 s]  * new champion
+gen    76  best +2.266  mean +2.114  champion +2.266  sigma 0.068  restart 0 pop 24  [141 s]  * new champion
+gen    77  best +2.225  mean +2.098  champion +2.266  sigma 0.066  restart 0 pop 24  [143 s]
+gen    78  best +2.259  mean +2.080  champion +2.266  sigma 0.066  restart 0 pop 24  [145 s]
+gen    79  best +2.237  mean +2.066  champion +2.266  sigma 0.063  restart 0 pop 24  [147 s]
+gen    80  best +2.266  mean +2.187  champion +2.266  sigma 0.057  restart 0 pop 24  [148 s]  * new champion
+gen    81  best +2.266  mean +2.176  champion +2.266  sigma 0.053  restart 0 pop 24  [150 s]  * new champion
+gen    82  best +2.269  mean +2.174  champion +2.269  sigma 0.050  restart 0 pop 24  [152 s]  * new champion
+gen    83  best +2.287  mean +2.193  champion +2.287  sigma 0.046  restart 0 pop 24  [154 s]  * new champion
+gen    84  best +2.265  mean +2.201  champion +2.287  sigma 0.044  restart 0 pop 24  [155 s]
+gen    85  best +2.296  mean +2.220  champion +2.296  sigma 0.042  restart 0 pop 24  [157 s]  * new champion
+gen    86  best +2.286  mean +2.199  champion +2.296  sigma 0.044  restart 0 pop 24  [159 s]
+gen    87  best +2.306  mean +2.196  champion +2.306  sigma 0.045  restart 0 pop 24  [161 s]  * new champion
+gen    88  best +2.295  mean +2.176  champion +2.306  sigma 0.047  restart 0 pop 24  [162 s]
+gen    89  best +2.321  mean +2.179  champion +2.321  sigma 0.049  restart 0 pop 24  [164 s]  * new champion
+gen    90  best +2.317  mean +2.165  champion +2.321  sigma 0.049  restart 0 pop 24  [166 s]
+gen    91  best +2.276  mean +2.097  champion +2.321  sigma 0.049  restart 0 pop 24  [168 s]
+gen    92  best +2.303  mean +2.157  champion +2.321  sigma 0.048  restart 0 pop 24  [169 s]
+gen    93  best +2.288  mean +2.133  champion +2.321  sigma 0.045  restart 0 pop 24  [171 s]
+gen    94  best +2.324  mean +2.146  champion +2.324  sigma 0.043  restart 0 pop 24  [173 s]  * new champion
+gen    95  best +2.317  mean +2.194  champion +2.324  sigma 0.041  restart 0 pop 24  [174 s]
+gen    96  best +2.324  mean +2.216  champion +2.324  sigma 0.040  restart 0 pop 24  [176 s]
+gen    97  best +2.311  mean +2.192  champion +2.324  sigma 0.037  restart 0 pop 24  [178 s]
+gen    98  best +2.335  mean +2.197  champion +2.335  sigma 0.035  restart 0 pop 24  [179 s]  * new champion
+gen    99  best +2.315  mean +2.255  champion +2.335  sigma 0.034  restart 0 pop 24  [181 s]
+
+Champion (best_ever): fitness +2.335
+          linoleum: forward +2.696 m in 15.0 s (18.0 cm/s), lateral +0.139 m, yaw +1.9 deg, body >= 2.4 cm above the floor, legs >= 5.7 cm apart
+            carpet: forward +2.291 m in 15.0 s (15.3 cm/s), lateral +0.116 m, yaw +2.4 deg, body >= 2.2 cm above the floor, legs >= 5.1 cm apart
+     rugged_carpet: forward +2.213 m in 15.0 s (14.8 cm/s), lateral +0.098 m, yaw +0.5 deg, body >= 2.1 cm above the floor, legs >= 4.9 cm apart
+Saved to runs/speed-ariel-thigh0-spine1/best.json
+
+=== speed-ariel-thigh0-spine2: hexapod.evolve --name speed-ariel-thigh0-spine2 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 2
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh0-spine2
+gen     0  best +0.302  mean -1.250  champion +0.302  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +0.275  mean -0.506  champion +0.302  sigma 0.236  restart 0 pop 24  [7 s]
+gen     2  best +0.464  mean -0.010  champion +0.464  sigma 0.231  restart 0 pop 24  [8 s]  * new champion
+gen     3  best +0.500  mean +0.032  champion +0.500  sigma 0.227  restart 0 pop 24  [10 s]  * new champion
+gen     4  best +0.745  mean +0.147  champion +0.745  sigma 0.231  restart 0 pop 24  [12 s]  * new champion
+gen     5  best +0.918  mean -0.413  champion +0.918  sigma 0.227  restart 0 pop 24  [14 s]  * new champion
+gen     6  best +0.755  mean -0.031  champion +0.918  sigma 0.229  restart 0 pop 24  [16 s]
+gen     7  best +0.768  mean +0.130  champion +0.918  sigma 0.233  restart 0 pop 24  [18 s]
+gen     8  best +0.860  mean -0.245  champion +0.918  sigma 0.245  restart 0 pop 24  [20 s]
+gen     9  best +0.807  mean -0.626  champion +0.918  sigma 0.252  restart 0 pop 24  [22 s]
+gen    10  best +1.091  mean -0.189  champion +1.091  sigma 0.267  restart 0 pop 24  [24 s]  * new champion
+gen    11  best +1.043  mean -0.536  champion +1.091  sigma 0.281  restart 0 pop 24  [26 s]
+gen    12  best +0.962  mean +0.110  champion +1.091  sigma 0.297  restart 0 pop 24  [28 s]
+gen    13  best +1.044  mean -0.033  champion +1.091  sigma 0.299  restart 0 pop 24  [30 s]
+gen    14  best +1.134  mean -0.279  champion +1.134  sigma 0.275  restart 0 pop 24  [32 s]  * new champion
+gen    15  best +1.082  mean +0.044  champion +1.134  sigma 0.265  restart 0 pop 24  [34 s]
+gen    16  best +1.022  mean -0.103  champion +1.134  sigma 0.258  restart 0 pop 24  [36 s]
+gen    17  best +1.134  mean +0.307  champion +1.134  sigma 0.251  restart 0 pop 24  [38 s]
+gen    18  best +1.263  mean +0.413  champion +1.263  sigma 0.257  restart 0 pop 24  [39 s]  * new champion
+gen    19  best +1.183  mean +0.633  champion +1.263  sigma 0.265  restart 0 pop 24  [41 s]
+gen    20  best +1.168  mean -0.228  champion +1.263  sigma 0.260  restart 0 pop 24  [43 s]
+gen    21  best +1.193  mean +0.802  champion +1.263  sigma 0.251  restart 0 pop 24  [45 s]
+gen    22  best +1.386  mean +0.169  champion +1.386  sigma 0.245  restart 0 pop 24  [47 s]  * new champion
+gen    23  best +1.262  mean +0.105  champion +1.386  sigma 0.228  restart 0 pop 24  [49 s]
+gen    24  best +1.374  mean +0.684  champion +1.386  sigma 0.221  restart 0 pop 24  [51 s]
+gen    25  best +1.279  mean +0.824  champion +1.386  sigma 0.207  restart 0 pop 24  [53 s]
+gen    26  best +1.485  mean +0.370  champion +1.485  sigma 0.210  restart 0 pop 24  [55 s]  * new champion
+gen    27  best +1.429  mean +0.803  champion +1.485  sigma 0.205  restart 0 pop 24  [57 s]
+gen    28  best +1.445  mean +0.903  champion +1.485  sigma 0.201  restart 0 pop 24  [59 s]
+gen    29  best +1.494  mean +0.711  champion +1.494  sigma 0.204  restart 0 pop 24  [61 s]  * new champion
+gen    30  best +1.579  mean +0.915  champion +1.579  sigma 0.199  restart 0 pop 24  [63 s]  * new champion
+gen    31  best +1.682  mean +1.067  champion +1.682  sigma 0.205  restart 0 pop 24  [65 s]  * new champion
+gen    32  best +1.474  mean +0.718  champion +1.682  sigma 0.208  restart 0 pop 24  [67 s]
+gen    33  best +1.562  mean +1.096  champion +1.682  sigma 0.202  restart 0 pop 24  [69 s]
+gen    34  best +1.568  mean +1.087  champion +1.682  sigma 0.193  restart 0 pop 24  [70 s]
+gen    35  best +1.497  mean +1.040  champion +1.682  sigma 0.184  restart 0 pop 24  [72 s]
+gen    36  best +1.643  mean +1.106  champion +1.682  sigma 0.169  restart 0 pop 24  [74 s]
+gen    37  best +1.810  mean +1.339  champion +1.810  sigma 0.163  restart 0 pop 24  [76 s]  * new champion
+gen    38  best +1.657  mean +1.328  champion +1.810  sigma 0.161  restart 0 pop 24  [78 s]
+gen    39  best +1.715  mean +1.288  champion +1.810  sigma 0.157  restart 0 pop 24  [80 s]
+gen    40  best +1.725  mean +1.327  champion +1.810  sigma 0.162  restart 0 pop 24  [82 s]
+gen    41  best +1.683  mean +1.288  champion +1.810  sigma 0.163  restart 0 pop 24  [84 s]
+gen    42  best +1.835  mean +1.435  champion +1.835  sigma 0.155  restart 0 pop 24  [86 s]  * new champion
+gen    43  best +1.720  mean +1.454  champion +1.835  sigma 0.151  restart 0 pop 24  [87 s]
+gen    44  best +1.728  mean +1.403  champion +1.835  sigma 0.141  restart 0 pop 24  [89 s]
+gen    45  best +1.789  mean +1.525  champion +1.835  sigma 0.138  restart 0 pop 24  [91 s]
+gen    46  best +1.789  mean +1.528  champion +1.835  sigma 0.136  restart 0 pop 24  [93 s]
+gen    47  best +1.776  mean +1.560  champion +1.835  sigma 0.136  restart 0 pop 24  [95 s]
+gen    48  best +1.862  mean +1.644  champion +1.862  sigma 0.128  restart 0 pop 24  [97 s]  * new champion
+gen    49  best +1.967  mean +1.627  champion +1.967  sigma 0.123  restart 0 pop 24  [99 s]  * new champion
+gen    50  best +1.983  mean +1.448  champion +1.983  sigma 0.126  restart 0 pop 24  [100 s]  * new champion
+gen    51  best +1.910  mean +1.721  champion +1.983  sigma 0.126  restart 0 pop 24  [102 s]
+gen    52  best +1.975  mean +1.735  champion +1.983  sigma 0.126  restart 0 pop 24  [104 s]
+gen    53  best +1.935  mean +1.661  champion +1.983  sigma 0.120  restart 0 pop 24  [106 s]
+gen    54  best +1.888  mean +1.631  champion +1.983  sigma 0.121  restart 0 pop 24  [108 s]
+gen    55  best +1.947  mean +1.549  champion +1.983  sigma 0.121  restart 0 pop 24  [110 s]
+gen    56  best +1.925  mean +1.575  champion +1.983  sigma 0.116  restart 0 pop 24  [112 s]
+gen    57  best +1.942  mean +1.709  champion +1.983  sigma 0.111  restart 0 pop 24  [113 s]
+gen    58  best +2.005  mean +1.792  champion +2.005  sigma 0.104  restart 0 pop 24  [115 s]  * new champion
+gen    59  best +2.035  mean +1.776  champion +2.035  sigma 0.100  restart 0 pop 24  [117 s]  * new champion
+gen    60  best +1.975  mean +1.827  champion +2.035  sigma 0.094  restart 0 pop 24  [119 s]
+gen    61  best +1.922  mean +1.792  champion +2.035  sigma 0.093  restart 0 pop 24  [121 s]
+gen    62  best +1.950  mean +1.799  champion +2.035  sigma 0.090  restart 0 pop 24  [123 s]
+gen    63  best +2.021  mean +1.887  champion +2.035  sigma 0.088  restart 0 pop 24  [124 s]
+gen    64  best +2.009  mean +1.852  champion +2.035  sigma 0.085  restart 0 pop 24  [126 s]
+gen    65  best +2.049  mean +1.839  champion +2.049  sigma 0.086  restart 0 pop 24  [128 s]  * new champion
+gen    66  best +2.011  mean +1.895  champion +2.049  sigma 0.085  restart 0 pop 24  [130 s]
+gen    67  best +2.041  mean +1.862  champion +2.049  sigma 0.082  restart 0 pop 24  [131 s]
+gen    68  best +1.998  mean +1.869  champion +2.049  sigma 0.079  restart 0 pop 24  [133 s]
+gen    69  best +2.040  mean +1.910  champion +2.049  sigma 0.077  restart 0 pop 24  [135 s]
+gen    70  best +2.104  mean +1.905  champion +2.104  sigma 0.073  restart 0 pop 24  [137 s]  * new champion
+gen    71  best +2.034  mean +1.881  champion +2.104  sigma 0.070  restart 0 pop 24  [139 s]
+gen    72  best +2.086  mean +1.944  champion +2.104  sigma 0.068  restart 0 pop 24  [140 s]
+gen    73  best +2.097  mean +1.939  champion +2.104  sigma 0.064  restart 0 pop 24  [142 s]
+gen    74  best +2.036  mean +1.944  champion +2.104  sigma 0.061  restart 0 pop 24  [144 s]
+gen    75  best +2.045  mean +1.953  champion +2.104  sigma 0.060  restart 0 pop 24  [146 s]
+gen    76  best +2.093  mean +1.939  champion +2.104  sigma 0.057  restart 0 pop 24  [147 s]
+gen    77  best +2.084  mean +1.982  champion +2.104  sigma 0.057  restart 0 pop 24  [149 s]
+gen    78  best +2.068  mean +1.948  champion +2.104  sigma 0.055  restart 0 pop 24  [151 s]
+gen    79  best +2.041  mean +1.956  champion +2.104  sigma 0.056  restart 0 pop 24  [153 s]
+gen    80  best +2.060  mean +1.972  champion +2.104  sigma 0.055  restart 0 pop 24  [155 s]
+gen    81  best +2.086  mean +2.004  champion +2.104  sigma 0.053  restart 0 pop 24  [156 s]
+gen    82  best +2.092  mean +2.002  champion +2.104  sigma 0.053  restart 0 pop 24  [158 s]
+gen    83  best +2.106  mean +1.964  champion +2.106  sigma 0.053  restart 0 pop 24  [160 s]  * new champion
+gen    84  best +2.085  mean +1.995  champion +2.106  sigma 0.051  restart 0 pop 24  [162 s]
+gen    85  best +2.082  mean +2.008  champion +2.106  sigma 0.050  restart 0 pop 24  [163 s]
+gen    86  best +2.079  mean +1.993  champion +2.106  sigma 0.047  restart 0 pop 24  [165 s]
+gen    87  best +2.086  mean +1.998  champion +2.106  sigma 0.047  restart 0 pop 24  [167 s]
+gen    88  best +2.085  mean +2.017  champion +2.106  sigma 0.045  restart 0 pop 24  [169 s]
+gen    89  best +2.108  mean +1.973  champion +2.108  sigma 0.046  restart 0 pop 24  [171 s]  * new champion
+gen    90  best +2.108  mean +1.988  champion +2.108  sigma 0.045  restart 0 pop 24  [172 s]  * new champion
+gen    91  best +2.111  mean +1.985  champion +2.111  sigma 0.042  restart 0 pop 24  [174 s]  * new champion
+gen    92  best +2.118  mean +2.036  champion +2.118  sigma 0.041  restart 0 pop 24  [176 s]  * new champion
+gen    93  best +2.111  mean +2.026  champion +2.118  sigma 0.040  restart 0 pop 24  [178 s]
+gen    94  best +2.140  mean +1.994  champion +2.140  sigma 0.040  restart 0 pop 24  [179 s]  * new champion
+gen    95  best +2.132  mean +2.025  champion +2.140  sigma 0.038  restart 0 pop 24  [181 s]
+gen    96  best +2.130  mean +2.034  champion +2.140  sigma 0.036  restart 0 pop 24  [183 s]
+gen    97  best +2.131  mean +2.029  champion +2.140  sigma 0.035  restart 0 pop 24  [185 s]
+gen    98  best +2.137  mean +2.018  champion +2.140  sigma 0.034  restart 0 pop 24  [187 s]
+gen    99  best +2.128  mean +2.051  champion +2.140  sigma 0.033  restart 0 pop 24  [189 s]
+
+Champion (best_ever): fitness +2.140
+          linoleum: forward +2.437 m in 15.0 s (16.2 cm/s), lateral -0.004 m, yaw +1.2 deg, body >= 2.7 cm above the floor, legs >= 10.0 cm apart
+            carpet: forward +2.065 m in 15.0 s (13.8 cm/s), lateral +0.018 m, yaw +1.5 deg, body >= 2.6 cm above the floor, legs >= 10.0 cm apart
+     rugged_carpet: forward +1.963 m in 15.0 s (13.1 cm/s), lateral -0.046 m, yaw +0.9 deg, body >= 2.0 cm above the floor, legs >= 10.0 cm apart
+Saved to runs/speed-ariel-thigh0-spine2/best.json
+
+=== speed-ariel-thigh1-spine0: hexapod.evolve --name speed-ariel-thigh1-spine0 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 0
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh1-spine0
+gen     0  best -1.511  mean -5.419  champion -1.511  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best -0.343  mean -5.027  champion -0.343  sigma 0.241  restart 0 pop 24  [6 s]  * new champion
+gen     2  best +0.255  mean -3.809  champion +0.255  sigma 0.235  restart 0 pop 24  [8 s]  * new champion
+gen     3  best +0.438  mean -3.055  champion +0.438  sigma 0.237  restart 0 pop 24  [10 s]  * new champion
+gen     4  best +0.360  mean -1.726  champion +0.438  sigma 0.236  restart 0 pop 24  [12 s]
+gen     5  best +0.583  mean -0.718  champion +0.583  sigma 0.240  restart 0 pop 24  [14 s]  * new champion
+gen     6  best +0.774  mean -1.192  champion +0.774  sigma 0.247  restart 0 pop 24  [16 s]  * new champion
+gen     7  best +0.515  mean -0.808  champion +0.774  sigma 0.252  restart 0 pop 24  [18 s]
+gen     8  best +0.522  mean -0.414  champion +0.774  sigma 0.263  restart 0 pop 24  [20 s]
+gen     9  best +0.592  mean -0.730  champion +0.774  sigma 0.270  restart 0 pop 24  [21 s]
+gen    10  best +0.751  mean -0.564  champion +0.774  sigma 0.267  restart 0 pop 24  [23 s]
+gen    11  best +0.434  mean -1.286  champion +0.774  sigma 0.266  restart 0 pop 24  [25 s]
+gen    12  best +0.859  mean -0.200  champion +0.859  sigma 0.254  restart 0 pop 24  [27 s]  * new champion
+gen    13  best +0.741  mean -0.660  champion +0.859  sigma 0.253  restart 0 pop 24  [29 s]
+gen    14  best +0.750  mean -1.059  champion +0.859  sigma 0.249  restart 0 pop 24  [31 s]
+gen    15  best +0.818  mean -0.274  champion +0.859  sigma 0.246  restart 0 pop 24  [33 s]
+gen    16  best +0.905  mean -0.506  champion +0.905  sigma 0.245  restart 0 pop 24  [35 s]  * new champion
+gen    17  best +0.771  mean -0.747  champion +0.905  sigma 0.246  restart 0 pop 24  [37 s]
+gen    18  best +0.592  mean -1.182  champion +0.905  sigma 0.245  restart 0 pop 24  [38 s]
+gen    19  best +0.739  mean -0.230  champion +0.905  sigma 0.246  restart 0 pop 24  [40 s]
+gen    20  best +1.016  mean -0.553  champion +1.016  sigma 0.241  restart 0 pop 24  [42 s]  * new champion
+gen    21  best +0.902  mean -0.709  champion +1.016  sigma 0.243  restart 0 pop 24  [44 s]
+gen    22  best +0.885  mean -0.759  champion +1.016  sigma 0.232  restart 0 pop 24  [46 s]
+gen    23  best +1.088  mean +0.004  champion +1.088  sigma 0.224  restart 0 pop 24  [48 s]  * new champion
+gen    24  best +1.140  mean +0.101  champion +1.140  sigma 0.215  restart 0 pop 24  [50 s]  * new champion
+gen    25  best +1.022  mean +0.140  champion +1.140  sigma 0.216  restart 0 pop 24  [52 s]
+gen    26  best +1.279  mean +0.447  champion +1.279  sigma 0.213  restart 0 pop 24  [54 s]  * new champion
+gen    27  best +1.375  mean +0.454  champion +1.375  sigma 0.216  restart 0 pop 24  [56 s]  * new champion
+gen    28  best +1.144  mean -0.646  champion +1.375  sigma 0.221  restart 0 pop 24  [58 s]
+gen    29  best +1.224  mean +0.250  champion +1.375  sigma 0.219  restart 0 pop 24  [60 s]
+gen    30  best +1.230  mean +0.273  champion +1.375  sigma 0.212  restart 0 pop 24  [62 s]
+gen    31  best +1.293  mean +0.560  champion +1.375  sigma 0.211  restart 0 pop 24  [64 s]
+gen    32  best +1.274  mean +0.481  champion +1.375  sigma 0.208  restart 0 pop 24  [66 s]
+gen    33  best +1.376  mean +0.317  champion +1.376  sigma 0.203  restart 0 pop 24  [68 s]  * new champion
+gen    34  best +1.511  mean +0.541  champion +1.511  sigma 0.195  restart 0 pop 24  [70 s]  * new champion
+gen    35  best +1.469  mean +0.658  champion +1.511  sigma 0.193  restart 0 pop 24  [72 s]
+gen    36  best +1.490  mean +0.683  champion +1.511  sigma 0.195  restart 0 pop 24  [74 s]
+gen    37  best +1.712  mean +0.622  champion +1.712  sigma 0.203  restart 0 pop 24  [76 s]  * new champion
+gen    38  best +1.564  mean -0.696  champion +1.712  sigma 0.204  restart 0 pop 24  [78 s]
+gen    39  best +1.625  mean -0.187  champion +1.712  sigma 0.211  restart 0 pop 24  [80 s]
+gen    40  best +1.439  mean -2.947  champion +1.712  sigma 0.215  restart 0 pop 24  [82 s]
+gen    41  best +1.563  mean -1.531  champion +1.712  sigma 0.219  restart 0 pop 24  [84 s]
+gen    42  best +1.596  mean +0.053  champion +1.712  sigma 0.212  restart 0 pop 24  [86 s]
+gen    43  best +1.586  mean -0.658  champion +1.712  sigma 0.211  restart 0 pop 24  [88 s]
+gen    44  best +1.660  mean +0.850  champion +1.712  sigma 0.211  restart 0 pop 24  [91 s]
+gen    45  best +1.652  mean +0.154  champion +1.712  sigma 0.212  restart 0 pop 24  [93 s]
+gen    46  best +1.748  mean +0.879  champion +1.748  sigma 0.216  restart 0 pop 24  [94 s]  * new champion
+gen    47  best +1.747  mean +0.698  champion +1.748  sigma 0.221  restart 0 pop 24  [96 s]
+gen    48  best +1.835  mean +1.043  champion +1.835  sigma 0.221  restart 0 pop 24  [98 s]  * new champion
+gen    49  best +1.736  mean +0.093  champion +1.835  sigma 0.235  restart 0 pop 24  [100 s]
+gen    50  best +1.649  mean +0.174  champion +1.835  sigma 0.233  restart 0 pop 24  [102 s]
+gen    51  best +1.689  mean +1.009  champion +1.835  sigma 0.235  restart 0 pop 24  [104 s]
+gen    52  best +1.752  mean +0.870  champion +1.835  sigma 0.234  restart 0 pop 24  [106 s]
+gen    53  best +1.795  mean +0.724  champion +1.835  sigma 0.222  restart 0 pop 24  [108 s]
+gen    54  best +1.703  mean +1.222  champion +1.835  sigma 0.208  restart 0 pop 24  [109 s]
+gen    55  best +1.697  mean +1.321  champion +1.835  sigma 0.199  restart 0 pop 24  [111 s]
+gen    56  best +1.969  mean +1.159  champion +1.969  sigma 0.185  restart 0 pop 24  [113 s]  * new champion
+gen    57  best +1.900  mean +0.958  champion +1.969  sigma 0.180  restart 0 pop 24  [115 s]
+gen    58  best +1.738  mean +1.371  champion +1.969  sigma 0.168  restart 0 pop 24  [117 s]
+gen    59  best +2.053  mean +1.258  champion +2.053  sigma 0.168  restart 0 pop 24  [119 s]  * new champion
+gen    60  best +1.819  mean +1.306  champion +2.053  sigma 0.169  restart 0 pop 24  [121 s]
+gen    61  best +1.796  mean +1.451  champion +2.053  sigma 0.167  restart 0 pop 24  [122 s]
+gen    62  best +1.902  mean +1.460  champion +2.053  sigma 0.163  restart 0 pop 24  [124 s]
+gen    63  best +1.835  mean +1.415  champion +2.053  sigma 0.162  restart 0 pop 24  [126 s]
+gen    64  best +1.962  mean +1.411  champion +2.053  sigma 0.157  restart 0 pop 24  [128 s]
+gen    65  best +1.919  mean +1.662  champion +2.053  sigma 0.154  restart 0 pop 24  [130 s]
+gen    66  best +1.935  mean +1.464  champion +2.053  sigma 0.155  restart 0 pop 24  [132 s]
+gen    67  best +1.982  mean +1.433  champion +2.053  sigma 0.152  restart 0 pop 24  [134 s]
+gen    68  best +2.055  mean +1.426  champion +2.055  sigma 0.148  restart 0 pop 24  [135 s]  * new champion
+gen    69  best +2.006  mean +1.632  champion +2.055  sigma 0.143  restart 0 pop 24  [137 s]
+gen    70  best +2.103  mean +1.670  champion +2.103  sigma 0.137  restart 0 pop 24  [139 s]  * new champion
+gen    71  best +2.039  mean +1.691  champion +2.103  sigma 0.135  restart 0 pop 24  [141 s]
+gen    72  best +2.085  mean +1.720  champion +2.103  sigma 0.130  restart 0 pop 24  [143 s]
+gen    73  best +2.032  mean +1.643  champion +2.103  sigma 0.126  restart 0 pop 24  [144 s]
+gen    74  best +2.043  mean +1.672  champion +2.103  sigma 0.126  restart 0 pop 24  [146 s]
+gen    75  best +2.089  mean +1.685  champion +2.103  sigma 0.126  restart 0 pop 24  [148 s]
+gen    76  best +2.069  mean +1.857  champion +2.103  sigma 0.126  restart 0 pop 24  [150 s]
+gen    77  best +2.141  mean +1.764  champion +2.141  sigma 0.121  restart 0 pop 24  [151 s]  * new champion
+gen    78  best +2.181  mean +1.815  champion +2.181  sigma 0.118  restart 0 pop 24  [153 s]  * new champion
+gen    79  best +2.152  mean +1.642  champion +2.181  sigma 0.114  restart 0 pop 24  [155 s]
+gen    80  best +2.156  mean +1.785  champion +2.181  sigma 0.113  restart 0 pop 24  [157 s]
+gen    81  best +2.219  mean +1.987  champion +2.219  sigma 0.107  restart 0 pop 24  [159 s]  * new champion
+gen    82  best +2.225  mean +1.988  champion +2.225  sigma 0.102  restart 0 pop 24  [160 s]  * new champion
+gen    83  best +2.199  mean +1.941  champion +2.225  sigma 0.100  restart 0 pop 24  [162 s]
+gen    84  best +2.265  mean +2.003  champion +2.265  sigma 0.094  restart 0 pop 24  [164 s]  * new champion
+gen    85  best +2.220  mean +1.744  champion +2.265  sigma 0.093  restart 0 pop 24  [166 s]
+gen    86  best +2.269  mean +1.990  champion +2.269  sigma 0.091  restart 0 pop 24  [168 s]  * new champion
+gen    87  best +2.326  mean +2.071  champion +2.326  sigma 0.087  restart 0 pop 24  [170 s]  * new champion
+gen    88  best +2.266  mean +2.025  champion +2.326  sigma 0.085  restart 0 pop 24  [172 s]
+gen    89  best +2.224  mean +2.070  champion +2.326  sigma 0.084  restart 0 pop 24  [173 s]
+gen    90  best +2.294  mean +2.071  champion +2.326  sigma 0.080  restart 0 pop 24  [175 s]
+gen    91  best +2.255  mean +2.093  champion +2.326  sigma 0.077  restart 0 pop 24  [177 s]
+gen    92  best +2.287  mean +2.113  champion +2.326  sigma 0.077  restart 0 pop 24  [179 s]
+gen    93  best +2.281  mean +2.086  champion +2.326  sigma 0.076  restart 0 pop 24  [181 s]
+gen    94  best +2.271  mean +2.070  champion +2.326  sigma 0.074  restart 0 pop 24  [183 s]
+gen    95  best +2.253  mean +2.089  champion +2.326  sigma 0.074  restart 0 pop 24  [184 s]
+gen    96  best +2.296  mean +2.119  champion +2.326  sigma 0.074  restart 0 pop 24  [186 s]
+gen    97  best +2.297  mean +2.132  champion +2.326  sigma 0.071  restart 0 pop 24  [188 s]
+gen    98  best +2.274  mean +2.030  champion +2.326  sigma 0.069  restart 0 pop 24  [190 s]
+gen    99  best +2.291  mean +2.184  champion +2.326  sigma 0.064  restart 0 pop 24  [191 s]
+
+Champion (best_ever): fitness +2.326
+          linoleum: forward +2.677 m in 15.0 s (17.8 cm/s), lateral +0.114 m, yaw +1.1 deg, body >= 2.6 cm above the floor, legs >= 1.2 cm apart
+            carpet: forward +2.202 m in 15.0 s (14.7 cm/s), lateral +0.099 m, yaw +0.4 deg, body >= 2.5 cm above the floor, legs >= 1.9 cm apart
+     rugged_carpet: forward +2.232 m in 15.0 s (14.9 cm/s), lateral +0.036 m, yaw +0.9 deg, body >= 2.3 cm above the floor, legs >= 1.8 cm apart
+Saved to runs/speed-ariel-thigh1-spine0/best.json
+
+=== speed-ariel-thigh1-spine1: hexapod.evolve --name speed-ariel-thigh1-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 1
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh1-spine1
+gen     0  best +0.197  mean -2.611  champion +0.197  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +0.016  mean -1.853  champion +0.197  sigma 0.243  restart 0 pop 24  [6 s]
+gen     2  best +0.090  mean -1.265  champion +0.197  sigma 0.247  restart 0 pop 24  [9 s]
+gen     3  best +0.155  mean -0.861  champion +0.197  sigma 0.252  restart 0 pop 24  [11 s]
+gen     4  best +0.331  mean -0.610  champion +0.331  sigma 0.265  restart 0 pop 24  [13 s]  * new champion
+gen     5  best +0.210  mean -0.683  champion +0.331  sigma 0.271  restart 0 pop 24  [15 s]
+gen     6  best +0.262  mean -0.309  champion +0.331  sigma 0.271  restart 0 pop 24  [17 s]
+gen     7  best +0.500  mean -1.046  champion +0.500  sigma 0.269  restart 0 pop 24  [19 s]  * new champion
+gen     8  best +0.745  mean -0.410  champion +0.745  sigma 0.276  restart 0 pop 24  [20 s]  * new champion
+gen     9  best +0.598  mean -0.695  champion +0.745  sigma 0.284  restart 0 pop 24  [22 s]
+gen    10  best +0.709  mean -1.274  champion +0.745  sigma 0.284  restart 0 pop 24  [24 s]
+gen    11  best +0.698  mean -1.643  champion +0.745  sigma 0.296  restart 0 pop 24  [26 s]
+gen    12  best +0.800  mean -1.909  champion +0.800  sigma 0.317  restart 0 pop 24  [28 s]  * new champion
+gen    13  best +0.895  mean -2.103  champion +0.895  sigma 0.331  restart 0 pop 24  [30 s]  * new champion
+gen    14  best +0.565  mean -1.681  champion +0.895  sigma 0.354  restart 0 pop 24  [32 s]
+gen    15  best +0.906  mean -2.247  champion +0.906  sigma 0.357  restart 0 pop 24  [34 s]  * new champion
+gen    16  best +0.965  mean -1.587  champion +0.965  sigma 0.367  restart 0 pop 24  [36 s]  * new champion
+gen    17  best +0.784  mean -1.143  champion +0.965  sigma 0.388  restart 0 pop 24  [38 s]
+gen    18  best +0.531  mean -2.117  champion +0.965  sigma 0.401  restart 0 pop 24  [40 s]
+gen    19  best +0.419  mean -1.316  champion +0.965  sigma 0.407  restart 0 pop 24  [42 s]
+gen    20  best +1.013  mean -0.587  champion +1.013  sigma 0.408  restart 0 pop 24  [44 s]  * new champion
+gen    21  best +0.716  mean -0.132  champion +1.013  sigma 0.389  restart 0 pop 24  [46 s]
+gen    22  best +0.847  mean -0.020  champion +1.013  sigma 0.362  restart 0 pop 24  [47 s]
+gen    23  best +1.125  mean +0.020  champion +1.125  sigma 0.356  restart 0 pop 24  [49 s]  * new champion
+gen    24  best +0.683  mean -1.174  champion +1.125  sigma 0.369  restart 0 pop 24  [51 s]
+gen    25  best +0.814  mean -1.458  champion +1.125  sigma 0.378  restart 0 pop 24  [53 s]
+gen    26  best +1.120  mean -1.108  champion +1.125  sigma 0.383  restart 0 pop 24  [55 s]
+gen    27  best +0.742  mean -0.928  champion +1.125  sigma 0.395  restart 0 pop 24  [57 s]
+gen    28  best +0.694  mean -0.430  champion +1.125  sigma 0.399  restart 0 pop 24  [59 s]
+gen    29  best +0.750  mean -1.285  champion +1.125  sigma 0.390  restart 0 pop 24  [61 s]
+gen    30  best +1.043  mean -1.945  champion +1.125  sigma 0.379  restart 0 pop 24  [63 s]
+gen    31  best +0.985  mean -1.183  champion +1.125  sigma 0.373  restart 0 pop 24  [64 s]
+gen    32  best +0.942  mean -0.545  champion +1.125  sigma 0.365  restart 0 pop 24  [66 s]
+gen    33  best +0.976  mean -0.738  champion +1.125  sigma 0.351  restart 0 pop 24  [68 s]
+gen    34  best +1.021  mean -0.481  champion +1.125  sigma 0.338  restart 0 pop 24  [70 s]
+gen    35  best +1.061  mean -0.515  champion +1.125  sigma 0.315  restart 0 pop 24  [72 s]
+gen    36  best +1.007  mean +0.461  champion +1.125  sigma 0.308  restart 0 pop 24  [74 s]
+gen    37  best +1.253  mean -0.278  champion +1.253  sigma 0.295  restart 0 pop 24  [77 s]  * new champion
+gen    38  best +1.097  mean -0.055  champion +1.253  sigma 0.274  restart 0 pop 24  [79 s]
+gen    39  best +1.425  mean +0.647  champion +1.425  sigma 0.267  restart 0 pop 24  [81 s]  * new champion
+gen    40  best +1.228  mean -0.274  champion +1.425  sigma 0.276  restart 0 pop 24  [83 s]
+gen    41  best +1.264  mean +0.237  champion +1.425  sigma 0.281  restart 0 pop 24  [85 s]
+gen    42  best +1.049  mean +0.048  champion +1.425  sigma 0.271  restart 0 pop 24  [87 s]
+gen    43  best +1.166  mean +0.173  champion +1.425  sigma 0.259  restart 0 pop 24  [89 s]
+gen    44  best +1.242  mean -0.315  champion +1.425  sigma 0.262  restart 0 pop 24  [91 s]
+gen    45  best +1.215  mean +0.422  champion +1.425  sigma 0.257  restart 0 pop 24  [93 s]
+gen    46  best +1.215  mean +0.105  champion +1.425  sigma 0.261  restart 0 pop 24  [95 s]
+gen    47  best +1.305  mean +0.300  champion +1.425  sigma 0.257  restart 0 pop 24  [97 s]
+gen    48  best +1.379  mean +0.550  champion +1.425  sigma 0.245  restart 0 pop 24  [99 s]
+gen    49  best +1.342  mean +0.455  champion +1.425  sigma 0.232  restart 0 pop 24  [101 s]
+gen    50  best +1.528  mean +0.738  champion +1.528  sigma 0.227  restart 0 pop 24  [103 s]  * new champion
+gen    51  best +1.644  mean +0.973  champion +1.644  sigma 0.229  restart 0 pop 24  [104 s]  * new champion
+gen    52  best +1.912  mean +1.298  champion +1.912  sigma 0.229  restart 0 pop 24  [106 s]  * new champion
+gen    53  best +1.570  mean +0.940  champion +1.912  sigma 0.229  restart 0 pop 24  [108 s]
+gen    54  best +1.627  mean +0.632  champion +1.912  sigma 0.224  restart 0 pop 24  [110 s]
+gen    55  best +1.653  mean +0.637  champion +1.912  sigma 0.222  restart 0 pop 24  [112 s]
+gen    56  best +1.554  mean +0.593  champion +1.912  sigma 0.224  restart 0 pop 24  [114 s]
+gen    57  best +1.984  mean +0.559  champion +1.984  sigma 0.219  restart 0 pop 24  [116 s]  * new champion
+gen    58  best +1.922  mean +0.950  champion +1.984  sigma 0.209  restart 0 pop 24  [118 s]
+gen    59  best +1.944  mean +1.003  champion +1.984  sigma 0.201  restart 0 pop 24  [120 s]
+gen    60  best +1.957  mean +0.836  champion +1.984  sigma 0.201  restart 0 pop 24  [122 s]
+gen    61  best +1.777  mean +0.989  champion +1.984  sigma 0.197  restart 0 pop 24  [124 s]
+gen    62  best +1.944  mean +0.926  champion +1.984  sigma 0.185  restart 0 pop 24  [126 s]
+gen    63  best +1.928  mean +1.282  champion +1.984  sigma 0.175  restart 0 pop 24  [128 s]
+gen    64  best +1.800  mean +1.365  champion +1.984  sigma 0.173  restart 0 pop 24  [130 s]
+gen    65  best +2.031  mean +1.452  champion +2.031  sigma 0.171  restart 0 pop 24  [131 s]  * new champion
+gen    66  best +1.904  mean +1.519  champion +2.031  sigma 0.172  restart 0 pop 24  [133 s]
+gen    67  best +1.981  mean +1.610  champion +2.031  sigma 0.168  restart 0 pop 24  [135 s]
+gen    68  best +1.946  mean +1.284  champion +2.031  sigma 0.170  restart 0 pop 24  [137 s]
+gen    69  best +2.151  mean +1.425  champion +2.151  sigma 0.170  restart 0 pop 24  [139 s]  * new champion
+gen    70  best +2.113  mean +1.601  champion +2.151  sigma 0.167  restart 0 pop 24  [141 s]
+gen    71  best +1.832  mean +0.804  champion +2.151  sigma 0.175  restart 0 pop 24  [143 s]
+gen    72  best +2.083  mean +1.595  champion +2.151  sigma 0.167  restart 0 pop 24  [145 s]
+gen    73  best +2.313  mean +1.459  champion +2.313  sigma 0.168  restart 0 pop 24  [147 s]  * new champion
+gen    74  best +2.180  mean +1.456  champion +2.313  sigma 0.172  restart 0 pop 24  [149 s]
+gen    75  best +2.075  mean +1.510  champion +2.313  sigma 0.175  restart 0 pop 24  [150 s]
+gen    76  best +2.209  mean +1.083  champion +2.313  sigma 0.176  restart 0 pop 24  [152 s]
+gen    77  best +1.988  mean +1.344  champion +2.313  sigma 0.173  restart 0 pop 24  [155 s]
+gen    78  best +2.204  mean +1.695  champion +2.313  sigma 0.166  restart 0 pop 24  [157 s]
+gen    79  best +2.215  mean +1.757  champion +2.313  sigma 0.163  restart 0 pop 24  [159 s]
+gen    80  best +2.324  mean +1.907  champion +2.324  sigma 0.157  restart 0 pop 24  [161 s]  * new champion
+gen    81  best +2.311  mean +1.747  champion +2.324  sigma 0.151  restart 0 pop 24  [163 s]
+gen    82  best +2.260  mean +1.785  champion +2.324  sigma 0.143  restart 0 pop 24  [165 s]
+gen    83  best +2.389  mean +1.895  champion +2.389  sigma 0.140  restart 0 pop 24  [167 s]  * new champion
+gen    84  best +2.502  mean +1.709  champion +2.502  sigma 0.136  restart 0 pop 24  [169 s]  * new champion
+gen    85  best +2.396  mean +1.560  champion +2.502  sigma 0.138  restart 0 pop 24  [171 s]
+gen    86  best +2.452  mean +1.511  champion +2.502  sigma 0.136  restart 0 pop 24  [173 s]
+gen    87  best +2.399  mean +1.956  champion +2.502  sigma 0.132  restart 0 pop 24  [176 s]
+gen    88  best +2.359  mean +1.877  champion +2.502  sigma 0.130  restart 0 pop 24  [178 s]
+gen    89  best +2.524  mean +1.869  champion +2.524  sigma 0.130  restart 0 pop 24  [180 s]  * new champion
+gen    90  best +2.422  mean +1.592  champion +2.524  sigma 0.129  restart 0 pop 24  [181 s]
+gen    91  best +2.430  mean +2.072  champion +2.524  sigma 0.121  restart 0 pop 24  [184 s]
+gen    92  best +2.520  mean +2.018  champion +2.524  sigma 0.115  restart 0 pop 24  [186 s]
+gen    93  best +2.460  mean +1.896  champion +2.524  sigma 0.110  restart 0 pop 24  [187 s]
+gen    94  best +2.603  mean +1.954  champion +2.603  sigma 0.105  restart 0 pop 24  [189 s]  * new champion
+gen    95  best +2.452  mean +1.902  champion +2.603  sigma 0.101  restart 0 pop 24  [191 s]
+gen    96  best +2.522  mean +2.317  champion +2.603  sigma 0.097  restart 0 pop 24  [193 s]
+gen    97  best +2.629  mean +2.165  champion +2.629  sigma 0.095  restart 0 pop 24  [195 s]  * new champion
+gen    98  best +2.578  mean +2.125  champion +2.629  sigma 0.093  restart 0 pop 24  [197 s]
+gen    99  best +2.672  mean +2.435  champion +2.672  sigma 0.087  restart 0 pop 24  [199 s]  * new champion
+
+Champion (best_ever): fitness +2.672
+          linoleum: forward +3.136 m in 15.0 s (20.9 cm/s), lateral +0.026 m, yaw +1.1 deg, body >= 2.2 cm above the floor, legs >= 2.6 cm apart
+            carpet: forward +2.482 m in 15.0 s (16.5 cm/s), lateral +0.029 m, yaw +2.2 deg, body >= 2.2 cm above the floor, legs >= 3.1 cm apart
+     rugged_carpet: forward +2.521 m in 15.0 s (16.8 cm/s), lateral +0.123 m, yaw +6.4 deg, body >= 2.1 cm above the floor, legs >= 2.7 cm apart
+Saved to runs/speed-ariel-thigh1-spine1/best.json
+
+=== speed-ariel-thigh1-spine2: hexapod.evolve --name speed-ariel-thigh1-spine2 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 2
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-thigh1-spine2
+gen     0  best +0.172  mean -2.325  champion +0.172  sigma 0.250  restart 0 pop 24  [5 s]  * new champion
+gen     1  best +0.292  mean -1.006  champion +0.292  sigma 0.248  restart 0 pop 24  [7 s]  * new champion
+gen     2  best +0.387  mean -0.574  champion +0.387  sigma 0.256  restart 0 pop 24  [9 s]  * new champion
+gen     3  best +0.455  mean -0.097  champion +0.455  sigma 0.260  restart 0 pop 24  [11 s]  * new champion
+gen     4  best +0.403  mean -1.650  champion +0.455  sigma 0.267  restart 0 pop 24  [14 s]
+gen     5  best +0.496  mean -0.165  champion +0.496  sigma 0.271  restart 0 pop 24  [16 s]  * new champion
+gen     6  best +0.713  mean -0.240  champion +0.713  sigma 0.268  restart 0 pop 24  [18 s]  * new champion
+gen     7  best +0.587  mean -0.431  champion +0.713  sigma 0.269  restart 0 pop 24  [20 s]
+gen     8  best +0.412  mean -0.080  champion +0.713  sigma 0.273  restart 0 pop 24  [23 s]
+gen     9  best +0.545  mean -0.041  champion +0.713  sigma 0.281  restart 0 pop 24  [25 s]
+gen    10  best +0.698  mean +0.178  champion +0.713  sigma 0.284  restart 0 pop 24  [27 s]
+gen    11  best +0.966  mean +0.268  champion +0.966  sigma 0.280  restart 0 pop 24  [30 s]  * new champion
+gen    12  best +0.775  mean -0.945  champion +0.966  sigma 0.282  restart 0 pop 24  [32 s]
+gen    13  best +0.808  mean -0.147  champion +0.966  sigma 0.286  restart 0 pop 24  [34 s]
+gen    14  best +0.880  mean -0.656  champion +0.966  sigma 0.299  restart 0 pop 24  [36 s]
+gen    15  best +0.941  mean -0.526  champion +0.966  sigma 0.307  restart 0 pop 24  [38 s]
+gen    16  best +1.013  mean +0.088  champion +1.013  sigma 0.301  restart 0 pop 24  [41 s]  * new champion
+gen    17  best +0.700  mean -0.059  champion +1.013  sigma 0.299  restart 0 pop 24  [43 s]
+gen    18  best +0.998  mean -0.270  champion +1.013  sigma 0.293  restart 0 pop 24  [45 s]
+gen    19  best +1.145  mean +0.349  champion +1.145  sigma 0.294  restart 0 pop 24  [47 s]  * new champion
+gen    20  best +0.988  mean +0.228  champion +1.145  sigma 0.298  restart 0 pop 24  [50 s]
+gen    21  best +1.253  mean -0.065  champion +1.253  sigma 0.299  restart 0 pop 24  [52 s]  * new champion
+gen    22  best +1.330  mean +0.471  champion +1.330  sigma 0.297  restart 0 pop 24  [54 s]  * new champion
+gen    23  best +1.591  mean +0.188  champion +1.591  sigma 0.289  restart 0 pop 24  [56 s]  * new champion
+gen    24  best +1.457  mean -0.579  champion +1.591  sigma 0.286  restart 0 pop 24  [58 s]
+gen    25  best +1.505  mean -0.381  champion +1.591  sigma 0.282  restart 0 pop 24  [60 s]
+gen    26  best +1.530  mean +0.563  champion +1.591  sigma 0.280  restart 0 pop 24  [62 s]
+gen    27  best +1.193  mean -0.004  champion +1.591  sigma 0.284  restart 0 pop 24  [64 s]
+gen    28  best +1.519  mean -0.430  champion +1.591  sigma 0.278  restart 0 pop 24  [66 s]
+gen    29  best +1.577  mean +0.596  champion +1.591  sigma 0.266  restart 0 pop 24  [69 s]
+gen    30  best +1.706  mean +0.624  champion +1.706  sigma 0.248  restart 0 pop 24  [71 s]  * new champion
+gen    31  best +1.667  mean +0.553  champion +1.706  sigma 0.245  restart 0 pop 24  [73 s]
+gen    32  best +1.669  mean +0.539  champion +1.706  sigma 0.233  restart 0 pop 24  [75 s]
+gen    33  best +1.818  mean +0.945  champion +1.818  sigma 0.216  restart 0 pop 24  [77 s]  * new champion
+gen    34  best +1.645  mean +1.006  champion +1.818  sigma 0.204  restart 0 pop 24  [79 s]
+gen    35  best +1.934  mean +0.941  champion +1.934  sigma 0.198  restart 0 pop 24  [81 s]  * new champion
+gen    36  best +1.740  mean +0.869  champion +1.934  sigma 0.187  restart 0 pop 24  [83 s]
+gen    37  best +1.932  mean +1.368  champion +1.934  sigma 0.188  restart 0 pop 24  [85 s]
+gen    38  best +1.790  mean +1.254  champion +1.934  sigma 0.187  restart 0 pop 24  [87 s]
+gen    39  best +1.915  mean +1.320  champion +1.934  sigma 0.173  restart 0 pop 24  [89 s]
+gen    40  best +1.969  mean +1.355  champion +1.969  sigma 0.160  restart 0 pop 24  [91 s]  * new champion
+gen    41  best +2.066  mean +1.557  champion +2.066  sigma 0.153  restart 0 pop 24  [93 s]  * new champion
+gen    42  best +2.076  mean +1.661  champion +2.076  sigma 0.150  restart 0 pop 24  [95 s]  * new champion
+gen    43  best +2.138  mean +1.780  champion +2.138  sigma 0.146  restart 0 pop 24  [97 s]  * new champion
+gen    44  best +2.146  mean +1.876  champion +2.146  sigma 0.146  restart 0 pop 24  [99 s]  * new champion
+gen    45  best +2.192  mean +1.642  champion +2.192  sigma 0.148  restart 0 pop 24  [101 s]  * new champion
+gen    46  best +2.076  mean +1.522  champion +2.192  sigma 0.147  restart 0 pop 24  [103 s]
+gen    47  best +2.260  mean +1.603  champion +2.260  sigma 0.143  restart 0 pop 24  [105 s]  * new champion
+gen    48  best +2.206  mean +1.867  champion +2.260  sigma 0.139  restart 0 pop 24  [107 s]
+gen    49  best +2.135  mean +1.704  champion +2.260  sigma 0.138  restart 0 pop 24  [109 s]
+gen    50  best +2.145  mean +1.742  champion +2.260  sigma 0.135  restart 0 pop 24  [111 s]
+gen    51  best +2.252  mean +1.828  champion +2.260  sigma 0.129  restart 0 pop 24  [113 s]
+gen    52  best +2.308  mean +1.959  champion +2.308  sigma 0.122  restart 0 pop 24  [115 s]  * new champion
+gen    53  best +2.283  mean +2.047  champion +2.308  sigma 0.112  restart 0 pop 24  [117 s]
+gen    54  best +2.365  mean +2.031  champion +2.365  sigma 0.106  restart 0 pop 24  [119 s]  * new champion
+gen    55  best +2.290  mean +2.097  champion +2.365  sigma 0.102  restart 0 pop 24  [121 s]
+gen    56  best +2.338  mean +1.913  champion +2.365  sigma 0.100  restart 0 pop 24  [123 s]
+gen    57  best +2.354  mean +2.155  champion +2.365  sigma 0.097  restart 0 pop 24  [125 s]
+gen    58  best +2.386  mean +2.166  champion +2.386  sigma 0.094  restart 0 pop 24  [127 s]  * new champion
+gen    59  best +2.376  mean +2.226  champion +2.386  sigma 0.092  restart 0 pop 24  [129 s]
+gen    60  best +2.422  mean +2.239  champion +2.422  sigma 0.088  restart 0 pop 24  [131 s]  * new champion
+gen    61  best +2.435  mean +2.248  champion +2.435  sigma 0.086  restart 0 pop 24  [133 s]  * new champion
+gen    62  best +2.441  mean +2.282  champion +2.441  sigma 0.086  restart 0 pop 24  [135 s]  * new champion
+gen    63  best +2.478  mean +2.288  champion +2.478  sigma 0.086  restart 0 pop 24  [137 s]  * new champion
+gen    64  best +2.422  mean +2.283  champion +2.478  sigma 0.084  restart 0 pop 24  [139 s]
+gen    65  best +2.456  mean +2.270  champion +2.478  sigma 0.081  restart 0 pop 24  [141 s]
+gen    66  best +2.473  mean +2.335  champion +2.478  sigma 0.078  restart 0 pop 24  [142 s]
+gen    67  best +2.481  mean +2.282  champion +2.481  sigma 0.072  restart 0 pop 24  [144 s]  * new champion
+gen    68  best +2.490  mean +2.370  champion +2.490  sigma 0.066  restart 0 pop 24  [146 s]  * new champion
+gen    69  best +2.511  mean +2.403  champion +2.511  sigma 0.064  restart 0 pop 24  [148 s]  * new champion
+gen    70  best +2.522  mean +2.407  champion +2.522  sigma 0.062  restart 0 pop 24  [150 s]  * new champion
+gen    71  best +2.521  mean +2.403  champion +2.522  sigma 0.059  restart 0 pop 24  [152 s]
+gen    72  best +2.574  mean +2.453  champion +2.574  sigma 0.056  restart 0 pop 24  [154 s]  * new champion
+gen    73  best +2.635  mean +2.470  champion +2.635  sigma 0.054  restart 0 pop 24  [156 s]  * new champion
+gen    74  best +2.594  mean +2.478  champion +2.635  sigma 0.054  restart 0 pop 24  [158 s]
+gen    75  best +2.635  mean +2.448  champion +2.635  sigma 0.055  restart 0 pop 24  [160 s]  * new champion
+gen    76  best +2.607  mean +2.461  champion +2.635  sigma 0.057  restart 0 pop 24  [162 s]
+gen    77  best +2.606  mean +2.374  champion +2.635  sigma 0.058  restart 0 pop 24  [164 s]
+gen    78  best +2.612  mean +2.348  champion +2.635  sigma 0.061  restart 0 pop 24  [165 s]
+gen    79  best +2.608  mean +2.402  champion +2.635  sigma 0.063  restart 0 pop 24  [167 s]
+gen    80  best +2.627  mean +2.425  champion +2.635  sigma 0.064  restart 0 pop 24  [169 s]
+gen    81  best +2.589  mean +2.335  champion +2.635  sigma 0.067  restart 0 pop 24  [171 s]
+gen    82  best +2.625  mean +2.508  champion +2.635  sigma 0.064  restart 0 pop 24  [173 s]
+gen    83  best +2.646  mean +2.478  champion +2.646  sigma 0.063  restart 0 pop 24  [175 s]  * new champion
+gen    84  best +2.667  mean +2.260  champion +2.667  sigma 0.064  restart 0 pop 24  [177 s]  * new champion
+gen    85  best +2.659  mean +2.430  champion +2.667  sigma 0.064  restart 0 pop 24  [179 s]
+gen    86  best +2.667  mean +2.477  champion +2.667  sigma 0.064  restart 0 pop 24  [181 s]
+gen    87  best +2.634  mean +2.416  champion +2.667  sigma 0.064  restart 0 pop 24  [182 s]
+gen    88  best +2.681  mean +2.445  champion +2.681  sigma 0.062  restart 0 pop 24  [184 s]  * new champion
+gen    89  best +2.683  mean +2.478  champion +2.683  sigma 0.058  restart 0 pop 24  [186 s]  * new champion
+gen    90  best +2.664  mean +2.498  champion +2.683  sigma 0.054  restart 0 pop 24  [188 s]
+gen    91  best +2.716  mean +2.551  champion +2.716  sigma 0.051  restart 0 pop 24  [190 s]  * new champion
+gen    92  best +2.717  mean +2.571  champion +2.717  sigma 0.050  restart 0 pop 24  [192 s]  * new champion
+gen    93  best +2.703  mean +2.590  champion +2.717  sigma 0.048  restart 0 pop 24  [194 s]
+gen    94  best +2.701  mean +2.579  champion +2.717  sigma 0.046  restart 0 pop 24  [196 s]
+gen    95  best +2.725  mean +2.571  champion +2.725  sigma 0.046  restart 0 pop 24  [198 s]  * new champion
+gen    96  best +2.719  mean +2.571  champion +2.725  sigma 0.045  restart 0 pop 24  [199 s]
+gen    97  best +2.720  mean +2.595  champion +2.725  sigma 0.044  restart 0 pop 24  [201 s]
+gen    98  best +2.714  mean +2.492  champion +2.725  sigma 0.043  restart 0 pop 24  [203 s]
+gen    99  best +2.691  mean +2.643  champion +2.725  sigma 0.041  restart 0 pop 24  [205 s]
+
+Champion (best_ever): fitness +2.725
+          linoleum: forward +3.123 m in 15.0 s (20.8 cm/s), lateral -0.016 m, yaw -1.0 deg, body >= 2.5 cm above the floor, legs >= 6.0 cm apart
+            carpet: forward +2.676 m in 15.0 s (17.8 cm/s), lateral -0.048 m, yaw -1.8 deg, body >= 2.2 cm above the floor, legs >= 6.8 cm apart
+     rugged_carpet: forward +2.469 m in 15.0 s (16.5 cm/s), lateral -0.096 m, yaw -1.5 deg, body >= 2.0 cm above the floor, legs >= 5.7 cm apart
+Saved to runs/speed-ariel-thigh1-spine2/best.json
+
+=== speed-ariel-knee45-spine1: hexapod.evolve --name speed-ariel-knee45-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --knee-rotation 45 --spine-spacer-bricks 1
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-ariel-knee45-spine1
+gen     0  best +0.441  mean -0.052  champion +0.441  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +0.692  mean -0.530  champion +0.692  sigma 0.232  restart 0 pop 24  [5 s]  * new champion
+gen     2  best +0.735  mean -0.296  champion +0.735  sigma 0.229  restart 0 pop 24  [7 s]  * new champion
+gen     3  best +0.478  mean -1.520  champion +0.735  sigma 0.231  restart 0 pop 24  [8 s]
+gen     4  best +0.626  mean +0.234  champion +0.735  sigma 0.222  restart 0 pop 24  [10 s]
+gen     5  best +0.961  mean -0.155  champion +0.961  sigma 0.226  restart 0 pop 24  [11 s]  * new champion
+gen     6  best +0.853  mean -0.404  champion +0.961  sigma 0.230  restart 0 pop 24  [13 s]
+gen     7  best +0.885  mean -0.231  champion +0.961  sigma 0.241  restart 0 pop 24  [14 s]
+gen     8  best +1.182  mean -0.558  champion +1.182  sigma 0.250  restart 0 pop 24  [16 s]  * new champion
+gen     9  best +0.722  mean -0.752  champion +1.182  sigma 0.262  restart 0 pop 24  [17 s]
+gen    10  best +0.953  mean -0.314  champion +1.182  sigma 0.268  restart 0 pop 24  [19 s]
+gen    11  best +1.112  mean +0.151  champion +1.182  sigma 0.277  restart 0 pop 24  [20 s]
+gen    12  best +1.286  mean -0.737  champion +1.286  sigma 0.288  restart 0 pop 24  [22 s]  * new champion
+gen    13  best +1.034  mean -0.476  champion +1.286  sigma 0.295  restart 0 pop 24  [23 s]
+gen    14  best +0.979  mean -1.211  champion +1.286  sigma 0.309  restart 0 pop 24  [25 s]
+gen    15  best +1.061  mean -0.520  champion +1.286  sigma 0.315  restart 0 pop 24  [26 s]
+gen    16  best +0.909  mean -0.651  champion +1.286  sigma 0.323  restart 0 pop 24  [28 s]
+gen    17  best +1.244  mean -1.062  champion +1.286  sigma 0.320  restart 0 pop 24  [29 s]
+gen    18  best +1.277  mean -0.095  champion +1.286  sigma 0.324  restart 0 pop 24  [31 s]
+gen    19  best +1.864  mean -0.686  champion +1.864  sigma 0.328  restart 0 pop 24  [32 s]  * new champion
+gen    20  best +1.460  mean -0.430  champion +1.864  sigma 0.332  restart 0 pop 24  [34 s]
+gen    21  best +1.090  mean +0.114  champion +1.864  sigma 0.327  restart 0 pop 24  [36 s]
+gen    22  best +1.160  mean -0.200  champion +1.864  sigma 0.323  restart 0 pop 24  [37 s]
+gen    23  best +1.226  mean +0.418  champion +1.864  sigma 0.314  restart 0 pop 24  [39 s]
+gen    24  best +1.456  mean -0.089  champion +1.864  sigma 0.307  restart 0 pop 24  [40 s]
+gen    25  best +1.464  mean +0.134  champion +1.864  sigma 0.301  restart 0 pop 24  [42 s]
+gen    26  best +1.207  mean -0.363  champion +1.864  sigma 0.290  restart 0 pop 24  [43 s]
+gen    27  best +1.692  mean +0.316  champion +1.864  sigma 0.292  restart 0 pop 24  [45 s]
+gen    28  best +1.640  mean -0.936  champion +1.864  sigma 0.287  restart 0 pop 24  [46 s]
+gen    29  best +1.492  mean -0.597  champion +1.864  sigma 0.284  restart 0 pop 24  [48 s]
+gen    30  best +1.439  mean +0.313  champion +1.864  sigma 0.276  restart 0 pop 24  [49 s]
+gen    31  best +1.705  mean +0.165  champion +1.864  sigma 0.263  restart 0 pop 24  [51 s]
+gen    32  best +1.635  mean +0.253  champion +1.864  sigma 0.252  restart 0 pop 24  [52 s]
+gen    33  best +1.833  mean +0.640  champion +1.864  sigma 0.238  restart 0 pop 24  [54 s]
+gen    34  best +1.748  mean +1.052  champion +1.864  sigma 0.234  restart 0 pop 24  [55 s]
+gen    35  best +1.675  mean +0.465  champion +1.864  sigma 0.231  restart 0 pop 24  [57 s]
+gen    36  best +2.132  mean +0.948  champion +2.132  sigma 0.229  restart 0 pop 24  [58 s]  * new champion
+gen    37  best +1.885  mean +0.786  champion +2.132  sigma 0.223  restart 0 pop 24  [60 s]
+gen    38  best +2.030  mean +1.120  champion +2.132  sigma 0.219  restart 0 pop 24  [61 s]
+gen    39  best +2.049  mean +1.325  champion +2.132  sigma 0.207  restart 0 pop 24  [63 s]
+gen    40  best +2.037  mean +1.436  champion +2.132  sigma 0.199  restart 0 pop 24  [64 s]
+gen    41  best +2.094  mean +1.289  champion +2.132  sigma 0.189  restart 0 pop 24  [66 s]
+gen    42  best +2.137  mean +1.584  champion +2.137  sigma 0.180  restart 0 pop 24  [67 s]  * new champion
+gen    43  best +2.037  mean +1.579  champion +2.137  sigma 0.172  restart 0 pop 24  [68 s]
+gen    44  best +2.134  mean +1.289  champion +2.137  sigma 0.166  restart 0 pop 24  [70 s]
+gen    45  best +2.172  mean +1.682  champion +2.172  sigma 0.161  restart 0 pop 24  [71 s]  * new champion
+gen    46  best +2.101  mean +1.286  champion +2.172  sigma 0.155  restart 0 pop 24  [73 s]
+gen    47  best +2.156  mean +1.776  champion +2.172  sigma 0.153  restart 0 pop 24  [74 s]
+gen    48  best +2.297  mean +1.628  champion +2.297  sigma 0.153  restart 0 pop 24  [75 s]  * new champion
+gen    49  best +2.164  mean +1.793  champion +2.297  sigma 0.147  restart 0 pop 24  [77 s]
+gen    50  best +2.269  mean +1.594  champion +2.297  sigma 0.142  restart 0 pop 24  [78 s]
+gen    51  best +2.306  mean +1.725  champion +2.306  sigma 0.137  restart 0 pop 24  [80 s]  * new champion
+gen    52  best +2.407  mean +2.070  champion +2.407  sigma 0.132  restart 0 pop 24  [81 s]  * new champion
+gen    53  best +2.335  mean +1.798  champion +2.407  sigma 0.129  restart 0 pop 24  [82 s]
+gen    54  best +2.322  mean +2.063  champion +2.407  sigma 0.124  restart 0 pop 24  [84 s]
+gen    55  best +2.425  mean +2.120  champion +2.425  sigma 0.119  restart 0 pop 24  [85 s]  * new champion
+gen    56  best +2.511  mean +2.103  champion +2.511  sigma 0.116  restart 0 pop 24  [87 s]  * new champion
+gen    57  best +2.458  mean +2.138  champion +2.511  sigma 0.117  restart 0 pop 24  [88 s]
+gen    58  best +2.458  mean +2.255  champion +2.511  sigma 0.114  restart 0 pop 24  [89 s]
+gen    59  best +2.411  mean +2.128  champion +2.511  sigma 0.111  restart 0 pop 24  [91 s]
+gen    60  best +2.419  mean +2.197  champion +2.511  sigma 0.111  restart 0 pop 24  [92 s]
+gen    61  best +2.491  mean +2.250  champion +2.511  sigma 0.108  restart 0 pop 24  [94 s]
+gen    62  best +2.483  mean +2.219  champion +2.511  sigma 0.106  restart 0 pop 24  [95 s]
+gen    63  best +2.472  mean +2.282  champion +2.511  sigma 0.100  restart 0 pop 24  [97 s]
+gen    64  best +2.522  mean +2.300  champion +2.522  sigma 0.095  restart 0 pop 24  [98 s]  * new champion
+gen    65  best +2.537  mean +2.338  champion +2.537  sigma 0.092  restart 0 pop 24  [100 s]  * new champion
+gen    66  best +2.560  mean +2.373  champion +2.560  sigma 0.090  restart 0 pop 24  [101 s]  * new champion
+gen    67  best +2.630  mean +2.417  champion +2.630  sigma 0.089  restart 0 pop 24  [102 s]  * new champion
+gen    68  best +2.614  mean +2.331  champion +2.630  sigma 0.088  restart 0 pop 24  [104 s]
+gen    69  best +2.640  mean +2.464  champion +2.640  sigma 0.088  restart 0 pop 24  [105 s]  * new champion
+gen    70  best +2.613  mean +2.295  champion +2.640  sigma 0.088  restart 0 pop 24  [107 s]
+gen    71  best +2.624  mean +2.157  champion +2.640  sigma 0.088  restart 0 pop 24  [108 s]
+gen    72  best +2.619  mean +2.419  champion +2.640  sigma 0.087  restart 0 pop 24  [110 s]
+gen    73  best +2.600  mean +2.352  champion +2.640  sigma 0.088  restart 0 pop 24  [111 s]
+gen    74  best +2.594  mean +2.451  champion +2.640  sigma 0.085  restart 0 pop 24  [112 s]
+gen    75  best +2.613  mean +2.459  champion +2.640  sigma 0.080  restart 0 pop 24  [114 s]
+gen    76  best +2.609  mean +2.351  champion +2.640  sigma 0.078  restart 0 pop 24  [115 s]
+gen    77  best +2.614  mean +2.460  champion +2.640  sigma 0.076  restart 0 pop 24  [117 s]
+gen    78  best +2.686  mean +2.549  champion +2.686  sigma 0.072  restart 0 pop 24  [118 s]  * new champion
+gen    79  best +2.676  mean +2.529  champion +2.686  sigma 0.071  restart 0 pop 24  [120 s]
+gen    80  best +2.684  mean +2.518  champion +2.686  sigma 0.070  restart 0 pop 24  [121 s]
+gen    81  best +2.706  mean +2.608  champion +2.706  sigma 0.070  restart 0 pop 24  [123 s]  * new champion
+gen    82  best +2.740  mean +2.498  champion +2.740  sigma 0.070  restart 0 pop 24  [124 s]  * new champion
+gen    83  best +2.710  mean +2.576  champion +2.740  sigma 0.069  restart 0 pop 24  [125 s]
+gen    84  best +2.711  mean +2.548  champion +2.740  sigma 0.070  restart 0 pop 24  [127 s]
+gen    85  best +2.732  mean +2.561  champion +2.740  sigma 0.071  restart 0 pop 24  [128 s]
+gen    86  best +2.695  mean +2.425  champion +2.740  sigma 0.073  restart 0 pop 24  [130 s]
+gen    87  best +2.733  mean +2.597  champion +2.740  sigma 0.071  restart 0 pop 24  [131 s]
+gen    88  best +2.733  mean +2.583  champion +2.740  sigma 0.070  restart 0 pop 24  [133 s]
+gen    89  best +2.733  mean +2.536  champion +2.740  sigma 0.071  restart 0 pop 24  [134 s]
+gen    90  best +2.727  mean +2.560  champion +2.740  sigma 0.069  restart 0 pop 24  [136 s]
+gen    91  best +2.736  mean +2.545  champion +2.740  sigma 0.065  restart 0 pop 24  [137 s]
+gen    92  best +2.716  mean +2.615  champion +2.740  sigma 0.062  restart 0 pop 24  [139 s]
+gen    93  best +2.727  mean +2.555  champion +2.740  sigma 0.060  restart 0 pop 24  [140 s]
+gen    94  best +2.720  mean +2.572  champion +2.740  sigma 0.059  restart 0 pop 24  [141 s]
+gen    95  best +2.752  mean +2.660  champion +2.752  sigma 0.055  restart 0 pop 24  [143 s]  * new champion
+gen    96  best +2.752  mean +2.699  champion +2.752  sigma 0.054  restart 0 pop 24  [144 s]
+gen    97  best +2.769  mean +2.661  champion +2.769  sigma 0.051  restart 0 pop 24  [146 s]  * new champion
+gen    98  best +2.774  mean +2.672  champion +2.774  sigma 0.050  restart 0 pop 24  [147 s]  * new champion
+gen    99  best +2.785  mean +2.672  champion +2.785  sigma 0.049  restart 0 pop 24  [149 s]  * new champion
+
+Champion (best_ever): fitness +2.785
+          linoleum: forward +3.160 m in 15.0 s (21.1 cm/s), lateral +0.025 m, yaw -0.7 deg, body >= 2.1 cm above the floor, legs >= 2.8 cm apart
+            carpet: forward +2.803 m in 15.0 s (18.7 cm/s), lateral +0.150 m, yaw +2.9 deg, body >= 2.2 cm above the floor, legs >= 3.7 cm apart
+     rugged_carpet: forward +2.511 m in 15.0 s (16.7 cm/s), lateral -0.029 m, yaw +1.6 deg, body >= 2.2 cm above the floor, legs >= 1.8 cm apart
+Saved to runs/speed-ariel-knee45-spine1/best.json
+
+=== speed-datasheet-thigh0-spine0: hexapod.evolve --name speed-datasheet-thigh0-spine0 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 0 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh0-spine0
+gen     0  best -2.495  mean -4.582  champion -2.495  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best -2.356  mean -4.337  champion -2.356  sigma 0.238  restart 0 pop 24  [6 s]  * new champion
+gen     2  best -1.392  mean -3.886  champion -1.392  sigma 0.239  restart 0 pop 24  [8 s]  * new champion
+gen     3  best +2.561  mean -3.125  champion +2.561  sigma 0.248  restart 0 pop 24  [10 s]  * new champion
+gen     4  best +2.021  mean -1.150  champion +2.561  sigma 0.262  restart 0 pop 24  [12 s]
+gen     5  best +3.037  mean -1.219  champion +3.037  sigma 0.283  restart 0 pop 24  [14 s]  * new champion
+gen     6  best +2.519  mean -0.535  champion +3.037  sigma 0.294  restart 0 pop 24  [16 s]
+gen     7  best +3.669  mean -0.351  champion +3.669  sigma 0.294  restart 0 pop 24  [18 s]  * new champion
+gen     8  best +3.559  mean -0.138  champion +3.669  sigma 0.291  restart 0 pop 24  [20 s]
+gen     9  best +2.393  mean -0.700  champion +3.669  sigma 0.290  restart 0 pop 24  [22 s]
+gen    10  best +3.264  mean +0.379  champion +3.669  sigma 0.295  restart 0 pop 24  [24 s]
+gen    11  best +3.367  mean -0.269  champion +3.669  sigma 0.296  restart 0 pop 24  [26 s]
+gen    12  best +3.462  mean -0.742  champion +3.669  sigma 0.303  restart 0 pop 24  [28 s]
+gen    13  best +3.342  mean -0.650  champion +3.669  sigma 0.304  restart 0 pop 24  [30 s]
+gen    14  best +1.885  mean -0.999  champion +3.669  sigma 0.298  restart 0 pop 24  [32 s]
+gen    15  best +3.972  mean +0.439  champion +3.972  sigma 0.288  restart 0 pop 24  [34 s]  * new champion
+gen    16  best +4.313  mean +0.464  champion +4.313  sigma 0.281  restart 0 pop 24  [36 s]  * new champion
+gen    17  best +4.216  mean +0.829  champion +4.313  sigma 0.283  restart 0 pop 24  [38 s]
+gen    18  best +3.269  mean +0.414  champion +4.313  sigma 0.282  restart 0 pop 24  [40 s]
+gen    19  best +4.866  mean +1.209  champion +4.866  sigma 0.283  restart 0 pop 24  [42 s]  * new champion
+gen    20  best +4.668  mean +1.832  champion +4.866  sigma 0.266  restart 0 pop 24  [44 s]
+gen    21  best +5.777  mean +2.023  champion +5.777  sigma 0.254  restart 0 pop 24  [46 s]  * new champion
+gen    22  best +5.531  mean +1.717  champion +5.777  sigma 0.240  restart 0 pop 24  [48 s]
+gen    23  best +5.388  mean +2.340  champion +5.777  sigma 0.226  restart 0 pop 24  [50 s]
+gen    24  best +5.880  mean +2.464  champion +5.880  sigma 0.215  restart 0 pop 24  [52 s]  * new champion
+gen    25  best +6.723  mean +3.692  champion +6.723  sigma 0.203  restart 0 pop 24  [54 s]  * new champion
+gen    26  best +6.306  mean +3.668  champion +6.723  sigma 0.206  restart 0 pop 24  [56 s]
+gen    27  best +5.883  mean +3.730  champion +6.723  sigma 0.211  restart 0 pop 24  [58 s]
+gen    28  best +5.797  mean +2.005  champion +6.723  sigma 0.210  restart 0 pop 24  [60 s]
+gen    29  best +6.224  mean +2.974  champion +6.723  sigma 0.210  restart 0 pop 24  [62 s]
+gen    30  best +6.707  mean +2.771  champion +6.723  sigma 0.200  restart 0 pop 24  [64 s]
+gen    31  best +6.585  mean +4.016  champion +6.723  sigma 0.194  restart 0 pop 24  [66 s]
+gen    32  best +7.373  mean +4.437  champion +7.373  sigma 0.186  restart 0 pop 24  [68 s]  * new champion
+gen    33  best +7.816  mean +4.814  champion +7.816  sigma 0.175  restart 0 pop 24  [70 s]  * new champion
+gen    34  best +7.830  mean +4.899  champion +7.830  sigma 0.174  restart 0 pop 24  [72 s]  * new champion
+gen    35  best +7.657  mean +5.101  champion +7.830  sigma 0.164  restart 0 pop 24  [74 s]
+gen    36  best +7.589  mean +4.862  champion +7.830  sigma 0.162  restart 0 pop 24  [76 s]
+gen    37  best +7.508  mean +5.398  champion +7.830  sigma 0.164  restart 0 pop 24  [78 s]
+gen    38  best +8.100  mean +5.047  champion +8.100  sigma 0.162  restart 0 pop 24  [80 s]  * new champion
+gen    39  best +7.472  mean +5.466  champion +8.100  sigma 0.161  restart 0 pop 24  [82 s]
+gen    40  best +7.416  mean +4.985  champion +8.100  sigma 0.163  restart 0 pop 24  [84 s]
+gen    41  best +8.619  mean +5.136  champion +8.619  sigma 0.169  restart 0 pop 24  [86 s]  * new champion
+gen    42  best +7.140  mean +4.818  champion +8.619  sigma 0.168  restart 0 pop 24  [88 s]
+gen    43  best +8.287  mean +5.169  champion +8.619  sigma 0.164  restart 0 pop 24  [90 s]
+gen    44  best +7.306  mean +5.297  champion +8.619  sigma 0.159  restart 0 pop 24  [92 s]
+gen    45  best +8.273  mean +5.291  champion +8.619  sigma 0.160  restart 0 pop 24  [94 s]
+gen    46  best +8.210  mean +5.788  champion +8.619  sigma 0.157  restart 0 pop 24  [96 s]
+gen    47  best +7.784  mean +5.842  champion +8.619  sigma 0.152  restart 0 pop 24  [98 s]
+gen    48  best +7.776  mean +6.144  champion +8.619  sigma 0.150  restart 0 pop 24  [99 s]
+gen    49  best +8.044  mean +5.968  champion +8.619  sigma 0.151  restart 0 pop 24  [101 s]
+gen    50  best +7.915  mean +6.531  champion +8.619  sigma 0.148  restart 0 pop 24  [103 s]
+gen    51  best +8.157  mean +6.419  champion +8.619  sigma 0.152  restart 0 pop 24  [105 s]
+gen    52  best +8.201  mean +6.786  champion +8.619  sigma 0.153  restart 0 pop 24  [107 s]
+gen    53  best +8.091  mean +6.460  champion +8.619  sigma 0.151  restart 0 pop 24  [109 s]
+gen    54  best +8.560  mean +6.751  champion +8.619  sigma 0.153  restart 0 pop 24  [111 s]
+gen    55  best +9.460  mean +6.833  champion +9.460  sigma 0.154  restart 0 pop 24  [113 s]  * new champion
+gen    56  best +8.826  mean +6.775  champion +9.460  sigma 0.151  restart 0 pop 24  [115 s]
+gen    57  best +9.023  mean +6.788  champion +9.460  sigma 0.145  restart 0 pop 24  [117 s]
+gen    58  best +8.343  mean +7.039  champion +9.460  sigma 0.140  restart 0 pop 24  [119 s]
+gen    59  best +8.937  mean +7.233  champion +9.460  sigma 0.135  restart 0 pop 24  [121 s]
+gen    60  best +9.436  mean +7.499  champion +9.460  sigma 0.131  restart 0 pop 24  [123 s]
+gen    61  best +9.957  mean +7.678  champion +9.957  sigma 0.128  restart 0 pop 24  [125 s]  * new champion
+gen    62  best +9.889  mean +8.113  champion +9.957  sigma 0.129  restart 0 pop 24  [127 s]
+gen    63  best +9.622  mean +8.142  champion +9.957  sigma 0.130  restart 0 pop 24  [129 s]
+gen    64  best +10.177  mean +8.176  champion +10.177  sigma 0.127  restart 0 pop 24  [131 s]  * new champion
+gen    65  best +10.517  mean +8.867  champion +10.517  sigma 0.122  restart 0 pop 24  [133 s]  * new champion
+gen    66  best +10.646  mean +8.402  champion +10.646  sigma 0.122  restart 0 pop 24  [135 s]  * new champion
+gen    67  best +10.057  mean +8.554  champion +10.646  sigma 0.120  restart 0 pop 24  [136 s]
+gen    68  best +11.164  mean +8.118  champion +11.164  sigma 0.121  restart 0 pop 24  [138 s]  * new champion
+gen    69  best +10.903  mean +8.547  champion +11.164  sigma 0.122  restart 0 pop 24  [140 s]
+gen    70  best +11.344  mean +9.027  champion +11.344  sigma 0.121  restart 0 pop 24  [142 s]  * new champion
+gen    71  best +10.517  mean +8.517  champion +11.344  sigma 0.123  restart 0 pop 24  [144 s]
+gen    72  best +10.888  mean +8.959  champion +11.344  sigma 0.121  restart 0 pop 24  [146 s]
+gen    73  best +11.121  mean +9.230  champion +11.344  sigma 0.115  restart 0 pop 24  [148 s]
+gen    74  best +11.094  mean +9.610  champion +11.344  sigma 0.108  restart 0 pop 24  [150 s]
+gen    75  best +11.499  mean +9.252  champion +11.499  sigma 0.106  restart 0 pop 24  [152 s]  * new champion
+gen    76  best +11.225  mean +10.155  champion +11.499  sigma 0.106  restart 0 pop 24  [154 s]
+gen    77  best +11.655  mean +9.929  champion +11.655  sigma 0.105  restart 0 pop 24  [156 s]  * new champion
+gen    78  best +11.159  mean +9.767  champion +11.655  sigma 0.106  restart 0 pop 24  [158 s]
+gen    79  best +11.575  mean +9.860  champion +11.655  sigma 0.101  restart 0 pop 24  [159 s]
+gen    80  best +11.544  mean +10.328  champion +11.655  sigma 0.103  restart 0 pop 24  [161 s]
+gen    81  best +11.300  mean +10.117  champion +11.655  sigma 0.104  restart 0 pop 24  [163 s]
+gen    82  best +11.436  mean +10.447  champion +11.655  sigma 0.102  restart 0 pop 24  [165 s]
+gen    83  best +11.598  mean +10.102  champion +11.655  sigma 0.098  restart 0 pop 24  [167 s]
+gen    84  best +11.538  mean +10.444  champion +11.655  sigma 0.092  restart 0 pop 24  [169 s]
+gen    85  best +11.301  mean +10.585  champion +11.655  sigma 0.088  restart 0 pop 24  [171 s]
+gen    86  best +11.325  mean +10.367  champion +11.655  sigma 0.087  restart 0 pop 24  [173 s]
+gen    87  best +11.427  mean +10.462  champion +11.655  sigma 0.085  restart 0 pop 24  [175 s]
+gen    88  best +11.711  mean +10.876  champion +11.711  sigma 0.081  restart 0 pop 24  [177 s]  * new champion
+gen    89  best +11.668  mean +10.900  champion +11.711  sigma 0.078  restart 0 pop 24  [178 s]
+gen    90  best +11.785  mean +10.902  champion +11.785  sigma 0.077  restart 0 pop 24  [180 s]  * new champion
+gen    91  best +11.754  mean +10.825  champion +11.785  sigma 0.073  restart 0 pop 24  [182 s]
+gen    92  best +11.873  mean +10.958  champion +11.873  sigma 0.069  restart 0 pop 24  [184 s]  * new champion
+gen    93  best +11.763  mean +11.063  champion +11.873  sigma 0.067  restart 0 pop 24  [186 s]
+gen    94  best +12.203  mean +11.088  champion +12.203  sigma 0.067  restart 0 pop 24  [192 s]  * new champion
+gen    95  best +11.900  mean +11.071  champion +12.203  sigma 0.068  restart 0 pop 24  [196 s]
+gen    96  best +12.117  mean +11.328  champion +12.203  sigma 0.069  restart 0 pop 24  [198 s]
+gen    97  best +11.984  mean +11.410  champion +12.203  sigma 0.067  restart 0 pop 24  [200 s]
+gen    98  best +11.881  mean +11.321  champion +12.203  sigma 0.066  restart 0 pop 24  [202 s]
+gen    99  best +11.881  mean +11.372  champion +12.203  sigma 0.067  restart 0 pop 24  [204 s]
+
+Champion (best_ever): fitness +12.203
+          linoleum: forward +13.845 m in 15.0 s (92.3 cm/s), lateral -0.196 m, yaw +1.1 deg, body >= 4.0 cm above the floor, legs >= 1.9 cm apart
+            carpet: forward +11.931 m in 15.0 s (79.5 cm/s), lateral -0.126 m, yaw +0.3 deg, body >= 4.7 cm above the floor, legs >= 2.0 cm apart
+     rugged_carpet: forward +11.107 m in 15.0 s (74.0 cm/s), lateral -0.196 m, yaw +2.8 deg, body >= 2.7 cm above the floor, legs >= 1.9 cm apart
+Saved to runs/speed-datasheet-thigh0-spine0/best.json
+
+=== speed-datasheet-thigh0-spine1: hexapod.evolve --name speed-datasheet-thigh0-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 1 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh0-spine1
+gen     0  best +1.326  mean -1.173  champion +1.326  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +2.719  mean -0.760  champion +2.719  sigma 0.239  restart 0 pop 24  [5 s]  * new champion
+gen     2  best +2.200  mean +0.031  champion +2.719  sigma 0.240  restart 0 pop 24  [7 s]
+gen     3  best +2.657  mean +0.426  champion +2.719  sigma 0.237  restart 0 pop 24  [9 s]
+gen     4  best +2.118  mean +0.865  champion +2.719  sigma 0.242  restart 0 pop 24  [11 s]
+gen     5  best +4.730  mean +1.354  champion +4.730  sigma 0.253  restart 0 pop 24  [12 s]  * new champion
+gen     6  best +3.758  mean +1.335  champion +4.730  sigma 0.261  restart 0 pop 24  [14 s]
+gen     7  best +4.522  mean +0.919  champion +4.730  sigma 0.268  restart 0 pop 24  [16 s]
+gen     8  best +6.191  mean +1.715  champion +6.191  sigma 0.279  restart 0 pop 24  [18 s]  * new champion
+gen     9  best +4.279  mean +1.525  champion +6.191  sigma 0.295  restart 0 pop 24  [20 s]
+gen    10  best +3.777  mean +1.637  champion +6.191  sigma 0.302  restart 0 pop 24  [21 s]
+gen    11  best +5.008  mean +1.192  champion +6.191  sigma 0.315  restart 0 pop 24  [23 s]
+gen    12  best +5.202  mean +0.980  champion +6.191  sigma 0.324  restart 0 pop 24  [25 s]
+gen    13  best +6.858  mean +1.780  champion +6.858  sigma 0.323  restart 0 pop 24  [27 s]  * new champion
+gen    14  best +6.165  mean +1.753  champion +6.858  sigma 0.324  restart 0 pop 24  [29 s]
+gen    15  best +4.211  mean +1.281  champion +6.858  sigma 0.317  restart 0 pop 24  [31 s]
+gen    16  best +5.861  mean +1.045  champion +6.858  sigma 0.317  restart 0 pop 24  [33 s]
+gen    17  best +5.339  mean +0.875  champion +6.858  sigma 0.314  restart 0 pop 24  [35 s]
+gen    18  best +4.470  mean +1.324  champion +6.858  sigma 0.309  restart 0 pop 24  [37 s]
+gen    19  best +6.352  mean +1.206  champion +6.858  sigma 0.321  restart 0 pop 24  [38 s]
+gen    20  best +7.385  mean +2.710  champion +7.385  sigma 0.315  restart 0 pop 24  [40 s]  * new champion
+gen    21  best +7.079  mean +3.090  champion +7.385  sigma 0.300  restart 0 pop 24  [42 s]
+gen    22  best +7.743  mean +2.840  champion +7.743  sigma 0.283  restart 0 pop 24  [44 s]  * new champion
+gen    23  best +7.916  mean +3.517  champion +7.916  sigma 0.262  restart 0 pop 24  [46 s]  * new champion
+gen    24  best +7.610  mean +3.222  champion +7.916  sigma 0.254  restart 0 pop 24  [48 s]
+gen    25  best +8.516  mean +4.465  champion +8.516  sigma 0.247  restart 0 pop 24  [50 s]  * new champion
+gen    26  best +8.227  mean +3.978  champion +8.516  sigma 0.248  restart 0 pop 24  [52 s]
+gen    27  best +8.707  mean +3.838  champion +8.707  sigma 0.244  restart 0 pop 24  [54 s]  * new champion
+gen    28  best +9.311  mean +4.272  champion +9.311  sigma 0.237  restart 0 pop 24  [56 s]  * new champion
+gen    29  best +7.248  mean +4.152  champion +9.311  sigma 0.229  restart 0 pop 24  [58 s]
+gen    30  best +7.883  mean +4.209  champion +9.311  sigma 0.224  restart 0 pop 24  [60 s]
+gen    31  best +9.613  mean +5.397  champion +9.613  sigma 0.226  restart 0 pop 24  [62 s]  * new champion
+gen    32  best +8.971  mean +5.020  champion +9.613  sigma 0.225  restart 0 pop 24  [64 s]
+gen    33  best +8.523  mean +4.543  champion +9.613  sigma 0.224  restart 0 pop 24  [66 s]
+gen    34  best +9.898  mean +4.840  champion +9.898  sigma 0.223  restart 0 pop 24  [68 s]  * new champion
+gen    35  best +9.786  mean +6.398  champion +9.898  sigma 0.219  restart 0 pop 24  [70 s]
+gen    36  best +8.786  mean +6.250  champion +9.898  sigma 0.217  restart 0 pop 24  [72 s]
+gen    37  best +9.123  mean +5.757  champion +9.898  sigma 0.211  restart 0 pop 24  [74 s]
+gen    38  best +9.185  mean +5.408  champion +9.898  sigma 0.201  restart 0 pop 24  [76 s]
+gen    39  best +9.334  mean +7.206  champion +9.898  sigma 0.187  restart 0 pop 24  [78 s]
+gen    40  best +9.469  mean +7.174  champion +9.898  sigma 0.177  restart 0 pop 24  [79 s]
+gen    41  best +9.868  mean +7.003  champion +9.898  sigma 0.172  restart 0 pop 24  [81 s]
+gen    42  best +9.442  mean +7.119  champion +9.898  sigma 0.162  restart 0 pop 24  [83 s]
+gen    43  best +9.733  mean +7.615  champion +9.898  sigma 0.157  restart 0 pop 24  [85 s]
+gen    44  best +10.085  mean +7.896  champion +10.085  sigma 0.151  restart 0 pop 24  [87 s]  * new champion
+gen    45  best +9.966  mean +8.046  champion +10.085  sigma 0.145  restart 0 pop 24  [89 s]
+gen    46  best +10.232  mean +7.622  champion +10.232  sigma 0.139  restart 0 pop 24  [91 s]  * new champion
+gen    47  best +10.031  mean +7.839  champion +10.232  sigma 0.132  restart 0 pop 24  [93 s]
+gen    48  best +10.046  mean +8.401  champion +10.232  sigma 0.125  restart 0 pop 24  [95 s]
+gen    49  best +10.155  mean +8.249  champion +10.232  sigma 0.123  restart 0 pop 24  [97 s]
+gen    50  best +10.280  mean +8.487  champion +10.280  sigma 0.121  restart 0 pop 24  [99 s]  * new champion
+gen    51  best +10.152  mean +8.858  champion +10.280  sigma 0.119  restart 0 pop 24  [101 s]
+gen    52  best +10.174  mean +9.200  champion +10.280  sigma 0.113  restart 0 pop 24  [103 s]
+gen    53  best +10.175  mean +9.110  champion +10.280  sigma 0.108  restart 0 pop 24  [105 s]
+gen    54  best +10.292  mean +9.284  champion +10.292  sigma 0.105  restart 0 pop 24  [107 s]  * new champion
+gen    55  best +10.404  mean +9.204  champion +10.404  sigma 0.103  restart 0 pop 24  [109 s]  * new champion
+gen    56  best +10.383  mean +9.069  champion +10.404  sigma 0.101  restart 0 pop 24  [111 s]
+gen    57  best +10.313  mean +9.636  champion +10.404  sigma 0.100  restart 0 pop 24  [112 s]
+gen    58  best +10.225  mean +9.013  champion +10.404  sigma 0.096  restart 0 pop 24  [114 s]
+gen    59  best +10.335  mean +9.611  champion +10.404  sigma 0.091  restart 0 pop 24  [116 s]
+gen    60  best +10.377  mean +9.737  champion +10.404  sigma 0.090  restart 0 pop 24  [118 s]
+gen    61  best +10.594  mean +9.674  champion +10.594  sigma 0.086  restart 0 pop 24  [120 s]  * new champion
+gen    62  best +10.512  mean +9.750  champion +10.594  sigma 0.084  restart 0 pop 24  [122 s]
+gen    63  best +10.483  mean +9.945  champion +10.594  sigma 0.085  restart 0 pop 24  [124 s]
+gen    64  best +10.732  mean +9.850  champion +10.732  sigma 0.084  restart 0 pop 24  [126 s]  * new champion
+gen    65  best +10.636  mean +10.009  champion +10.732  sigma 0.081  restart 0 pop 24  [128 s]
+gen    66  best +10.522  mean +9.893  champion +10.732  sigma 0.081  restart 0 pop 24  [130 s]
+gen    67  best +10.415  mean +9.825  champion +10.732  sigma 0.077  restart 0 pop 24  [132 s]
+gen    68  best +10.568  mean +10.143  champion +10.732  sigma 0.074  restart 0 pop 24  [133 s]
+gen    69  best +10.627  mean +10.243  champion +10.732  sigma 0.068  restart 0 pop 24  [135 s]
+gen    70  best +10.713  mean +10.217  champion +10.732  sigma 0.066  restart 0 pop 24  [137 s]
+gen    71  best +10.756  mean +10.207  champion +10.756  sigma 0.063  restart 0 pop 24  [139 s]  * new champion
+gen    72  best +10.652  mean +10.288  champion +10.756  sigma 0.061  restart 0 pop 24  [141 s]
+gen    73  best +10.760  mean +10.255  champion +10.760  sigma 0.058  restart 0 pop 24  [143 s]  * new champion
+gen    74  best +10.734  mean +10.395  champion +10.760  sigma 0.057  restart 0 pop 24  [145 s]
+gen    75  best +10.712  mean +10.360  champion +10.760  sigma 0.057  restart 0 pop 24  [147 s]
+gen    76  best +10.816  mean +10.450  champion +10.816  sigma 0.054  restart 0 pop 24  [149 s]  * new champion
+gen    77  best +10.837  mean +10.555  champion +10.837  sigma 0.052  restart 0 pop 24  [151 s]  * new champion
+gen    78  best +10.874  mean +10.538  champion +10.874  sigma 0.052  restart 0 pop 24  [152 s]  * new champion
+gen    79  best +10.862  mean +10.524  champion +10.874  sigma 0.053  restart 0 pop 24  [154 s]
+gen    80  best +10.837  mean +10.557  champion +10.874  sigma 0.055  restart 0 pop 24  [156 s]
+gen    81  best +10.841  mean +10.516  champion +10.874  sigma 0.059  restart 0 pop 24  [158 s]
+gen    82  best +10.826  mean +10.501  champion +10.874  sigma 0.061  restart 0 pop 24  [160 s]
+gen    83  best +10.900  mean +10.427  champion +10.900  sigma 0.064  restart 0 pop 24  [162 s]  * new champion
+gen    84  best +10.807  mean +10.350  champion +10.900  sigma 0.063  restart 0 pop 24  [164 s]
+gen    85  best +10.805  mean +10.489  champion +10.900  sigma 0.062  restart 0 pop 24  [166 s]
+gen    86  best +10.779  mean +10.445  champion +10.900  sigma 0.061  restart 0 pop 24  [168 s]
+gen    87  best +10.807  mean +10.527  champion +10.900  sigma 0.059  restart 0 pop 24  [170 s]
+gen    88  best +10.803  mean +10.553  champion +10.900  sigma 0.057  restart 0 pop 24  [172 s]
+gen    89  best +10.869  mean +10.599  champion +10.900  sigma 0.055  restart 0 pop 24  [173 s]
+gen    90  best +10.908  mean +10.584  champion +10.908  sigma 0.053  restart 0 pop 24  [175 s]  * new champion
+gen    91  best +10.859  mean +10.498  champion +10.908  sigma 0.051  restart 0 pop 24  [177 s]
+gen    92  best +10.883  mean +10.640  champion +10.908  sigma 0.049  restart 0 pop 24  [179 s]
+gen    93  best +10.815  mean +10.545  champion +10.908  sigma 0.047  restart 0 pop 24  [181 s]
+gen    94  best +10.863  mean +10.636  champion +10.908  sigma 0.046  restart 0 pop 24  [183 s]
+gen    95  best +11.045  mean +10.706  champion +11.045  sigma 0.045  restart 0 pop 24  [185 s]  * new champion
+gen    96  best +10.951  mean +10.651  champion +11.045  sigma 0.044  restart 0 pop 24  [187 s]
+gen    97  best +10.991  mean +10.773  champion +11.045  sigma 0.042  restart 0 pop 24  [189 s]
+gen    98  best +10.918  mean +10.755  champion +11.045  sigma 0.041  restart 0 pop 24  [191 s]
+gen    99  best +10.956  mean +10.808  champion +11.045  sigma 0.040  restart 0 pop 24  [193 s]
+
+Champion (best_ever): fitness +11.045
+          linoleum: forward +12.722 m in 15.0 s (84.8 cm/s), lateral -0.064 m, yaw +3.3 deg, body >= 5.4 cm above the floor, legs >= 8.2 cm apart
+            carpet: forward +11.110 m in 15.0 s (74.1 cm/s), lateral -0.012 m, yaw +0.7 deg, body >= 6.3 cm above the floor, legs >= 10.0 cm apart
+     rugged_carpet: forward +9.411 m in 15.0 s (62.7 cm/s), lateral +0.069 m, yaw +6.3 deg, body >= 4.8 cm above the floor, legs >= 9.5 cm apart
+Saved to runs/speed-datasheet-thigh0-spine1/best.json
+
+=== speed-datasheet-thigh0-spine2: hexapod.evolve --name speed-datasheet-thigh0-spine2 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 0 --spine-spacer-bricks 2 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh0-spine2
+gen     0  best +3.383  mean +1.680  champion +3.383  sigma 0.250  restart 0 pop 24  [5 s]  * new champion
+gen     1  best +4.465  mean +2.103  champion +4.465  sigma 0.248  restart 0 pop 24  [7 s]  * new champion
+gen     2  best +5.314  mean +1.871  champion +5.314  sigma 0.253  restart 0 pop 24  [9 s]  * new champion
+gen     3  best +5.409  mean +1.264  champion +5.409  sigma 0.260  restart 0 pop 24  [12 s]  * new champion
+gen     4  best +5.895  mean +0.810  champion +5.895  sigma 0.270  restart 0 pop 24  [14 s]  * new champion
+gen     5  best +5.518  mean +2.384  champion +5.895  sigma 0.271  restart 0 pop 24  [16 s]
+gen     6  best +7.784  mean +1.026  champion +7.784  sigma 0.273  restart 0 pop 24  [19 s]  * new champion
+gen     7  best +9.664  mean +0.903  champion +9.664  sigma 0.276  restart 0 pop 24  [21 s]  * new champion
+gen     8  best +8.565  mean +1.733  champion +9.664  sigma 0.271  restart 0 pop 24  [23 s]
+gen     9  best +7.377  mean +3.043  champion +9.664  sigma 0.259  restart 0 pop 24  [26 s]
+gen    10  best +7.811  mean +3.675  champion +9.664  sigma 0.252  restart 0 pop 24  [28 s]
+gen    11  best +10.790  mean +2.793  champion +10.790  sigma 0.244  restart 0 pop 24  [31 s]  * new champion
+gen    12  best +8.515  mean +3.024  champion +10.790  sigma 0.238  restart 0 pop 24  [33 s]
+gen    13  best +9.140  mean +4.187  champion +10.790  sigma 0.240  restart 0 pop 24  [36 s]
+gen    14  best +9.399  mean +3.581  champion +10.790  sigma 0.246  restart 0 pop 24  [38 s]
+gen    15  best +7.912  mean +3.371  champion +10.790  sigma 0.240  restart 0 pop 24  [41 s]
+gen    16  best +8.610  mean +4.181  champion +10.790  sigma 0.240  restart 0 pop 24  [43 s]
+gen    17  best +8.456  mean +4.676  champion +10.790  sigma 0.253  restart 0 pop 24  [45 s]
+gen    18  best +9.384  mean +3.667  champion +10.790  sigma 0.264  restart 0 pop 24  [48 s]
+gen    19  best +8.976  mean +4.818  champion +10.790  sigma 0.268  restart 0 pop 24  [50 s]
+gen    20  best +7.669  mean +4.095  champion +10.790  sigma 0.266  restart 0 pop 24  [53 s]
+gen    21  best +9.050  mean +4.689  champion +10.790  sigma 0.258  restart 0 pop 24  [55 s]
+gen    22  best +8.626  mean +5.612  champion +10.790  sigma 0.246  restart 0 pop 24  [58 s]
+gen    23  best +7.424  mean +4.277  champion +10.790  sigma 0.235  restart 0 pop 24  [60 s]
+gen    24  best +9.538  mean +6.111  champion +10.790  sigma 0.226  restart 0 pop 24  [63 s]
+gen    25  best +9.007  mean +4.709  champion +10.790  sigma 0.225  restart 0 pop 24  [66 s]
+gen    26  best +8.688  mean +4.763  champion +10.790  sigma 0.221  restart 0 pop 24  [68 s]
+gen    27  best +9.021  mean +5.844  champion +10.790  sigma 0.214  restart 0 pop 24  [71 s]
+gen    28  best +9.725  mean +4.800  champion +10.790  sigma 0.215  restart 0 pop 24  [73 s]
+gen    29  best +10.094  mean +5.561  champion +10.790  sigma 0.210  restart 0 pop 24  [76 s]
+gen    30  best +10.048  mean +6.291  champion +10.790  sigma 0.197  restart 0 pop 24  [79 s]
+gen    31  best +11.454  mean +7.169  champion +11.454  sigma 0.196  restart 0 pop 24  [81 s]  * new champion
+gen    32  best +10.131  mean +7.296  champion +11.454  sigma 0.200  restart 0 pop 24  [84 s]
+gen    33  best +9.844  mean +6.758  champion +11.454  sigma 0.193  restart 0 pop 24  [86 s]
+gen    34  best +9.940  mean +5.789  champion +11.454  sigma 0.190  restart 0 pop 24  [89 s]
+gen    35  best +10.154  mean +6.801  champion +11.454  sigma 0.193  restart 0 pop 24  [91 s]
+gen    36  best +9.964  mean +6.587  champion +11.454  sigma 0.191  restart 0 pop 24  [94 s]
+gen    37  best +10.977  mean +6.816  champion +11.454  sigma 0.194  restart 0 pop 24  [97 s]
+gen    38  best +10.004  mean +6.641  champion +11.454  sigma 0.189  restart 0 pop 24  [99 s]
+gen    39  best +9.350  mean +6.854  champion +11.454  sigma 0.184  restart 0 pop 24  [102 s]
+gen    40  best +9.918  mean +7.007  champion +11.454  sigma 0.179  restart 0 pop 24  [104 s]
+gen    41  best +10.260  mean +8.048  champion +11.454  sigma 0.167  restart 0 pop 24  [107 s]
+gen    42  best +10.366  mean +7.808  champion +11.454  sigma 0.163  restart 0 pop 24  [109 s]
+gen    43  best +10.202  mean +8.042  champion +11.454  sigma 0.156  restart 0 pop 24  [112 s]
+gen    44  best +10.910  mean +8.355  champion +11.454  sigma 0.150  restart 0 pop 24  [115 s]
+gen    45  best +11.375  mean +9.019  champion +11.454  sigma 0.149  restart 0 pop 24  [117 s]
+gen    46  best +11.430  mean +8.698  champion +11.454  sigma 0.150  restart 0 pop 24  [120 s]
+gen    47  best +11.307  mean +8.587  champion +11.454  sigma 0.153  restart 0 pop 24  [122 s]
+gen    48  best +11.188  mean +8.509  champion +11.454  sigma 0.155  restart 0 pop 24  [125 s]
+gen    49  best +10.711  mean +8.436  champion +11.454  sigma 0.162  restart 0 pop 24  [127 s]
+gen    50  best +10.656  mean +8.101  champion +11.454  sigma 0.162  restart 0 pop 24  [130 s]
+gen    51  best +10.516  mean +8.312  champion +11.454  sigma 0.162  restart 0 pop 24  [132 s]
+gen    52  best +11.931  mean +8.838  champion +11.931  sigma 0.157  restart 0 pop 24  [134 s]  * new champion
+gen    53  best +11.612  mean +8.829  champion +11.931  sigma 0.152  restart 0 pop 24  [137 s]
+gen    54  best +11.808  mean +9.507  champion +11.931  sigma 0.148  restart 0 pop 24  [140 s]
+gen    55  best +12.238  mean +9.872  champion +12.238  sigma 0.138  restart 0 pop 24  [142 s]  * new champion
+gen    56  best +11.430  mean +9.607  champion +12.238  sigma 0.133  restart 0 pop 24  [145 s]
+gen    57  best +11.807  mean +9.935  champion +12.238  sigma 0.129  restart 0 pop 24  [147 s]
+gen    58  best +11.803  mean +9.687  champion +12.238  sigma 0.123  restart 0 pop 24  [150 s]
+gen    59  best +11.670  mean +9.495  champion +12.238  sigma 0.119  restart 0 pop 24  [152 s]
+gen    60  best +12.049  mean +10.198  champion +12.238  sigma 0.116  restart 0 pop 24  [154 s]
+gen    61  best +12.522  mean +10.355  champion +12.522  sigma 0.114  restart 0 pop 24  [157 s]  * new champion
+gen    62  best +11.828  mean +10.529  champion +12.522  sigma 0.114  restart 0 pop 24  [159 s]
+gen    63  best +12.193  mean +10.926  champion +12.522  sigma 0.111  restart 0 pop 24  [162 s]
+gen    64  best +12.373  mean +10.674  champion +12.522  sigma 0.108  restart 0 pop 24  [164 s]
+gen    65  best +12.443  mean +11.131  champion +12.522  sigma 0.102  restart 0 pop 24  [167 s]
+gen    66  best +12.532  mean +10.860  champion +12.532  sigma 0.101  restart 0 pop 24  [169 s]  * new champion
+gen    67  best +12.439  mean +11.372  champion +12.532  sigma 0.097  restart 0 pop 24  [171 s]
+gen    68  best +12.622  mean +11.432  champion +12.622  sigma 0.093  restart 0 pop 24  [174 s]  * new champion
+gen    69  best +12.754  mean +11.759  champion +12.754  sigma 0.089  restart 0 pop 24  [176 s]  * new champion
+gen    70  best +12.953  mean +11.888  champion +12.953  sigma 0.084  restart 0 pop 24  [179 s]  * new champion
+gen    71  best +12.310  mean +11.485  champion +12.953  sigma 0.084  restart 0 pop 24  [181 s]
+gen    72  best +12.278  mean +11.432  champion +12.953  sigma 0.088  restart 0 pop 24  [184 s]
+gen    73  best +12.561  mean +11.475  champion +12.953  sigma 0.085  restart 0 pop 24  [186 s]
+gen    74  best +12.432  mean +11.528  champion +12.953  sigma 0.081  restart 0 pop 24  [189 s]
+gen    75  best +12.849  mean +11.846  champion +12.953  sigma 0.081  restart 0 pop 24  [191 s]
+gen    76  best +12.766  mean +11.923  champion +12.953  sigma 0.080  restart 0 pop 24  [194 s]
+gen    77  best +12.781  mean +12.053  champion +12.953  sigma 0.076  restart 0 pop 24  [196 s]
+gen    78  best +12.899  mean +12.037  champion +12.953  sigma 0.077  restart 0 pop 24  [198 s]
+gen    79  best +12.857  mean +12.036  champion +12.953  sigma 0.079  restart 0 pop 24  [201 s]
+gen    80  best +12.818  mean +12.195  champion +12.953  sigma 0.080  restart 0 pop 24  [203 s]
+gen    81  best +12.663  mean +11.608  champion +12.953  sigma 0.084  restart 0 pop 24  [206 s]
+gen    82  best +12.995  mean +12.038  champion +12.995  sigma 0.085  restart 0 pop 24  [208 s]  * new champion
+gen    83  best +13.055  mean +12.112  champion +13.055  sigma 0.084  restart 0 pop 24  [211 s]  * new champion
+gen    84  best +12.664  mean +11.774  champion +13.055  sigma 0.081  restart 0 pop 24  [213 s]
+gen    85  best +12.859  mean +11.820  champion +13.055  sigma 0.081  restart 0 pop 24  [216 s]
+gen    86  best +13.103  mean +12.088  champion +13.103  sigma 0.084  restart 0 pop 24  [218 s]  * new champion
+gen    87  best +13.186  mean +12.191  champion +13.186  sigma 0.085  restart 0 pop 24  [221 s]  * new champion
+gen    88  best +13.006  mean +12.105  champion +13.186  sigma 0.085  restart 0 pop 24  [223 s]
+gen    89  best +12.936  mean +12.287  champion +13.186  sigma 0.086  restart 0 pop 24  [226 s]
+gen    90  best +13.012  mean +12.424  champion +13.186  sigma 0.084  restart 0 pop 24  [228 s]
+gen    91  best +13.224  mean +12.360  champion +13.224  sigma 0.080  restart 0 pop 24  [230 s]  * new champion
+gen    92  best +13.188  mean +12.428  champion +13.224  sigma 0.076  restart 0 pop 24  [233 s]
+gen    93  best +13.040  mean +12.223  champion +13.224  sigma 0.072  restart 0 pop 24  [235 s]
+gen    94  best +13.218  mean +12.678  champion +13.224  sigma 0.068  restart 0 pop 24  [238 s]
+gen    95  best +13.186  mean +12.698  champion +13.224  sigma 0.064  restart 0 pop 24  [240 s]
+gen    96  best +13.222  mean +12.803  champion +13.224  sigma 0.061  restart 0 pop 24  [242 s]
+gen    97  best +13.325  mean +12.948  champion +13.325  sigma 0.056  restart 0 pop 24  [245 s]  * new champion
+gen    98  best +13.370  mean +12.856  champion +13.370  sigma 0.054  restart 0 pop 24  [247 s]  * new champion
+gen    99  best +13.244  mean +12.825  champion +13.370  sigma 0.053  restart 0 pop 24  [250 s]
+
+Champion (best_ever): fitness +13.370
+          linoleum: forward +15.917 m in 15.0 s (106.1 cm/s), lateral +0.275 m, yaw -0.9 deg, body >= 2.5 cm above the floor, legs >= 2.0 cm apart
+            carpet: forward +12.870 m in 15.0 s (85.8 cm/s), lateral -0.210 m, yaw -3.9 deg, body >= 3.3 cm above the floor, legs >= 5.2 cm apart
+     rugged_carpet: forward +12.307 m in 15.0 s (82.0 cm/s), lateral -0.417 m, yaw -0.0 deg, body >= 1.6 cm above the floor (too low 0.3% of the time), legs >= 4.1 cm apart
+Saved to runs/speed-datasheet-thigh0-spine2/best.json
+
+=== speed-datasheet-thigh1-spine0: hexapod.evolve --name speed-datasheet-thigh1-spine0 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 0 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh1-spine0
+gen     0  best -1.240  mean -4.416  champion -1.240  sigma 0.250  restart 0 pop 24  [5 s]  * new champion
+gen     1  best -0.689  mean -4.116  champion -0.689  sigma 0.244  restart 0 pop 24  [7 s]  * new champion
+gen     2  best -1.150  mean -3.659  champion -0.689  sigma 0.247  restart 0 pop 24  [10 s]
+gen     3  best +2.008  mean -2.675  champion +2.008  sigma 0.264  restart 0 pop 24  [12 s]  * new champion
+gen     4  best +3.299  mean -2.353  champion +3.299  sigma 0.276  restart 0 pop 24  [14 s]  * new champion
+gen     5  best +3.075  mean -1.867  champion +3.299  sigma 0.280  restart 0 pop 24  [17 s]
+gen     6  best +3.239  mean -1.713  champion +3.299  sigma 0.288  restart 0 pop 24  [19 s]
+gen     7  best +2.180  mean -1.476  champion +3.299  sigma 0.287  restart 0 pop 24  [22 s]
+gen     8  best +2.800  mean -1.141  champion +3.299  sigma 0.289  restart 0 pop 24  [24 s]
+gen     9  best +4.706  mean -0.614  champion +4.706  sigma 0.284  restart 0 pop 24  [26 s]  * new champion
+gen    10  best +5.120  mean -0.564  champion +5.120  sigma 0.280  restart 0 pop 24  [29 s]  * new champion
+gen    11  best +6.367  mean +1.578  champion +6.367  sigma 0.268  restart 0 pop 24  [31 s]  * new champion
+gen    12  best +6.154  mean +0.022  champion +6.367  sigma 0.271  restart 0 pop 24  [34 s]
+gen    13  best +7.104  mean -0.328  champion +7.104  sigma 0.277  restart 0 pop 24  [36 s]  * new champion
+gen    14  best +9.141  mean +1.732  champion +9.141  sigma 0.271  restart 0 pop 24  [39 s]  * new champion
+gen    15  best +6.956  mean +0.585  champion +9.141  sigma 0.277  restart 0 pop 24  [41 s]
+gen    16  best +6.926  mean +1.186  champion +9.141  sigma 0.275  restart 0 pop 24  [44 s]
+gen    17  best +8.893  mean +1.379  champion +9.141  sigma 0.280  restart 0 pop 24  [46 s]
+gen    18  best +9.399  mean +1.698  champion +9.399  sigma 0.278  restart 0 pop 24  [48 s]  * new champion
+gen    19  best +6.648  mean +2.178  champion +9.399  sigma 0.270  restart 0 pop 24  [51 s]
+gen    20  best +7.942  mean +1.893  champion +9.399  sigma 0.265  restart 0 pop 24  [53 s]
+gen    21  best +8.516  mean +2.912  champion +9.399  sigma 0.249  restart 0 pop 24  [55 s]
+gen    22  best +8.063  mean +5.023  champion +9.399  sigma 0.238  restart 0 pop 24  [58 s]
+gen    23  best +7.684  mean +3.351  champion +9.399  sigma 0.235  restart 0 pop 24  [60 s]
+gen    24  best +9.004  mean +4.029  champion +9.399  sigma 0.231  restart 0 pop 24  [62 s]
+gen    25  best +10.458  mean +4.460  champion +10.458  sigma 0.226  restart 0 pop 24  [65 s]  * new champion
+gen    26  best +10.019  mean +5.997  champion +10.458  sigma 0.211  restart 0 pop 24  [67 s]
+gen    27  best +10.628  mean +5.700  champion +10.628  sigma 0.205  restart 0 pop 24  [70 s]  * new champion
+gen    28  best +9.018  mean +4.880  champion +10.628  sigma 0.201  restart 0 pop 24  [72 s]
+gen    29  best +11.410  mean +5.032  champion +11.410  sigma 0.204  restart 0 pop 24  [75 s]  * new champion
+gen    30  best +10.442  mean +6.177  champion +11.410  sigma 0.196  restart 0 pop 24  [77 s]
+gen    31  best +11.199  mean +6.539  champion +11.410  sigma 0.190  restart 0 pop 24  [80 s]
+gen    32  best +11.200  mean +6.456  champion +11.410  sigma 0.185  restart 0 pop 24  [82 s]
+gen    33  best +11.706  mean +7.723  champion +11.706  sigma 0.177  restart 0 pop 24  [84 s]  * new champion
+gen    34  best +11.850  mean +7.659  champion +11.850  sigma 0.169  restart 0 pop 24  [87 s]  * new champion
+gen    35  best +11.421  mean +7.327  champion +11.850  sigma 0.168  restart 0 pop 24  [89 s]
+gen    36  best +13.051  mean +8.137  champion +13.051  sigma 0.161  restart 0 pop 24  [92 s]  * new champion
+gen    37  best +12.500  mean +9.762  champion +13.051  sigma 0.157  restart 0 pop 24  [94 s]
+gen    38  best +12.307  mean +8.360  champion +13.051  sigma 0.154  restart 0 pop 24  [96 s]
+gen    39  best +12.280  mean +9.584  champion +13.051  sigma 0.150  restart 0 pop 24  [98 s]
+gen    40  best +12.029  mean +8.058  champion +13.051  sigma 0.147  restart 0 pop 24  [101 s]
+gen    41  best +12.374  mean +8.932  champion +13.051  sigma 0.144  restart 0 pop 24  [103 s]
+gen    42  best +12.075  mean +9.144  champion +13.051  sigma 0.141  restart 0 pop 24  [106 s]
+gen    43  best +12.453  mean +9.630  champion +13.051  sigma 0.137  restart 0 pop 24  [108 s]
+gen    44  best +12.719  mean +9.675  champion +13.051  sigma 0.132  restart 0 pop 24  [110 s]
+gen    45  best +11.468  mean +9.693  champion +13.051  sigma 0.130  restart 0 pop 24  [113 s]
+gen    46  best +12.395  mean +9.697  champion +13.051  sigma 0.126  restart 0 pop 24  [115 s]
+gen    47  best +12.585  mean +10.773  champion +13.051  sigma 0.119  restart 0 pop 24  [117 s]
+gen    48  best +12.849  mean +10.513  champion +13.051  sigma 0.112  restart 0 pop 24  [120 s]
+gen    49  best +12.854  mean +10.985  champion +13.051  sigma 0.111  restart 0 pop 24  [122 s]
+gen    50  best +13.060  mean +10.681  champion +13.060  sigma 0.110  restart 0 pop 24  [125 s]  * new champion
+gen    51  best +13.763  mean +11.968  champion +13.763  sigma 0.106  restart 0 pop 24  [127 s]  * new champion
+gen    52  best +13.375  mean +12.047  champion +13.763  sigma 0.104  restart 0 pop 24  [129 s]
+gen    53  best +13.411  mean +11.527  champion +13.763  sigma 0.104  restart 0 pop 24  [132 s]
+gen    54  best +13.821  mean +12.238  champion +13.821  sigma 0.104  restart 0 pop 24  [134 s]  * new champion
+gen    55  best +13.657  mean +12.027  champion +13.821  sigma 0.101  restart 0 pop 24  [136 s]
+gen    56  best +13.641  mean +12.161  champion +13.821  sigma 0.098  restart 0 pop 24  [138 s]
+gen    57  best +13.661  mean +12.457  champion +13.821  sigma 0.095  restart 0 pop 24  [140 s]
+gen    58  best +14.098  mean +12.523  champion +14.098  sigma 0.092  restart 0 pop 24  [143 s]  * new champion
+gen    59  best +13.581  mean +12.571  champion +14.098  sigma 0.088  restart 0 pop 24  [145 s]
+gen    60  best +14.044  mean +12.639  champion +14.098  sigma 0.090  restart 0 pop 24  [147 s]
+gen    61  best +13.904  mean +12.451  champion +14.098  sigma 0.092  restart 0 pop 24  [150 s]
+gen    62  best +14.069  mean +12.627  champion +14.098  sigma 0.094  restart 0 pop 24  [152 s]
+gen    63  best +13.960  mean +12.791  champion +14.098  sigma 0.093  restart 0 pop 24  [154 s]
+gen    64  best +13.542  mean +12.255  champion +14.098  sigma 0.092  restart 0 pop 24  [157 s]
+gen    65  best +14.078  mean +12.595  champion +14.098  sigma 0.088  restart 0 pop 24  [159 s]
+gen    66  best +14.188  mean +13.055  champion +14.188  sigma 0.086  restart 0 pop 24  [161 s]  * new champion
+gen    67  best +14.200  mean +12.784  champion +14.200  sigma 0.085  restart 0 pop 24  [164 s]  * new champion
+gen    68  best +14.224  mean +13.110  champion +14.224  sigma 0.085  restart 0 pop 24  [166 s]  * new champion
+gen    69  best +14.088  mean +13.120  champion +14.224  sigma 0.086  restart 0 pop 24  [168 s]
+gen    70  best +14.475  mean +12.721  champion +14.475  sigma 0.086  restart 0 pop 24  [171 s]  * new champion
+gen    71  best +14.105  mean +12.364  champion +14.475  sigma 0.090  restart 0 pop 24  [173 s]
+gen    72  best +13.751  mean +12.913  champion +14.475  sigma 0.087  restart 0 pop 24  [175 s]
+gen    73  best +13.851  mean +13.165  champion +14.475  sigma 0.082  restart 0 pop 24  [177 s]
+gen    74  best +14.071  mean +13.016  champion +14.475  sigma 0.080  restart 0 pop 24  [180 s]
+gen    75  best +14.549  mean +13.282  champion +14.549  sigma 0.078  restart 0 pop 24  [182 s]  * new champion
+gen    76  best +14.669  mean +13.618  champion +14.669  sigma 0.078  restart 0 pop 24  [184 s]  * new champion
+gen    77  best +14.439  mean +13.447  champion +14.669  sigma 0.077  restart 0 pop 24  [187 s]
+gen    78  best +14.261  mean +13.467  champion +14.669  sigma 0.076  restart 0 pop 24  [189 s]
+gen    79  best +14.559  mean +13.447  champion +14.669  sigma 0.077  restart 0 pop 24  [191 s]
+gen    80  best +14.684  mean +13.683  champion +14.684  sigma 0.076  restart 0 pop 24  [193 s]  * new champion
+gen    81  best +14.628  mean +13.883  champion +14.684  sigma 0.076  restart 0 pop 24  [196 s]
+gen    82  best +14.792  mean +14.065  champion +14.792  sigma 0.076  restart 0 pop 24  [198 s]  * new champion
+gen    83  best +14.859  mean +13.848  champion +14.859  sigma 0.076  restart 0 pop 24  [200 s]  * new champion
+gen    84  best +14.849  mean +13.749  champion +14.859  sigma 0.078  restart 0 pop 24  [203 s]
+gen    85  best +14.646  mean +13.627  champion +14.859  sigma 0.076  restart 0 pop 24  [205 s]
+gen    86  best +14.670  mean +13.599  champion +14.859  sigma 0.075  restart 0 pop 24  [207 s]
+gen    87  best +14.835  mean +13.698  champion +14.859  sigma 0.075  restart 0 pop 24  [210 s]
+gen    88  best +15.061  mean +14.031  champion +15.061  sigma 0.071  restart 0 pop 24  [212 s]  * new champion
+gen    89  best +14.805  mean +14.056  champion +15.061  sigma 0.070  restart 0 pop 24  [214 s]
+gen    90  best +15.303  mean +13.951  champion +15.303  sigma 0.070  restart 0 pop 24  [217 s]  * new champion
+gen    91  best +14.705  mean +13.800  champion +15.303  sigma 0.068  restart 0 pop 24  [219 s]
+gen    92  best +14.847  mean +14.157  champion +15.303  sigma 0.069  restart 0 pop 24  [221 s]
+gen    93  best +15.209  mean +14.180  champion +15.303  sigma 0.068  restart 0 pop 24  [223 s]
+gen    94  best +15.263  mean +14.397  champion +15.303  sigma 0.067  restart 0 pop 24  [226 s]
+gen    95  best +15.274  mean +14.095  champion +15.303  sigma 0.067  restart 0 pop 24  [228 s]
+gen    96  best +15.155  mean +14.429  champion +15.303  sigma 0.066  restart 0 pop 24  [230 s]
+gen    97  best +15.426  mean +14.494  champion +15.426  sigma 0.063  restart 0 pop 24  [232 s]  * new champion
+gen    98  best +15.351  mean +14.231  champion +15.426  sigma 0.059  restart 0 pop 24  [234 s]
+gen    99  best +15.245  mean +14.742  champion +15.426  sigma 0.056  restart 0 pop 24  [236 s]
+
+Champion (best_ever): fitness +15.426
+          linoleum: forward +18.003 m in 15.0 s (120.0 cm/s), lateral +0.063 m, yaw -7.2 deg, body >= 4.9 cm above the floor, legs >= 1.6 cm apart
+            carpet: forward +15.262 m in 15.0 s (101.7 cm/s), lateral -0.668 m, yaw -9.1 deg, body >= 5.5 cm above the floor, legs >= 2.4 cm apart
+     rugged_carpet: forward +14.183 m in 15.0 s (94.6 cm/s), lateral -1.395 m, yaw -14.6 deg, body >= 3.5 cm above the floor, legs >= 1.5 cm apart
+Saved to runs/speed-datasheet-thigh1-spine0/best.json
+
+=== speed-datasheet-thigh1-spine1: hexapod.evolve --name speed-datasheet-thigh1-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 1 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh1-spine1
+gen     0  best +0.559  mean -3.059  champion +0.559  sigma 0.250  restart 0 pop 24  [5 s]  * new champion
+gen     1  best +3.035  mean -2.138  champion +3.035  sigma 0.245  restart 0 pop 24  [8 s]  * new champion
+gen     2  best +3.251  mean -1.536  champion +3.251  sigma 0.256  restart 0 pop 24  [10 s]  * new champion
+gen     3  best +7.849  mean +1.657  champion +7.849  sigma 0.271  restart 0 pop 24  [12 s]  * new champion
+gen     4  best +6.982  mean +1.195  champion +7.849  sigma 0.292  restart 0 pop 24  [15 s]
+gen     5  best +4.732  mean +0.709  champion +7.849  sigma 0.308  restart 0 pop 24  [17 s]
+gen     6  best +5.473  mean -0.818  champion +7.849  sigma 0.302  restart 0 pop 24  [20 s]
+gen     7  best +7.400  mean +1.120  champion +7.849  sigma 0.289  restart 0 pop 24  [22 s]
+gen     8  best +9.542  mean +2.988  champion +9.542  sigma 0.278  restart 0 pop 24  [25 s]  * new champion
+gen     9  best +6.871  mean +2.264  champion +9.542  sigma 0.279  restart 0 pop 24  [27 s]
+gen    10  best +7.378  mean +3.414  champion +9.542  sigma 0.278  restart 0 pop 24  [30 s]
+gen    11  best +8.484  mean +2.952  champion +9.542  sigma 0.279  restart 0 pop 24  [32 s]
+gen    12  best +6.957  mean +1.561  champion +9.542  sigma 0.275  restart 0 pop 24  [35 s]
+gen    13  best +8.152  mean +2.759  champion +9.542  sigma 0.283  restart 0 pop 24  [37 s]
+gen    14  best +9.836  mean +3.291  champion +9.836  sigma 0.284  restart 0 pop 24  [40 s]  * new champion
+gen    15  best +7.926  mean +1.410  champion +9.836  sigma 0.272  restart 0 pop 24  [42 s]
+gen    16  best +7.590  mean +2.965  champion +9.836  sigma 0.275  restart 0 pop 24  [44 s]
+gen    17  best +8.644  mean +4.015  champion +9.836  sigma 0.287  restart 0 pop 24  [47 s]
+gen    18  best +5.858  mean +2.629  champion +9.836  sigma 0.289  restart 0 pop 24  [49 s]
+gen    19  best +7.993  mean +2.896  champion +9.836  sigma 0.281  restart 0 pop 24  [52 s]
+gen    20  best +8.310  mean +3.696  champion +9.836  sigma 0.272  restart 0 pop 24  [54 s]
+gen    21  best +10.158  mean +4.671  champion +10.158  sigma 0.266  restart 0 pop 24  [57 s]  * new champion
+gen    22  best +9.627  mean +4.651  champion +10.158  sigma 0.260  restart 0 pop 24  [59 s]
+gen    23  best +9.036  mean +4.259  champion +10.158  sigma 0.249  restart 0 pop 24  [61 s]
+gen    24  best +9.386  mean +5.561  champion +10.158  sigma 0.248  restart 0 pop 24  [64 s]
+gen    25  best +10.456  mean +5.857  champion +10.456  sigma 0.242  restart 0 pop 24  [66 s]  * new champion
+gen    26  best +10.542  mean +5.815  champion +10.542  sigma 0.238  restart 0 pop 24  [69 s]  * new champion
+gen    27  best +11.084  mean +5.482  champion +11.084  sigma 0.235  restart 0 pop 24  [71 s]  * new champion
+gen    28  best +10.037  mean +3.017  champion +11.084  sigma 0.236  restart 0 pop 24  [73 s]
+gen    29  best +12.547  mean +5.327  champion +12.547  sigma 0.221  restart 0 pop 24  [76 s]  * new champion
+gen    30  best +11.646  mean +6.023  champion +12.547  sigma 0.209  restart 0 pop 24  [78 s]
+gen    31  best +11.874  mean +8.142  champion +12.547  sigma 0.206  restart 0 pop 24  [81 s]
+gen    32  best +12.148  mean +7.338  champion +12.547  sigma 0.207  restart 0 pop 24  [83 s]
+gen    33  best +13.097  mean +7.129  champion +13.097  sigma 0.212  restart 0 pop 24  [85 s]  * new champion
+gen    34  best +12.498  mean +7.063  champion +13.097  sigma 0.216  restart 0 pop 24  [88 s]
+gen    35  best +13.009  mean +7.300  champion +13.097  sigma 0.223  restart 0 pop 24  [90 s]
+gen    36  best +11.527  mean +7.872  champion +13.097  sigma 0.219  restart 0 pop 24  [93 s]
+gen    37  best +12.098  mean +7.876  champion +13.097  sigma 0.221  restart 0 pop 24  [95 s]
+gen    38  best +12.926  mean +6.233  champion +13.097  sigma 0.212  restart 0 pop 24  [97 s]
+gen    39  best +12.093  mean +7.758  champion +13.097  sigma 0.205  restart 0 pop 24  [100 s]
+gen    40  best +13.927  mean +8.542  champion +13.927  sigma 0.195  restart 0 pop 24  [102 s]  * new champion
+gen    41  best +13.852  mean +9.368  champion +13.927  sigma 0.186  restart 0 pop 24  [105 s]
+gen    42  best +12.759  mean +8.118  champion +13.927  sigma 0.182  restart 0 pop 24  [107 s]
+gen    43  best +12.775  mean +8.850  champion +13.927  sigma 0.178  restart 0 pop 24  [109 s]
+gen    44  best +12.036  mean +9.129  champion +13.927  sigma 0.170  restart 0 pop 24  [112 s]
+gen    45  best +14.508  mean +9.689  champion +14.508  sigma 0.160  restart 0 pop 24  [114 s]  * new champion
+gen    46  best +13.318  mean +10.643  champion +14.508  sigma 0.153  restart 0 pop 24  [116 s]
+gen    47  best +13.457  mean +11.193  champion +14.508  sigma 0.147  restart 0 pop 24  [119 s]
+gen    48  best +12.937  mean +11.370  champion +14.508  sigma 0.137  restart 0 pop 24  [121 s]
+gen    49  best +13.262  mean +10.878  champion +14.508  sigma 0.130  restart 0 pop 24  [123 s]
+gen    50  best +13.902  mean +11.137  champion +14.508  sigma 0.125  restart 0 pop 24  [125 s]
+gen    51  best +14.237  mean +12.582  champion +14.508  sigma 0.122  restart 0 pop 24  [128 s]
+gen    52  best +14.342  mean +12.194  champion +14.508  sigma 0.121  restart 0 pop 24  [130 s]
+gen    53  best +13.967  mean +11.896  champion +14.508  sigma 0.115  restart 0 pop 24  [132 s]
+gen    54  best +14.048  mean +12.600  champion +14.508  sigma 0.112  restart 0 pop 24  [134 s]
+gen    55  best +14.317  mean +11.940  champion +14.508  sigma 0.111  restart 0 pop 24  [137 s]
+gen    56  best +14.186  mean +12.348  champion +14.508  sigma 0.108  restart 0 pop 24  [139 s]
+gen    57  best +14.811  mean +12.510  champion +14.811  sigma 0.104  restart 0 pop 24  [141 s]  * new champion
+gen    58  best +13.999  mean +12.664  champion +14.811  sigma 0.099  restart 0 pop 24  [143 s]
+gen    59  best +14.303  mean +12.695  champion +14.811  sigma 0.099  restart 0 pop 24  [146 s]
+gen    60  best +14.569  mean +13.187  champion +14.811  sigma 0.098  restart 0 pop 24  [148 s]
+gen    61  best +14.484  mean +12.923  champion +14.811  sigma 0.102  restart 0 pop 24  [150 s]
+gen    62  best +14.558  mean +12.800  champion +14.811  sigma 0.102  restart 0 pop 24  [152 s]
+gen    63  best +14.951  mean +13.474  champion +14.951  sigma 0.096  restart 0 pop 24  [154 s]  * new champion
+gen    64  best +14.154  mean +13.103  champion +14.951  sigma 0.094  restart 0 pop 24  [156 s]
+gen    65  best +14.909  mean +12.925  champion +14.951  sigma 0.091  restart 0 pop 24  [159 s]
+gen    66  best +14.624  mean +13.597  champion +14.951  sigma 0.087  restart 0 pop 24  [161 s]
+gen    67  best +14.730  mean +13.480  champion +14.951  sigma 0.084  restart 0 pop 24  [163 s]
+gen    68  best +14.663  mean +13.165  champion +14.951  sigma 0.082  restart 0 pop 24  [165 s]
+gen    69  best +15.036  mean +14.037  champion +15.036  sigma 0.079  restart 0 pop 24  [167 s]  * new champion
+gen    70  best +15.044  mean +14.141  champion +15.044  sigma 0.074  restart 0 pop 24  [169 s]  * new champion
+gen    71  best +15.132  mean +13.627  champion +15.132  sigma 0.072  restart 0 pop 24  [172 s]  * new champion
+gen    72  best +15.235  mean +14.216  champion +15.235  sigma 0.072  restart 0 pop 24  [174 s]  * new champion
+gen    73  best +14.924  mean +14.090  champion +15.235  sigma 0.070  restart 0 pop 24  [176 s]
+gen    74  best +15.234  mean +14.312  champion +15.235  sigma 0.069  restart 0 pop 24  [178 s]
+gen    75  best +14.846  mean +13.940  champion +15.235  sigma 0.069  restart 0 pop 24  [180 s]
+gen    76  best +15.193  mean +14.418  champion +15.235  sigma 0.067  restart 0 pop 24  [182 s]
+gen    77  best +15.479  mean +14.370  champion +15.479  sigma 0.065  restart 0 pop 24  [184 s]  * new champion
+gen    78  best +15.519  mean +14.371  champion +15.519  sigma 0.066  restart 0 pop 24  [186 s]  * new champion
+gen    79  best +15.637  mean +14.185  champion +15.637  sigma 0.063  restart 0 pop 24  [189 s]  * new champion
+gen    80  best +15.444  mean +14.539  champion +15.637  sigma 0.065  restart 0 pop 24  [191 s]
+gen    81  best +15.488  mean +14.821  champion +15.637  sigma 0.067  restart 0 pop 24  [193 s]
+gen    82  best +15.710  mean +14.549  champion +15.710  sigma 0.073  restart 0 pop 24  [195 s]  * new champion
+gen    83  best +15.627  mean +14.465  champion +15.710  sigma 0.075  restart 0 pop 24  [197 s]
+gen    84  best +15.543  mean +14.454  champion +15.710  sigma 0.072  restart 0 pop 24  [199 s]
+gen    85  best +15.674  mean +14.782  champion +15.710  sigma 0.070  restart 0 pop 24  [201 s]
+gen    86  best +15.453  mean +14.539  champion +15.710  sigma 0.070  restart 0 pop 24  [203 s]
+gen    87  best +15.472  mean +14.602  champion +15.710  sigma 0.070  restart 0 pop 24  [205 s]
+gen    88  best +15.556  mean +14.874  champion +15.710  sigma 0.070  restart 0 pop 24  [208 s]
+gen    89  best +15.873  mean +14.599  champion +15.873  sigma 0.069  restart 0 pop 24  [210 s]  * new champion
+gen    90  best +15.857  mean +14.866  champion +15.873  sigma 0.068  restart 0 pop 24  [212 s]
+gen    91  best +15.631  mean +15.058  champion +15.873  sigma 0.066  restart 0 pop 24  [214 s]
+gen    92  best +15.809  mean +15.095  champion +15.873  sigma 0.064  restart 0 pop 24  [216 s]
+gen    93  best +15.986  mean +14.929  champion +15.986  sigma 0.061  restart 0 pop 24  [218 s]  * new champion
+gen    94  best +16.185  mean +14.962  champion +16.185  sigma 0.061  restart 0 pop 24  [220 s]  * new champion
+gen    95  best +16.547  mean +15.341  champion +16.547  sigma 0.059  restart 0 pop 24  [222 s]  * new champion
+gen    96  best +16.164  mean +15.331  champion +16.547  sigma 0.057  restart 0 pop 24  [224 s]
+gen    97  best +16.303  mean +15.424  champion +16.547  sigma 0.056  restart 0 pop 24  [227 s]
+gen    98  best +16.367  mean +15.416  champion +16.547  sigma 0.056  restart 0 pop 24  [229 s]
+gen    99  best +16.013  mean +15.264  champion +16.547  sigma 0.056  restart 0 pop 24  [231 s]
+
+Champion (best_ever): fitness +16.547
+          linoleum: forward +19.445 m in 15.0 s (129.6 cm/s), lateral -0.163 m, yaw +0.5 deg, body >= 4.7 cm above the floor, legs >= 1.1 cm apart
+            carpet: forward +16.186 m in 15.0 s (107.9 cm/s), lateral -0.522 m, yaw +0.1 deg, body >= 5.3 cm above the floor, legs >= 3.2 cm apart
+     rugged_carpet: forward +15.034 m in 15.0 s (100.2 cm/s), lateral +0.237 m, yaw +2.9 deg, body >= 4.1 cm above the floor, legs >= -0.8 cm apart (too close 1.0% of the time)
+Saved to runs/speed-datasheet-thigh1-spine1/best.json
+
+=== speed-datasheet-thigh1-spine2: hexapod.evolve --name speed-datasheet-thigh1-spine2 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --upper-leg-bricks 1 --spine-spacer-bricks 2 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-thigh1-spine2
+gen     0  best +4.979  mean -0.108  champion +4.979  sigma 0.250  restart 0 pop 24  [5 s]  * new champion
+gen     1  best +4.650  mean +1.590  champion +4.979  sigma 0.250  restart 0 pop 24  [8 s]
+gen     2  best +7.064  mean +1.134  champion +7.064  sigma 0.259  restart 0 pop 24  [11 s]  * new champion
+gen     3  best +4.863  mean +2.035  champion +7.064  sigma 0.270  restart 0 pop 24  [14 s]
+gen     4  best +6.860  mean +2.730  champion +7.064  sigma 0.274  restart 0 pop 24  [16 s]
+gen     5  best +7.090  mean +3.409  champion +7.090  sigma 0.268  restart 0 pop 24  [19 s]  * new champion
+gen     6  best +9.478  mean +3.213  champion +9.478  sigma 0.269  restart 0 pop 24  [21 s]  * new champion
+gen     7  best +9.237  mean +2.834  champion +9.478  sigma 0.268  restart 0 pop 24  [24 s]
+gen     8  best +9.393  mean +4.363  champion +9.478  sigma 0.262  restart 0 pop 24  [27 s]
+gen     9  best +7.795  mean +4.274  champion +9.478  sigma 0.261  restart 0 pop 24  [29 s]
+gen    10  best +9.645  mean +5.824  champion +9.645  sigma 0.243  restart 0 pop 24  [32 s]  * new champion
+gen    11  best +13.048  mean +5.015  champion +13.048  sigma 0.238  restart 0 pop 24  [35 s]  * new champion
+gen    12  best +10.234  mean +4.027  champion +13.048  sigma 0.236  restart 0 pop 24  [37 s]
+gen    13  best +10.687  mean +5.232  champion +13.048  sigma 0.241  restart 0 pop 24  [40 s]
+gen    14  best +9.959  mean +5.610  champion +13.048  sigma 0.241  restart 0 pop 24  [43 s]
+gen    15  best +10.004  mean +4.436  champion +13.048  sigma 0.238  restart 0 pop 24  [46 s]
+gen    16  best +10.652  mean +3.958  champion +13.048  sigma 0.239  restart 0 pop 24  [48 s]
+gen    17  best +9.053  mean +3.928  champion +13.048  sigma 0.246  restart 0 pop 24  [51 s]
+gen    18  best +9.932  mean +3.769  champion +13.048  sigma 0.252  restart 0 pop 24  [54 s]
+gen    19  best +12.352  mean +6.190  champion +13.048  sigma 0.247  restart 0 pop 24  [57 s]
+gen    20  best +10.901  mean +5.915  champion +13.048  sigma 0.235  restart 0 pop 24  [60 s]
+gen    21  best +11.507  mean +6.729  champion +13.048  sigma 0.221  restart 0 pop 24  [62 s]
+gen    22  best +11.112  mean +7.545  champion +13.048  sigma 0.213  restart 0 pop 24  [65 s]
+gen    23  best +12.277  mean +7.880  champion +13.048  sigma 0.203  restart 0 pop 24  [68 s]
+gen    24  best +12.585  mean +8.670  champion +13.048  sigma 0.200  restart 0 pop 24  [70 s]
+gen    25  best +12.387  mean +7.260  champion +13.048  sigma 0.195  restart 0 pop 24  [73 s]
+gen    26  best +12.448  mean +7.961  champion +13.048  sigma 0.192  restart 0 pop 24  [75 s]
+gen    27  best +13.319  mean +9.637  champion +13.319  sigma 0.183  restart 0 pop 24  [78 s]  * new champion
+gen    28  best +12.645  mean +8.666  champion +13.319  sigma 0.176  restart 0 pop 24  [80 s]
+gen    29  best +14.215  mean +9.147  champion +14.215  sigma 0.173  restart 0 pop 24  [83 s]  * new champion
+gen    30  best +12.759  mean +9.352  champion +14.215  sigma 0.174  restart 0 pop 24  [86 s]
+gen    31  best +14.275  mean +10.489  champion +14.275  sigma 0.170  restart 0 pop 24  [88 s]  * new champion
+gen    32  best +13.465  mean +10.809  champion +14.275  sigma 0.160  restart 0 pop 24  [91 s]
+gen    33  best +13.801  mean +10.232  champion +14.275  sigma 0.153  restart 0 pop 24  [94 s]
+gen    34  best +13.848  mean +10.916  champion +14.275  sigma 0.144  restart 0 pop 24  [96 s]
+gen    35  best +13.729  mean +11.152  champion +14.275  sigma 0.140  restart 0 pop 24  [99 s]
+gen    36  best +14.170  mean +11.917  champion +14.275  sigma 0.136  restart 0 pop 24  [101 s]
+gen    37  best +14.098  mean +12.270  champion +14.275  sigma 0.128  restart 0 pop 24  [104 s]
+gen    38  best +14.396  mean +12.508  champion +14.396  sigma 0.118  restart 0 pop 24  [106 s]  * new champion
+gen    39  best +14.249  mean +12.612  champion +14.396  sigma 0.113  restart 0 pop 24  [108 s]
+gen    40  best +14.238  mean +12.297  champion +14.396  sigma 0.110  restart 0 pop 24  [111 s]
+gen    41  best +14.118  mean +12.449  champion +14.396  sigma 0.109  restart 0 pop 24  [113 s]
+gen    42  best +15.625  mean +12.842  champion +15.625  sigma 0.108  restart 0 pop 24  [116 s]  * new champion
+gen    43  best +15.010  mean +12.973  champion +15.625  sigma 0.107  restart 0 pop 24  [118 s]
+gen    44  best +14.624  mean +13.361  champion +15.625  sigma 0.108  restart 0 pop 24  [121 s]
+gen    45  best +14.718  mean +13.330  champion +15.625  sigma 0.109  restart 0 pop 24  [123 s]
+gen    46  best +14.817  mean +13.185  champion +15.625  sigma 0.107  restart 0 pop 24  [125 s]
+gen    47  best +15.087  mean +13.368  champion +15.625  sigma 0.109  restart 0 pop 24  [128 s]
+gen    48  best +15.506  mean +13.413  champion +15.625  sigma 0.104  restart 0 pop 24  [130 s]
+gen    49  best +15.084  mean +12.883  champion +15.625  sigma 0.103  restart 0 pop 24  [133 s]
+gen    50  best +15.279  mean +13.544  champion +15.625  sigma 0.103  restart 0 pop 24  [135 s]
+gen    51  best +14.936  mean +13.583  champion +15.625  sigma 0.102  restart 0 pop 24  [137 s]
+gen    52  best +15.332  mean +13.765  champion +15.625  sigma 0.102  restart 0 pop 24  [140 s]
+gen    53  best +14.886  mean +13.704  champion +15.625  sigma 0.102  restart 0 pop 24  [142 s]
+gen    54  best +15.558  mean +14.001  champion +15.625  sigma 0.101  restart 0 pop 24  [145 s]
+gen    55  best +15.071  mean +13.540  champion +15.625  sigma 0.096  restart 0 pop 24  [147 s]
+gen    56  best +15.034  mean +13.966  champion +15.625  sigma 0.092  restart 0 pop 24  [150 s]
+gen    57  best +15.052  mean +14.188  champion +15.625  sigma 0.091  restart 0 pop 24  [152 s]
+gen    58  best +15.195  mean +13.827  champion +15.625  sigma 0.092  restart 0 pop 24  [154 s]
+gen    59  best +15.468  mean +13.627  champion +15.625  sigma 0.092  restart 0 pop 24  [157 s]
+gen    60  best +15.680  mean +14.019  champion +15.680  sigma 0.091  restart 0 pop 24  [159 s]  * new champion
+gen    61  best +15.714  mean +14.018  champion +15.714  sigma 0.092  restart 0 pop 24  [162 s]  * new champion
+gen    62  best +15.480  mean +14.072  champion +15.714  sigma 0.089  restart 0 pop 24  [164 s]
+gen    63  best +15.843  mean +14.560  champion +15.843  sigma 0.085  restart 0 pop 24  [166 s]  * new champion
+gen    64  best +15.684  mean +14.827  champion +15.843  sigma 0.082  restart 0 pop 24  [169 s]
+gen    65  best +15.943  mean +14.532  champion +15.943  sigma 0.085  restart 0 pop 24  [171 s]  * new champion
+gen    66  best +15.615  mean +14.412  champion +15.943  sigma 0.087  restart 0 pop 24  [173 s]
+gen    67  best +15.759  mean +14.324  champion +15.943  sigma 0.088  restart 0 pop 24  [176 s]
+gen    68  best +15.932  mean +13.999  champion +15.943  sigma 0.087  restart 0 pop 24  [178 s]
+gen    69  best +15.708  mean +14.710  champion +15.943  sigma 0.089  restart 0 pop 24  [180 s]
+gen    70  best +15.753  mean +14.474  champion +15.943  sigma 0.088  restart 0 pop 24  [182 s]
+gen    71  best +15.788  mean +14.058  champion +15.943  sigma 0.089  restart 0 pop 24  [185 s]
+gen    72  best +15.939  mean +14.164  champion +15.943  sigma 0.088  restart 0 pop 24  [187 s]
+gen    73  best +15.766  mean +14.267  champion +15.943  sigma 0.083  restart 0 pop 24  [189 s]
+gen    74  best +16.379  mean +14.789  champion +16.379  sigma 0.079  restart 0 pop 24  [192 s]  * new champion
+gen    75  best +15.829  mean +13.951  champion +16.379  sigma 0.075  restart 0 pop 24  [194 s]
+gen    76  best +16.131  mean +15.200  champion +16.379  sigma 0.072  restart 0 pop 24  [196 s]
+gen    77  best +16.128  mean +14.792  champion +16.379  sigma 0.068  restart 0 pop 24  [199 s]
+gen    78  best +15.993  mean +14.953  champion +16.379  sigma 0.066  restart 0 pop 24  [201 s]
+gen    79  best +16.312  mean +14.988  champion +16.379  sigma 0.063  restart 0 pop 24  [203 s]
+gen    80  best +16.373  mean +15.466  champion +16.379  sigma 0.061  restart 0 pop 24  [205 s]
+gen    81  best +16.315  mean +15.404  champion +16.379  sigma 0.059  restart 0 pop 24  [208 s]
+gen    82  best +16.279  mean +15.400  champion +16.379  sigma 0.057  restart 0 pop 24  [210 s]
+gen    83  best +16.480  mean +15.382  champion +16.480  sigma 0.054  restart 0 pop 24  [212 s]  * new champion
+gen    84  best +16.169  mean +14.947  champion +16.480  sigma 0.056  restart 0 pop 24  [214 s]
+gen    85  best +16.142  mean +15.148  champion +16.480  sigma 0.056  restart 0 pop 24  [217 s]
+gen    86  best +16.324  mean +15.266  champion +16.480  sigma 0.055  restart 0 pop 24  [219 s]
+gen    87  best +16.334  mean +15.534  champion +16.480  sigma 0.053  restart 0 pop 24  [221 s]
+gen    88  best +16.527  mean +15.688  champion +16.527  sigma 0.051  restart 0 pop 24  [223 s]  * new champion
+gen    89  best +16.503  mean +15.562  champion +16.527  sigma 0.050  restart 0 pop 24  [226 s]
+gen    90  best +16.385  mean +15.554  champion +16.527  sigma 0.049  restart 0 pop 24  [228 s]
+gen    91  best +16.584  mean +15.679  champion +16.584  sigma 0.048  restart 0 pop 24  [231 s]  * new champion
+gen    92  best +16.361  mean +15.463  champion +16.584  sigma 0.048  restart 0 pop 24  [233 s]
+gen    93  best +16.861  mean +15.581  champion +16.861  sigma 0.047  restart 0 pop 24  [236 s]  * new champion
+gen    94  best +16.535  mean +15.680  champion +16.861  sigma 0.045  restart 0 pop 24  [238 s]
+gen    95  best +16.428  mean +15.652  champion +16.861  sigma 0.044  restart 0 pop 24  [241 s]
+gen    96  best +16.615  mean +16.018  champion +16.861  sigma 0.042  restart 0 pop 24  [243 s]
+gen    97  best +16.644  mean +15.936  champion +16.861  sigma 0.043  restart 0 pop 24  [245 s]
+gen    98  best +16.654  mean +15.810  champion +16.861  sigma 0.044  restart 0 pop 24  [248 s]
+gen    99  best +16.692  mean +15.746  champion +16.861  sigma 0.044  restart 0 pop 24  [250 s]
+
+Champion (best_ever): fitness +16.861
+          linoleum: forward +19.557 m in 15.0 s (130.4 cm/s), lateral -0.087 m, yaw +1.5 deg, body >= 4.1 cm above the floor, legs >= 1.5 cm apart
+            carpet: forward +16.243 m in 15.0 s (108.3 cm/s), lateral +0.075 m, yaw +1.2 deg, body >= 5.5 cm above the floor, legs >= 3.4 cm apart
+     rugged_carpet: forward +15.103 m in 15.0 s (100.7 cm/s), lateral -0.421 m, yaw -5.3 deg, body >= 2.7 cm above the floor, legs >= 3.6 cm apart
+Saved to runs/speed-datasheet-thigh1-spine2/best.json
+
+=== speed-datasheet-knee45-spine1: hexapod.evolve --name speed-datasheet-knee45-spine1 --overwrite --terrains linoleum carpet rugged_carpet --generations 100 --seed 42 --min-leg-gap 0.01 --knee-rotation 45 --spine-spacer-bricks 1 --calibration experiments/datasheet_servo.json
+Evolving 19 genes | pop 24 x 100 generations | 3 rollout(s) of 15 s per genome | 16 worker(s) -> runs/speed-datasheet-knee45-spine1
+gen     0  best +0.773  mean -1.766  champion +0.773  sigma 0.250  restart 0 pop 24  [4 s]  * new champion
+gen     1  best +2.613  mean -0.286  champion +2.613  sigma 0.238  restart 0 pop 24  [6 s]  * new champion
+gen     2  best +2.328  mean +0.254  champion +2.613  sigma 0.229  restart 0 pop 24  [8 s]
+gen     3  best +2.512  mean +0.040  champion +2.613  sigma 0.232  restart 0 pop 24  [11 s]
+gen     4  best +3.647  mean +0.131  champion +3.647  sigma 0.232  restart 0 pop 24  [13 s]  * new champion
+gen     5  best +3.686  mean +0.924  champion +3.686  sigma 0.238  restart 0 pop 24  [15 s]  * new champion
+gen     6  best +4.107  mean +1.501  champion +4.107  sigma 0.240  restart 0 pop 24  [17 s]  * new champion
+gen     7  best +5.418  mean +0.547  champion +5.418  sigma 0.254  restart 0 pop 24  [19 s]  * new champion
+gen     8  best +4.000  mean +1.578  champion +5.418  sigma 0.260  restart 0 pop 24  [21 s]
+gen     9  best +7.638  mean +2.617  champion +7.638  sigma 0.265  restart 0 pop 24  [23 s]  * new champion
+gen    10  best +5.726  mean +1.898  champion +7.638  sigma 0.282  restart 0 pop 24  [25 s]
+gen    11  best +4.911  mean +1.940  champion +7.638  sigma 0.301  restart 0 pop 24  [27 s]
+gen    12  best +5.086  mean +1.137  champion +7.638  sigma 0.304  restart 0 pop 24  [28 s]
+gen    13  best +5.917  mean +2.283  champion +7.638  sigma 0.307  restart 0 pop 24  [30 s]
+gen    14  best +5.251  mean +2.616  champion +7.638  sigma 0.305  restart 0 pop 24  [32 s]
+gen    15  best +6.137  mean +1.449  champion +7.638  sigma 0.291  restart 0 pop 24  [34 s]
+gen    16  best +5.856  mean +2.801  champion +7.638  sigma 0.288  restart 0 pop 24  [36 s]
+gen    17  best +5.785  mean +2.218  champion +7.638  sigma 0.292  restart 0 pop 24  [38 s]
+gen    18  best +6.344  mean +2.178  champion +7.638  sigma 0.289  restart 0 pop 24  [40 s]
+gen    19  best +6.918  mean +3.637  champion +7.638  sigma 0.281  restart 0 pop 24  [42 s]
+gen    20  best +7.588  mean +3.723  champion +7.638  sigma 0.277  restart 0 pop 24  [44 s]
+gen    21  best +7.607  mean +3.527  champion +7.638  sigma 0.272  restart 0 pop 24  [46 s]
+gen    22  best +6.947  mean +3.861  champion +7.638  sigma 0.267  restart 0 pop 24  [48 s]
+gen    23  best +7.889  mean +4.116  champion +7.889  sigma 0.266  restart 0 pop 24  [50 s]  * new champion
+gen    24  best +8.437  mean +4.978  champion +8.437  sigma 0.259  restart 0 pop 24  [52 s]  * new champion
+gen    25  best +8.681  mean +4.510  champion +8.681  sigma 0.250  restart 0 pop 24  [54 s]  * new champion
+gen    26  best +9.519  mean +4.298  champion +9.519  sigma 0.242  restart 0 pop 24  [56 s]  * new champion
+gen    27  best +9.155  mean +5.686  champion +9.519  sigma 0.243  restart 0 pop 24  [57 s]
+gen    28  best +8.620  mean +4.298  champion +9.519  sigma 0.242  restart 0 pop 24  [59 s]
+gen    29  best +9.861  mean +6.025  champion +9.861  sigma 0.232  restart 0 pop 24  [61 s]  * new champion
+gen    30  best +9.061  mean +5.839  champion +9.861  sigma 0.226  restart 0 pop 24  [63 s]
+gen    31  best +8.286  mean +5.220  champion +9.861  sigma 0.220  restart 0 pop 24  [65 s]
+gen    32  best +9.663  mean +6.909  champion +9.861  sigma 0.213  restart 0 pop 24  [67 s]
+gen    33  best +9.468  mean +6.694  champion +9.861  sigma 0.204  restart 0 pop 24  [69 s]
+gen    34  best +10.464  mean +7.324  champion +10.464  sigma 0.190  restart 0 pop 24  [71 s]  * new champion
+gen    35  best +11.151  mean +7.873  champion +11.151  sigma 0.187  restart 0 pop 24  [73 s]  * new champion
+gen    36  best +11.409  mean +8.322  champion +11.409  sigma 0.179  restart 0 pop 24  [75 s]  * new champion
+gen    37  best +10.799  mean +7.951  champion +11.409  sigma 0.177  restart 0 pop 24  [77 s]
+gen    38  best +11.690  mean +7.834  champion +11.690  sigma 0.174  restart 0 pop 24  [79 s]  * new champion
+gen    39  best +12.025  mean +9.051  champion +12.025  sigma 0.171  restart 0 pop 24  [81 s]  * new champion
+gen    40  best +11.303  mean +8.418  champion +12.025  sigma 0.165  restart 0 pop 24  [83 s]
+gen    41  best +12.084  mean +8.579  champion +12.084  sigma 0.158  restart 0 pop 24  [85 s]  * new champion
+gen    42  best +10.904  mean +8.829  champion +12.084  sigma 0.156  restart 0 pop 24  [87 s]
+gen    43  best +11.188  mean +9.102  champion +12.084  sigma 0.152  restart 0 pop 24  [89 s]
+gen    44  best +11.594  mean +9.212  champion +12.084  sigma 0.153  restart 0 pop 24  [91 s]
+gen    45  best +11.387  mean +8.565  champion +12.084  sigma 0.162  restart 0 pop 24  [93 s]
+gen    46  best +11.188  mean +8.237  champion +12.084  sigma 0.170  restart 0 pop 24  [94 s]
+gen    47  best +11.437  mean +8.543  champion +12.084  sigma 0.172  restart 0 pop 24  [96 s]
+gen    48  best +12.584  mean +9.460  champion +12.584  sigma 0.166  restart 0 pop 24  [98 s]  * new champion
+gen    49  best +11.781  mean +8.344  champion +12.584  sigma 0.167  restart 0 pop 24  [100 s]
+gen    50  best +11.660  mean +8.820  champion +12.584  sigma 0.164  restart 0 pop 24  [102 s]
+gen    51  best +12.598  mean +9.453  champion +12.598  sigma 0.157  restart 0 pop 24  [104 s]  * new champion
+gen    52  best +12.179  mean +10.582  champion +12.598  sigma 0.153  restart 0 pop 24  [106 s]
+gen    53  best +12.732  mean +9.930  champion +12.732  sigma 0.147  restart 0 pop 24  [108 s]  * new champion
+gen    54  best +12.589  mean +10.925  champion +12.732  sigma 0.145  restart 0 pop 24  [110 s]
+gen    55  best +12.119  mean +10.621  champion +12.732  sigma 0.147  restart 0 pop 24  [112 s]
+gen    56  best +12.786  mean +9.750  champion +12.786  sigma 0.151  restart 0 pop 24  [114 s]  * new champion
+gen    57  best +12.703  mean +10.499  champion +12.786  sigma 0.144  restart 0 pop 24  [115 s]
+gen    58  best +13.124  mean +10.778  champion +13.124  sigma 0.134  restart 0 pop 24  [117 s]  * new champion
+gen    59  best +12.342  mean +10.797  champion +13.124  sigma 0.129  restart 0 pop 24  [119 s]
+gen    60  best +13.343  mean +11.046  champion +13.343  sigma 0.125  restart 0 pop 24  [121 s]  * new champion
+gen    61  best +12.745  mean +11.212  champion +13.343  sigma 0.124  restart 0 pop 24  [123 s]
+gen    62  best +13.141  mean +11.286  champion +13.343  sigma 0.124  restart 0 pop 24  [125 s]
+gen    63  best +13.016  mean +11.349  champion +13.343  sigma 0.127  restart 0 pop 24  [127 s]
+gen    64  best +12.655  mean +11.054  champion +13.343  sigma 0.128  restart 0 pop 24  [129 s]
+gen    65  best +13.160  mean +11.041  champion +13.343  sigma 0.129  restart 0 pop 24  [131 s]
+gen    66  best +12.484  mean +10.653  champion +13.343  sigma 0.132  restart 0 pop 24  [132 s]
+gen    67  best +12.745  mean +11.171  champion +13.343  sigma 0.126  restart 0 pop 24  [134 s]
+gen    68  best +12.967  mean +11.191  champion +13.343  sigma 0.125  restart 0 pop 24  [136 s]
+gen    69  best +13.035  mean +11.705  champion +13.343  sigma 0.124  restart 0 pop 24  [138 s]
+gen    70  best +12.932  mean +11.489  champion +13.343  sigma 0.124  restart 0 pop 24  [140 s]
+gen    71  best +12.698  mean +11.222  champion +13.343  sigma 0.125  restart 0 pop 24  [142 s]
+gen    72  best +12.804  mean +11.837  champion +13.343  sigma 0.124  restart 0 pop 24  [144 s]
+gen    73  best +13.570  mean +11.446  champion +13.570  sigma 0.124  restart 0 pop 24  [146 s]  * new champion
+gen    74  best +12.970  mean +11.412  champion +13.570  sigma 0.119  restart 0 pop 24  [148 s]
+gen    75  best +12.673  mean +11.520  champion +13.570  sigma 0.114  restart 0 pop 24  [150 s]
+gen    76  best +13.225  mean +11.923  champion +13.570  sigma 0.113  restart 0 pop 24  [151 s]
+gen    77  best +12.979  mean +12.203  champion +13.570  sigma 0.105  restart 0 pop 24  [153 s]
+gen    78  best +13.612  mean +12.125  champion +13.612  sigma 0.103  restart 0 pop 24  [155 s]  * new champion
+gen    79  best +12.911  mean +12.180  champion +13.612  sigma 0.098  restart 0 pop 24  [157 s]
+gen    80  best +13.529  mean +12.360  champion +13.612  sigma 0.095  restart 0 pop 24  [159 s]
+gen    81  best +13.772  mean +12.445  champion +13.772  sigma 0.093  restart 0 pop 24  [161 s]  * new champion
+gen    82  best +13.332  mean +12.526  champion +13.772  sigma 0.091  restart 0 pop 24  [163 s]
+gen    83  best +13.377  mean +12.400  champion +13.772  sigma 0.089  restart 0 pop 24  [165 s]
+gen    84  best +13.120  mean +12.477  champion +13.772  sigma 0.090  restart 0 pop 24  [167 s]
+gen    85  best +13.491  mean +12.571  champion +13.772  sigma 0.089  restart 0 pop 24  [169 s]
+gen    86  best +13.789  mean +12.579  champion +13.789  sigma 0.092  restart 0 pop 24  [171 s]  * new champion
+gen    87  best +13.270  mean +12.291  champion +13.789  sigma 0.097  restart 0 pop 24  [173 s]
+gen    88  best +13.386  mean +12.077  champion +13.789  sigma 0.099  restart 0 pop 24  [174 s]
+gen    89  best +13.408  mean +12.141  champion +13.789  sigma 0.096  restart 0 pop 24  [176 s]
+gen    90  best +13.730  mean +12.384  champion +13.789  sigma 0.094  restart 0 pop 24  [178 s]
+gen    91  best +13.458  mean +12.397  champion +13.789  sigma 0.092  restart 0 pop 24  [180 s]
+gen    92  best +13.496  mean +12.598  champion +13.789  sigma 0.089  restart 0 pop 24  [182 s]
+gen    93  best +13.596  mean +12.553  champion +13.789  sigma 0.089  restart 0 pop 24  [184 s]
+gen    94  best +13.534  mean +12.582  champion +13.789  sigma 0.087  restart 0 pop 24  [186 s]
+gen    95  best +13.418  mean +12.467  champion +13.789  sigma 0.086  restart 0 pop 24  [188 s]
+gen    96  best +13.404  mean +12.700  champion +13.789  sigma 0.082  restart 0 pop 24  [189 s]
+gen    97  best +13.386  mean +12.764  champion +13.789  sigma 0.079  restart 0 pop 24  [191 s]
+gen    98  best +13.664  mean +12.600  champion +13.789  sigma 0.078  restart 0 pop 24  [193 s]
+gen    99  best +13.348  mean +12.833  champion +13.789  sigma 0.076  restart 0 pop 24  [195 s]
+
+Champion (best_ever): fitness +13.789
+          linoleum: forward +16.212 m in 15.0 s (108.1 cm/s), lateral -0.124 m, yaw +1.0 deg, body >= 2.2 cm above the floor, legs >= 3.8 cm apart
+            carpet: forward +13.785 m in 15.0 s (91.9 cm/s), lateral +0.384 m, yaw +1.1 deg, body >= 2.7 cm above the floor, legs >= 3.6 cm apart
+     rugged_carpet: forward +12.090 m in 15.0 s (80.6 cm/s), lateral +0.890 m, yaw +3.3 deg, body >= 2.0 cm above the floor, legs >= 3.4 cm apart
+Saved to runs/speed-datasheet-knee45-spine1/best.json
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /Users/user/Desktop/Research Robotics/experiments/spacing_speed.py:141 in    │
+│ <module>                                                                     │
+│                                                                              │
+│   138                                                                        │
+│   139                                                                        │
+│   140 if __name__ == "__main__":                                             │
+│ ❱ 141 │   raise SystemExit(main())                                           │
+│   142                                                                        │
+│                                                                              │
+│ /Users/user/Desktop/Research Robotics/experiments/spacing_speed.py:131 in    │
+│ main                                                                         │
+│                                                                              │
+│   128 │   │   │   for servo in args.servos:                                  │
+│   129 │   │   │   │   for body in args.bodies:                               │
+│   130 │   │   │   │   │   evolve(servo, body, seed, args.generations)        │
+│ ❱ 131 │   rows = summarise(args.seeds)                                       │
+│   132 │   show(rows)                                                         │
+│   133 │   out = ROOT / "experiments" / "results"                             │
+│   134 │   out.mkdir(exist_ok=True)                                           │
+│                                                                              │
+│ /Users/user/Desktop/Research Robotics/experiments/spacing_speed.py:95 in     │
+│ summarise                                                                    │
+│                                                                              │
+│    92 │   │   │   │   │   "frequency_hz": record["gait"]["frequency_hz"],    │
+│    93 │   │   │   │   │   **{f"t3m_{f}": results[f].time_to_3m for f in FLOO │
+│    94 │   │   │   │   │   **{f"fwd30_{f}": results[f].forward for f in FLOOR │
+│ ❱  95 │   │   │   │   │   "min_leg_gap_cm": min(results[f].min_leg_gap for f │
+│    96 │   │   │   │   │   "min_clearance_cm": min(results[f].min_clearance f │
+│    97 │   │   │   │   │   "legs_too_close": max(results[f].legs_too_close fo │
+│    98 │   │   │   │   │   "body_too_low": max(results[f].body_too_low for f  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+TypeError: '<' not supported between instances of 'NoneType' and 'float'
+exit=1

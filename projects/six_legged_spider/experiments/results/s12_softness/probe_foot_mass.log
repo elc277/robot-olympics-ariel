@@ -1,0 +1,35 @@
+plane: 50 geoms, robot mass 3.760 kg
+
+[plane, standing still] fitness -5.494, forward 0.01 m, failed False; 4200 stance samples (foot x control step) after the first second
+  normal force N        p5/50/95: 6.03 / 6.16 / 6.26
+  penetration mm        p5/50/95: 0.857 / 0.862 / 0.884
+  A_nn 1/kg             p5/50/95: 3.14 / 3.41 / 3.46   (free 0.055 kg brick: 18.2)
+  1/A_nn kg (m_eff)     p5/50/95: 0.289 / 0.293 / 0.318
+  F * A_nn m/s^2 (a0)   p5/50/95: 19.3 / 20.7 / 21.7   (probe: 12 N on 0.055 kg = 218)
+
+[plane, tripod prior] fitness 0.303, forward 0.31 m, failed False; 2951 stance samples (foot x control step) after the first second
+  normal force N        p5/50/95: 1.59 / 8.38 / 17.3
+  penetration mm        p5/50/95: 0.225 / 1.22 / 2.27
+  A_nn 1/kg             p5/50/95: 2.03 / 9.19 / 16.8   (free 0.055 kg brick: 18.2)
+  1/A_nn kg (m_eff)     p5/50/95: 0.0596 / 0.109 / 0.493
+  F * A_nn m/s^2 (a0)   p5/50/95: 8.37 / 71.3 / 167   (probe: 12 N on 0.055 kg = 218)
+
+[lab mat under the robot, standing still] fitness -5.496, forward 0.01 m, failed False; 4200 stance samples (foot x control step) after the first second
+  normal force N        p5/50/95: 5.56 / 5.99 / 10.6
+  penetration mm        p5/50/95: 0.363 / 0.37 / 0.497
+  A_nn 1/kg             p5/50/95: 3.17 / 3.4 / 4.08   (free 0.055 kg brick: 18.2)
+  1/A_nn kg (m_eff)     p5/50/95: 0.245 / 0.294 / 0.315
+  F * A_nn m/s^2 (a0)   p5/50/95: 18.6 / 20.4 / 43.5   (probe: 12 N on 0.055 kg = 218)
+  on a bump hull: 435 samples; fn 7.34 / 10.5 / 12.8; pen mm 0.387 / 0.494 / 0.545; a0 29.4 / 43.2 / 52.2
+  on a strip: 2365 samples; fn 5.67 / 6.11 / 6.72; pen mm 0.368 / 0.372 / 0.392; a0 19 / 20.6 / 22.5
+  on a slab / elsewhere: 1400 samples; fn 5.44 / 5.84 / 6.08; pen mm 0.362 / 0.365 / 0.366; a0 18.4 / 19.7 / 20.7
+
+[lab mat under the robot, tripod prior] fitness 0.371, forward 0.38 m, failed False; 2682 stance samples (foot x control step) after the first second
+  normal force N        p5/50/95: 1.95 / 9.54 / 17.7
+  penetration mm        p5/50/95: 0.101 / 0.552 / 0.938
+  A_nn 1/kg             p5/50/95: 2.5 / 8.8 / 18   (free 0.055 kg brick: 18.2)
+  1/A_nn kg (m_eff)     p5/50/95: 0.0557 / 0.114 / 0.4
+  F * A_nn m/s^2 (a0)   p5/50/95: 11.8 / 84.5 / 182   (probe: 12 N on 0.055 kg = 218)
+  on a bump hull: 175 samples; fn 1.96 / 5.6 / 17.7; pen mm 0.0292 / 0.482 / 2.63; a0 11.7 / 73.9 / 521
+  on a strip: 1691 samples; fn 3.2 / 9.95 / 17.8; pen mm 0.177 / 0.548 / 0.933; a0 11.2 / 71.4 / 177
+  on a slab / elsewhere: 816 samples; fn 1.35 / 9.84 / 14.3; pen mm 0.0722 / 0.557 / 0.748; a0 18.5 / 122 / 170

@@ -1,0 +1,49 @@
+(1) mass dependence at a fixed 12 N: the same table settings, different a0 = 12 N / m (softness on the relative scale: mm beyond the rigid build's own 0.533 mm under the 0.055 kg probe)
+  m 0.0550 kg (a0  218.2 m/s^2) softness None: tc 0.02000 -> 0.533 mm, Fn 12.00, ncon 1
+  m 0.0550 kg (a0  218.2 m/s^2) softness  0.5: tc 0.03410 -> 1.029 mm, Fn 12.00, ncon 1
+  m 0.0550 kg (a0  218.2 m/s^2) softness  1.0: tc 0.04161 -> 1.532 mm, Fn 12.00, ncon 1
+  m 0.0550 kg (a0  218.2 m/s^2) softness  1.5: tc 0.04792 -> 2.032 mm, Fn 12.00, ncon 1
+  m 0.1500 kg (a0   80.0 m/s^2) softness None: tc 0.02000 -> 0.265 mm, Fn 12.00, ncon 1
+  m 0.1500 kg (a0   80.0 m/s^2) softness  0.5: tc 0.03410 -> 0.552 mm, Fn 12.00, ncon 1
+  m 0.1500 kg (a0   80.0 m/s^2) softness  1.0: tc 0.04161 -> 0.686 mm, Fn 12.00, ncon 1
+  m 0.1500 kg (a0   80.0 m/s^2) softness  1.5: tc 0.04792 -> 0.807 mm, Fn 12.00, ncon 1
+  m 0.5000 kg (a0   24.0 m/s^2) softness None: tc 0.02000 -> 0.086 mm, Fn 12.00, ncon 1
+  m 0.5000 kg (a0   24.0 m/s^2) softness  0.5: tc 0.03410 -> 0.235 mm, Fn 12.00, ncon 1
+  m 0.5000 kg (a0   24.0 m/s^2) softness  1.0: tc 0.04161 -> 0.327 mm, Fn 12.00, ncon 1
+  m 0.5000 kg (a0   24.0 m/s^2) softness  1.5: tc 0.04792 -> 0.403 mm, Fn 12.00, ncon 1
+  m 1.2232 kg (a0    9.8 m/s^2) softness None: tc 0.02000 -> 0.035 mm, Fn 12.00, ncon 1
+  m 1.2232 kg (a0    9.8 m/s^2) softness  0.5: tc 0.03410 -> 0.102 mm, Fn 12.00, ncon 1
+  m 1.2232 kg (a0    9.8 m/s^2) softness  1.0: tc 0.04161 -> 0.149 mm, Fn 12.00, ncon 1
+  m 1.2232 kg (a0    9.8 m/s^2) softness  1.5: tc 0.04792 -> 0.194 mm, Fn 12.00, ncon 1
+(2) the lab's brick + bottle: 1.2232 kg under gravity only (12.0 N), the defaults and a timeconst sweep
+  tc 0.020: 0.035 mm, Fn 12.00, ncon 1
+  tc 0.030: 0.079 mm, Fn 12.00, ncon 1
+  tc 0.040: 0.139 mm, Fn 12.00, ncon 1
+  tc 0.050: 0.210 mm, Fn 12.00, ncon 1
+  tc 0.060: 0.288 mm, Fn 12.00, ncon 1
+  tc 0.080: 0.439 mm, Fn 12.00, ncon 1
+  tc 0.100: 0.568 mm, Fn 12.00, ncon 1
+  tc 0.150: 0.911 mm, Fn 12.00, ncon 1
+  tc 0.200: 1.601 mm, Fn 12.00, ncon 1
+(3) row by row: BUMP_SOFTNESS_TABLE's probe penetration, the softness this scale calls it, and the lab probe's reading at the same setting (ratio = softness / (lab - lab at the defaults))
+     tc s  probe mm  softness mm   lab mm  ratio
+   0.0200     0.533        0.000    0.035    nan   Fn 12.00, ncon 1
+   0.0225     0.606        0.073    0.045    7.8   Fn 12.00, ncon 1
+   0.0250     0.681        0.148    0.055    7.5   Fn 12.00, ncon 1
+   0.0275     0.757        0.224    0.067    7.2   Fn 12.00, ncon 1
+   0.0300     0.841        0.308    0.079    7.0   Fn 12.00, ncon 1
+   0.0325     0.942        0.409    0.093    7.1   Fn 12.00, ncon 1
+   0.0350     1.084        0.551    0.107    7.7   Fn 12.00, ncon 1
+   0.0375     1.244        0.711    0.122    8.2   Fn 12.00, ncon 1
+   0.0400     1.416        0.883    0.139    8.6   Fn 12.00, ncon 1
+   0.0425     1.598        1.065    0.155    8.9   Fn 12.00, ncon 1
+   0.0450     1.792        1.259    0.173    9.1   Fn 12.00, ncon 1
+   0.0475     1.997        1.464    0.191    9.4   Fn 12.00, ncon 1
+   0.0500     2.212        1.679    0.210    9.6   Fn 12.00, ncon 1
+   0.0550     2.677        2.144    0.248   10.1   Fn 12.00, ncon 1
+   0.0580     2.977        2.444    0.272   10.3   Fn 12.00, ncon 1
+   0.0600     3.186        2.653    0.288   10.5   Fn 12.00, ncon 1
+   0.0610     3.293        2.760    0.295   10.6   Fn 12.00, ncon 1
+   0.0620     3.402        2.869    0.303   10.7   Fn 12.00, ncon 1
+   0.0630     3.512        2.979    0.311   10.8   Fn 12.00, ncon 1
+   0.0632     3.535        3.002    0.313   10.8   Fn 12.00, ncon 1

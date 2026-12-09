@@ -1,0 +1,203 @@
+{
+  "spec": {
+    "morphology": {
+      "upper_leg_bricks": 2,
+      "lower_leg_bricks": 1,
+      "hip_rotation_deg": 0,
+      "knee_rotation_deg": 45,
+      "spine_spacer_bricks": 2
+    },
+    "terrains": [
+      {
+        "name": "race",
+        "friction": 0.7,
+        "torsional": 0.01,
+        "rolling": 0.0001,
+        "condim": 4,
+        "relief": 0.0,
+        "feature_size": 0.4,
+        "seed": 0,
+        "sections": [
+          {
+            "name": "bumpmat",
+            "friction": 0.7,
+            "torsional": 0.01,
+            "rolling": 0.0001,
+            "condim": 4,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0,
+            "height": 0.003,
+            "bumps": "sparse",
+            "bump_strips": "across",
+            "bump_patches": 2,
+            "bump_seed": 2027,
+            "bump_width": 1.6
+          },
+          {
+            "name": "cardboard",
+            "friction": 0.35,
+            "torsional": 0.005,
+            "rolling": 0.0001,
+            "condim": 3,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0,
+            "height": 0.004
+          },
+          {
+            "name": "turf",
+            "friction": 0.4,
+            "torsional": 0.02,
+            "rolling": 0.0001,
+            "condim": 4,
+            "relief": 0.0,
+            "feature_size": 0.4,
+            "seed": 0,
+            "height": 0.008
+          }
+        ],
+        "ramp_angle_deg": 10.0,
+        "ramp_run": 0.5,
+        "ramp_at": 1.0,
+        "ramp_in": "turf",
+        "start_offset": 0.4
+      }
+    ],
+    "sim": {
+      "control_hz": 50.0,
+      "max_joint_speed": 5.817764173314432,
+      "foot_friction_scale": 1.0,
+      "min_body_clearance": 0.02,
+      "min_leg_gap": 0.01,
+      "leg_gap_from_start": true,
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.32,
+      "servo_armature": 0.0,
+      "servo_frictionloss": 0.0,
+      "control_delay": 0.0,
+      "payload_mass": 0.0,
+      "soft_start": 0.0,
+      "steering_gain": 0.0,
+      "measure_from": 0.0,
+      "rules_until_m": 3.0,
+      "rules_penalty": 8.0
+    },
+    "controller": "neural-legs",
+    "symmetry": "none",
+    "duration": 15.0,
+    "aggregate": "mean",
+    "calibration": {
+      "servo_kp": 13.0,
+      "servo_kv": 0.23,
+      "servo_torque_limit": 1.32,
+      "terrain_friction": {},
+      "_source": "experiments/datasheet_servo.json"
+    }
+  },
+  "evolution": {
+    "generations": 80,
+    "popsize": 24,
+    "sigma0": 0.1,
+    "seed": 43,
+    "workers": 4,
+    "friction_range": null,
+    "friction_samples": 2,
+    "stall_generations": null,
+    "randomization": {
+      "samples": 4,
+      "friction": 0.2,
+      "servo_strength": 0.15,
+      "delay": 0.03,
+      "payload": 0.2,
+      "start_phase": true,
+      "bump_seeds": 3,
+      "course": {
+        "sections": 3,
+        "shuffle": true,
+        "friction": [
+          [
+            0.45,
+            1.0
+          ],
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0.25,
+            0.6
+          ]
+        ],
+        "torsional": [
+          0.005,
+          0.03
+        ],
+        "ramp_probability": 1.0,
+        "ramp_angle": [
+          8.0,
+          12.0
+        ],
+        "ramp_run": [
+          0.45,
+          0.55
+        ],
+        "ramp_at": [
+          1.0,
+          2.0
+        ],
+        "bump_shift": true,
+        "bump_softness": [
+          0.0,
+          1.5
+        ],
+        "keep_first": true,
+        "section_height": [
+          null,
+          null,
+          [
+            0.006,
+            0.014
+          ]
+        ]
+      },
+      "validation_samples": 12
+    },
+    "start": "tripod",
+    "cma_diagonal": true
+  },
+  "branched_from": {
+    "run": "/private/tmp/claude-501/-Users-user-Desktop-Research-Robotics/ca37bd99-58be-4332-8953-78b779ad7dcf/scratchpad/phase7/parent/race-ds-legs-forever",
+    "start": "champion",
+    "parent_generations": 1032,
+    "parent_fitness": 16.588841012173138,
+    "parent_fitness_kind": "validated",
+    "changes": {
+      "evolution.generations": [
+        10000000,
+        80
+      ],
+      "evolution.seed": [
+        42,
+        43
+      ],
+      "evolution.sigma0": [
+        0.25,
+        0.1
+      ],
+      "evolution.workers": [
+        6,
+        4
+      ],
+      "spec.sim.rules_penalty": [
+        null,
+        8.0
+      ],
+      "spec.sim.rules_until_m": [
+        null,
+        3.0
+      ]
+    }
+  }
+}

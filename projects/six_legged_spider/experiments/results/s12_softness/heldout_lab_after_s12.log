@@ -1,0 +1,19 @@
+
+65 rollouts of 30 s on the real course model (lab): per champion, the nominal lab course + 12 random lab courses (seed 2028: section order, per-surface friction, the 8-12 deg ramp in the turf in 12, the mat shifted and squeezed; nothing else perturbed)
+ramps = random courses with a ramp inside the first 3 m; lane m = widest lane needed over the rollout (the real lane is 1.5 m)
+champion                   courses        3 m nominal 3 m median  DNF  too low lowest cm |lateral|  legs cm  lane m ramps
+fast-l-robust              all 12              20.7 s     16.1 s    4  12 of 12      -0.9    0.03 m     -0.5    1.46    12
+fast-l-robust              ramp                           16.1 s    4  12 of 12      -0.9    0.03 m     -0.5    1.46    12
+fast-l-robust              nominal lane                                                                        1.26
+race24-cpg                 all 12                 DNF     14.0 s   10  12 of 12      -0.9    0.02 m     -0.5    1.35    12
+race24-cpg                 ramp                           14.0 s   10  12 of 12      -0.9    0.02 m     -0.5    1.35    12
+race24-cpg                 nominal lane                                                                        1.25
+race24-legs-forever        all 12              25.0 s     19.5 s    7  12 of 12      -0.9    0.36 m     -0.5    4.61    12
+race24-legs-forever        ramp                           19.5 s    7  12 of 12      -0.9    0.36 m     -0.5    4.61    12
+race24-legs-forever        nominal lane                                                                        3.05
+course-fl                  all 12              24.6 s     18.0 s    4   5 of 12      -0.9    0.02 m     -0.2    1.31    12
+course-fl                  ramp                           18.0 s    4   5 of 12      -0.9    0.02 m     -0.2    1.31    12
+course-fl                  nominal lane                                                                        1.30
+course-legs                all 12              11.8 s     11.6 s    1  11 of 12      -0.0    0.18 m     -0.6    2.08    12
+course-legs                ramp                           11.6 s    1  11 of 12      -0.0    0.18 m     -0.6    2.08    12
+course-legs                nominal lane                                                                        1.38

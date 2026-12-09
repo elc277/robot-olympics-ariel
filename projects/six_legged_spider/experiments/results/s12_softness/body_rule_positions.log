@@ -1,0 +1,17 @@
+course-legs: steps under 2 cm after the stand-up second, by the region of the body's lowest point
+c0  3 m  11.8 | lowest +2.10 cm at 18.8 s, core y 5.47, mat   | flat +2.36 | low 0/1450 {'ramp': 0, 'mat': 0, 'other': 0} flat-low 0 | before 3 m: low 0/538 | ramp 10.0 deg foot 1.00 m
+c1  3 m   DNF | lowest -0.01 cm at 16.9 s, core y 2.51, ramp  | flat -0.01 | low 914/1450 {'ramp': 914, 'mat': 0, 'other': 0} flat-low 914 | before 3 m: low 914/1450 | ramp 10.9 deg foot 2.00 m
+c2  3 m  11.5 | lowest +1.56 cm at 1.2 s, core y 0.15, mat   | flat +2.21 | low 24/1450 {'ramp': 0, 'mat': 24, 'other': 0} flat-low 0 | before 3 m: low 18/526 | ramp 9.9 deg foot 1.00 m
+c3  3 m  10.5 | lowest +1.47 cm at 15.1 s, core y 4.76, mat   | flat +2.23 | low 27/1450 {'ramp': 0, 'mat': 27, 'other': 0} flat-low 0 | before 3 m: low 7/472 | ramp 8.3 deg foot 0.00 m
+c4  3 m  11.2 | lowest +2.05 cm at 14.4 s, core y 4.16, mat   | flat +2.18 | low 0/1450 {'ramp': 0, 'mat': 0, 'other': 0} flat-low 0 | before 3 m: low 0/509 | ramp 10.1 deg foot 2.00 m
+c5  3 m  10.6 | lowest +1.63 cm at 1.2 s, core y 0.14, mat   | flat +2.56 | low 17/1450 {'ramp': 0, 'mat': 17, 'other': 0} flat-low 0 | before 3 m: low 14/479 | ramp 8.0 deg foot 1.00 m
+c6  3 m  11.9 | lowest +1.46 cm at 8.5 s, core y 1.90, mat   | flat +2.42 | low 39/1450 {'ramp': 0, 'mat': 39, 'other': 0} flat-low 0 | before 3 m: low 32/546 | ramp 10.1 deg foot 0.00 m
+c7  3 m  10.6 | lowest +1.89 cm at 1.3 s, core y 0.25, mat   | flat +2.58 | low 3/1450 {'ramp': 0, 'mat': 3, 'other': 0} flat-low 0 | before 3 m: low 3/480 | ramp 8.4 deg foot 2.00 m
+c8  3 m  12.1 | lowest +1.89 cm at 18.8 s, core y 5.34, mat   | flat +2.41 | low 4/1450 {'ramp': 0, 'mat': 4, 'other': 0} flat-low 0 | before 3 m: low 0/556 | ramp 11.0 deg foot 1.00 m
+c9  3 m  11.8 | lowest +1.66 cm at 15.0 s, core y 4.20, mat   | flat +2.40 | low 10/1450 {'ramp': 0, 'mat': 10, 'other': 0} flat-low 0 | before 3 m: low 0/541 | ramp 10.6 deg foot 0.00 m
+c10 3 m  12.0 | lowest +1.80 cm at 1.3 s, core y 0.21, mat   | flat +2.53 | low 7/1450 {'ramp': 0, 'mat': 7, 'other': 0} flat-low 0 | before 3 m: low 3/549 | ramp 9.5 deg foot 1.00 m
+c11 3 m  11.6 | lowest +1.38 cm at 16.5 s, core y 4.82, mat   | flat +2.18 | low 46/1450 {'ramp': 0, 'mat': 46, 'other': 0} flat-low 0 | before 3 m: low 13/529 | ramp 9.8 deg foot 0.00 m
+c12 3 m  12.1 | lowest +0.85 cm at 10.9 s, core y 2.75, ramp  | flat +0.85 | low 79/1450 {'ramp': 59, 'mat': 20, 'other': 0} flat-low 59 | before 3 m: low 61/552 | ramp 10.5 deg foot 2.00 m
+9 of the 11: mat only (c2 c3 c5 c6 c7 c8 c9 c10 c11)
+2 of the 11: ramp (c1 c12)
+0 of the 11: other ()

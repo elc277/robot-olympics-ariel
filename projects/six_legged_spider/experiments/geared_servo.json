@@ -1,0 +1,8 @@
+{
+  "_about": "experiments/datasheet_servo.json plus a gearbox. Real servos have reflected rotor inertia (rotor inertia x gear ratio squared) and gear friction; ARIEL's hinge has neither, which lets a stiff servo swing light legs back and forth too fast and makes legs freewheel above the no-load speed. Values are assumptions until the real servo is measured: armature = stall torque x an output time constant of about 22 ms / no-load speed, friction about 7.5% of stall.",
+  "servo_kp": 13.0,
+  "servo_kv": 0.23,
+  "servo_torque_limit": 1.32,
+  "servo_armature": 0.005,
+  "servo_frictionloss": 0.1
+}

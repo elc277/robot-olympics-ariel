@@ -1,0 +1,70 @@
+validation scenarios: [{'friction_scale': 1.0, 'servo_scale': 1.0, 'extra_delay': 0.0, 'extra_payload': 0.0, 'phase': 0.0, 'bump_seed': None}, {'friction_scale': 0.9158035830801456, 'servo_scale': 1.1355990140845382, 'extra_delay': 0.002791331464089142, 'extra_payload': 0.06421518344590492, 'phase': 0.3656794559100852, 'bump_seed': 0}, {'friction_scale': 0.8440688895201356, 'servo_scale': 1.0508065912745106, 'extra_delay': 0.02745604694811466, 'extra_payload': 0.131775467870082, 'phase': 0.6254017511669202, 'bump_seed': 2}, {'friction_scale': 1.159098557073153, 'servo_scale': 1.0058333811161153, 'extra_delay': 0.0038607186473881058, 'extra_payload': 0.045953908376341016, 'phase': 0.7988413225383756, 'bump_seed': 0}]
+=== A. validation set, leg rule 1 cm, body 2 cm
+  leg1           flat#0             fit +5.093 fwd 5.10 t3 9.02 legmin 1.06 cm close 0.000 clr 2.16 low 0.000 lat +0.01 yaw +0.3 failed False
+  leg1           flat#1             fit +4.241 fwd 5.27 t3 8.76 legmin -0.54 cm close 0.100 clr 2.69 low 0.000 lat -0.07 yaw -0.2 failed False
+  leg1           flat#2             fit +4.342 fwd 5.08 t3 9.32 legmin -0.53 cm close 0.047 clr 2.12 low 0.000 lat +0.02 yaw +0.4 failed False
+  leg1           flat#3             fit +4.187 fwd 4.88 t3 9.42 legmin -0.57 cm close 0.032 clr 2.15 low 0.000 lat +0.07 yaw +0.7 failed False
+  leg1           linoleum#0         fit +5.581 fwd 5.58 t3 8.24 legmin 1.13 cm close 0.000 clr 2.06 low 0.000 lat +0.01 yaw -0.1 failed False
+  leg1           linoleum#1         fit +4.585 fwd 5.73 t3 8.1 legmin -0.62 cm close 0.124 clr 2.34 low 0.000 lat -0.05 yaw -0.3 failed False
+  leg1           linoleum#2         fit +4.002 fwd 5.54 t3 8.56 legmin -0.54 cm close 0.095 clr 1.95 low 0.013 lat +0.00 yaw -0.4 failed False
+  leg1           linoleum#3         fit +4.622 fwd 5.36 t3 8.66 legmin -0.5 cm close 0.041 clr 2.19 low 0.000 lat +0.06 yaw +1.3 failed False
+  leg1           carpet#0           fit +5.165 fwd 5.17 t3 8.96 legmin 1.18 cm close 0.000 clr 2.26 low 0.000 lat -0.00 yaw +0.3 failed False
+  leg1           carpet#1           fit +4.277 fwd 5.20 t3 8.94 legmin -0.56 cm close 0.077 clr 2.76 low 0.000 lat -0.07 yaw -0.3 failed False
+  leg1           carpet#2           fit +4.179 fwd 4.98 t3 9.540000000000001 legmin -0.57 cm close 0.057 clr 2.18 low 0.000 lat +0.02 yaw -0.3 failed False
+  leg1           carpet#3           fit +4.268 fwd 4.97 t3 9.34 legmin -0.59 cm close 0.033 clr 2.37 low 0.000 lat +0.07 yaw +0.7 failed False
+  leg1           rugged_carpet#0    fit +5.068 fwd 5.09 t3 9.02 legmin 1.11 cm close 0.000 clr 2.31 low 0.000 lat +0.03 yaw +0.3 failed False
+  leg1           rugged_carpet#1    fit +3.986 fwd 5.09 t3 9.16 legmin -0.56 cm close 0.109 clr 2.53 low 0.000 lat -0.10 yaw -2.1 failed False
+  leg1           rugged_carpet#2    fit +3.536 fwd 4.95 t3 9.52 legmin -0.54 cm close 0.073 clr 1.83 low 0.007 lat +0.01 yaw +0.8 failed False
+  leg1           rugged_carpet#3    fit +4.126 fwd 4.80 t3 9.58 legmin -0.52 cm close 0.032 clr 2.13 low 0.000 lat -0.03 yaw -0.6 failed False
+  leg1           MEAN fitness +4.454
+=== A. validation set, leg rule 2 cm, body 2 cm
+  leg2           flat#0             fit +3.953 fwd 5.10 t3 9.02 legmin 1.06 cm close 0.128 clr 2.16 low 0.000 lat +0.01 yaw +0.3 failed False
+  leg2           flat#1             fit +3.627 fwd 5.27 t3 8.76 legmin -0.54 cm close 0.223 clr 2.69 low 0.000 lat -0.07 yaw -0.2 failed False
+  leg2           flat#2             fit +3.782 fwd 5.08 t3 9.32 legmin -0.53 cm close 0.159 clr 2.12 low 0.000 lat +0.02 yaw +0.4 failed False
+  leg2           flat#3             fit +3.814 fwd 4.88 t3 9.42 legmin -0.57 cm close 0.107 clr 2.15 low 0.000 lat +0.07 yaw +0.7 failed False
+  leg2           linoleum#0         fit +4.634 fwd 5.58 t3 8.24 legmin 1.13 cm close 0.089 clr 2.06 low 0.000 lat +0.01 yaw -0.1 failed False
+  leg2           linoleum#1         fit +3.825 fwd 5.73 t3 8.1 legmin -0.62 cm close 0.276 clr 2.34 low 0.000 lat -0.05 yaw -0.3 failed False
+  leg2           linoleum#2         fit +3.488 fwd 5.54 t3 8.56 legmin -0.54 cm close 0.197 clr 1.95 low 0.013 lat +0.00 yaw -0.4 failed False
+  leg2           linoleum#3         fit +4.148 fwd 5.36 t3 8.66 legmin -0.5 cm close 0.136 clr 2.19 low 0.000 lat +0.06 yaw +1.3 failed False
+  leg2           carpet#0           fit +4.099 fwd 5.17 t3 8.96 legmin 1.18 cm close 0.113 clr 2.26 low 0.000 lat -0.00 yaw +0.3 failed False
+  leg2           carpet#1           fit +3.423 fwd 5.20 t3 8.94 legmin -0.56 cm close 0.248 clr 2.76 low 0.000 lat -0.07 yaw -0.3 failed False
+  leg2           carpet#2           fit +3.519 fwd 4.98 t3 9.540000000000001 legmin -0.57 cm close 0.189 clr 2.18 low 0.000 lat +0.02 yaw -0.3 failed False
+  leg2           carpet#3           fit +3.954 fwd 4.97 t3 9.34 legmin -0.59 cm close 0.096 clr 2.37 low 0.000 lat +0.07 yaw +0.7 failed False
+  leg2           rugged_carpet#0    fit +3.948 fwd 5.09 t3 9.02 legmin 1.11 cm close 0.124 clr 2.31 low 0.000 lat +0.03 yaw +0.3 failed False
+  leg2           rugged_carpet#1    fit +3.533 fwd 5.09 t3 9.16 legmin -0.56 cm close 0.200 clr 2.53 low 0.000 lat -0.10 yaw -2.1 failed False
+  leg2           rugged_carpet#2    fit +3.130 fwd 4.95 t3 9.52 legmin -0.54 cm close 0.155 clr 1.83 low 0.007 lat +0.01 yaw +0.8 failed False
+  leg2           rugged_carpet#3    fit +3.760 fwd 4.80 t3 9.58 legmin -0.52 cm close 0.105 clr 2.13 low 0.000 lat -0.03 yaw -0.6 failed False
+  leg2           MEAN fitness +3.790
+A took 10.3 s
+=== B. single-factor perturbations, leg rule 1 cm (training rule), 15 s
+  nominal        flat#0             fit +5.093 fwd 5.10 t3 9.02 legmin 1.06 cm close 0.000 clr 2.16 low 0.000 lat +0.01 yaw +0.3 failed False
+  nominal        linoleum#0         fit +5.581 fwd 5.58 t3 8.24 legmin 1.13 cm close 0.000 clr 2.06 low 0.000 lat +0.01 yaw -0.1 failed False
+  nominal        MEAN fitness +5.337
+  phase0.25      flat#0             fit +4.271 fwd 4.98 t3 9.34 legmin -0.52 cm close 0.035 clr 2.15 low 0.000 lat -0.06 yaw -0.9 failed False
+  phase0.25      linoleum#0         fit +4.663 fwd 5.42 t3 8.66 legmin -0.55 cm close 0.044 clr 2.1 low 0.000 lat -0.06 yaw -1.1 failed False
+  phase0.25      MEAN fitness +4.467
+  phase0.5       flat#0             fit +5.093 fwd 5.10 t3 9.02 legmin 1.06 cm close 0.000 clr 2.16 low 0.000 lat -0.01 yaw -0.3 failed False
+  phase0.5       linoleum#0         fit +5.581 fwd 5.58 t3 8.24 legmin 1.13 cm close 0.000 clr 2.06 low 0.000 lat -0.01 yaw +0.1 failed False
+  phase0.5       MEAN fitness +5.337
+  phase0.75      flat#0             fit +4.271 fwd 4.98 t3 9.34 legmin -0.52 cm close 0.035 clr 2.15 low 0.000 lat +0.06 yaw +0.9 failed False
+  phase0.75      linoleum#0         fit +4.663 fwd 5.42 t3 8.66 legmin -0.55 cm close 0.044 clr 2.1 low 0.000 lat +0.06 yaw +1.1 failed False
+  phase0.75      MEAN fitness +4.467
+  servo0.85      flat#0             fit +4.004 fwd 4.64 t3 9.84 legmin 2.09 cm close 0.000 clr 1.96 low 0.026 lat +0.01 yaw +1.0 failed False
+  servo0.85      linoleum#0         fit +4.042 fwd 4.98 t3 9.120000000000001 legmin 1.98 cm close 0.000 clr 1.73 low 0.086 lat +0.01 yaw +1.3 failed False
+  servo0.85      MEAN fitness +4.023
+  servo1.15      flat#0             fit +4.527 fwd 5.33 t3 8.6 legmin 0.51 cm close 0.060 clr 2.39 low 0.000 lat +0.01 yaw -0.1 failed False
+  servo1.15      linoleum#0         fit +4.692 fwd 5.83 t3 7.86 legmin -0.06 cm close 0.125 clr 2.44 low 0.000 lat +0.02 yaw -0.4 failed False
+  servo1.15      MEAN fitness +4.610
+  delay0.03      flat#0             fit +4.544 fwd 5.08 t3 9.040000000000001 legmin 0.82 cm close 0.007 clr 2.15 low 0.000 lat +0.01 yaw -0.2 failed False
+  delay0.03      linoleum#0         fit +4.518 fwd 5.56 t3 8.28 legmin 0.87 cm close 0.003 clr 1.99 low 0.001 lat +0.05 yaw +0.7 failed False
+  delay0.03      MEAN fitness +4.531
+  payload0.2     flat#0             fit +4.467 fwd 4.99 t3 9.16 legmin 0.87 cm close 0.004 clr 2.06 low 0.000 lat +0.01 yaw -0.1 failed False
+  payload0.2     linoleum#0         fit +4.737 fwd 5.51 t3 8.36 legmin 1.4 cm close 0.000 clr 1.77 low 0.053 lat +0.00 yaw -0.7 failed False
+  payload0.2     MEAN fitness +4.602
+  fric0.8        flat#0             fit +4.745 fwd 5.26 t3 8.78 legmin 0.96 cm close 0.001 clr 2.19 low 0.000 lat +0.00 yaw +0.5 failed False
+  fric0.8        linoleum#0         fit +4.171 fwd 5.74 t3 8.02 legmin 0.21 cm close 0.105 clr 1.97 low 0.006 lat +0.02 yaw +0.2 failed False
+  fric0.8        MEAN fitness +4.458
+  fric1.2        flat#0             fit +4.976 fwd 4.98 t3 9.16 legmin 1.35 cm close 0.000 clr 2.07 low 0.000 lat +0.01 yaw -0.3 failed False
+  fric1.2        linoleum#0         fit +4.961 fwd 5.48 t3 8.36 legmin 0.8 cm close 0.003 clr 2.25 low 0.000 lat +0.01 yaw +0.1 failed False
+  fric1.2        MEAN fitness +4.969
+total 15.1 s

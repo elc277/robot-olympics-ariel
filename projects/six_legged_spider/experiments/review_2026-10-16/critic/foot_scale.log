@@ -1,0 +1,24 @@
+fast-l-robust        foot x0.5  flat           t3m=10.42 fwd30= 8.89 legs= 2.21cm clear= 2.72 low=0.00 close=0.00 yaw=  -1.0 failed=False
+fast-l-robust        foot x0.5  linoleum       t3m=9.46 fwd30= 9.78 legs= 1.97cm clear= 2.33 low=0.00 close=0.00 yaw=  -0.8 failed=False
+fast-l-robust        foot x0.5  carpet         t3m=10.620000000000001 fwd30= 8.81 legs= 2.61cm clear= 3.10 low=0.00 close=0.00 yaw=  -0.6 failed=False
+fast-l-robust        foot x0.5  rugged_carpet  t3m=10.98 fwd30= 8.49 legs= 1.60cm clear= 2.71 low=0.00 close=0.00 yaw=  -1.6 failed=False
+fast-l-robust        foot x1.0  flat           t3m=11.26 fwd30= 8.26 legs= 2.03cm clear= 2.84 low=0.00 close=0.00 yaw=  -0.8 failed=False
+fast-l-robust        foot x1.0  linoleum       t3m=10.200000000000001 fwd30= 9.03 legs= 2.01cm clear= 2.58 low=0.00 close=0.00 yaw=  -1.1 failed=False
+fast-l-robust        foot x1.0  carpet         t3m=10.84 fwd30= 8.61 legs= 2.13cm clear= 2.93 low=0.00 close=0.00 yaw=  -0.8 failed=False
+fast-l-robust        foot x1.0  rugged_carpet  t3m=11.52 fwd30= 7.95 legs= 2.67cm clear= 2.66 low=0.00 close=0.00 yaw=  -3.6 failed=False
+fast-l-robust        foot x2.0  flat           t3m=None fwd30= 2.87 legs= 0.58cm clear= 1.63 low=0.93 close=0.12 yaw=   0.0 failed=False
+fast-l-robust        foot x2.0  linoleum       t3m=10.78 fwd30= 8.61 legs= 2.10cm clear= 2.85 low=0.00 close=0.00 yaw=  -0.9 failed=False
+fast-l-robust        foot x2.0  carpet         t3m=13.9 fwd30= 6.68 legs= 3.01cm clear= 2.35 low=0.00 close=0.00 yaw=  -0.7 failed=False
+fast-l-robust        foot x2.0  rugged_carpet  t3m=16.32 fwd30= 5.72 legs= 2.60cm clear= 2.28 low=0.00 close=0.00 yaw=  -0.4 failed=False
+race24-legs-forever  foot x0.5  flat           t3m=8.4 fwd30=11.03 legs= 1.02cm clear= 2.27 low=0.00 close=0.00 yaw=  -1.7 failed=False
+race24-legs-forever  foot x0.5  linoleum       t3m=7.58 fwd30=12.36 legs=-0.10cm clear= 1.74 low=0.09 close=0.09 yaw=  -1.2 failed=False
+race24-legs-forever  foot x0.5  carpet         t3m=8.84 fwd30=10.64 legs= 1.17cm clear= 2.40 low=0.00 close=0.00 yaw=  -1.3 failed=False
+race24-legs-forever  foot x0.5  rugged_carpet  t3m=9.0 fwd30=10.43 legs=-0.10cm clear= 2.23 low=0.00 close=0.03 yaw=  -2.6 failed=False
+race24-legs-forever  foot x1.0  flat           t3m=9.02 fwd30=10.34 legs= 0.97cm clear= 2.16 low=0.00 close=0.00 yaw=  -1.4 failed=False
+race24-legs-forever  foot x1.0  linoleum       t3m=8.24 fwd30=11.28 legs= 1.13cm clear= 2.04 low=0.00 close=0.00 yaw=  -1.6 failed=False
+race24-legs-forever  foot x1.0  carpet         t3m=8.96 fwd30=10.52 legs= 1.18cm clear= 2.26 low=0.00 close=0.00 yaw=  -0.7 failed=False
+race24-legs-forever  foot x1.0  rugged_carpet  t3m=9.02 fwd30=10.17 legs= 0.24cm clear= 1.56 low=0.00 close=0.01 yaw=  -5.2 failed=False
+race24-legs-forever  foot x2.0  flat           t3m=12.5 fwd30= 7.14 legs= 1.80cm clear= 1.71 low=0.38 close=0.00 yaw=  -0.2 failed=False
+race24-legs-forever  foot x2.0  linoleum       t3m=8.78 fwd30=10.66 legs= 0.94cm clear= 2.19 low=0.00 close=0.00 yaw=  -1.6 failed=False
+race24-legs-forever  foot x2.0  carpet         t3m=10.16 fwd30= 9.11 legs= 2.39cm clear= 1.85 low=0.17 close=0.00 yaw=  -0.9 failed=False
+race24-legs-forever  foot x2.0  rugged_carpet  t3m=10.4 fwd30= 8.81 legs=-0.14cm clear= 1.39 low=0.05 close=0.01 yaw=  -5.3 failed=False
